@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:37:32.661406+00:00",
+  "updated": "2026-12-19T20:56:19.240045+00:00",
   "articles": [
     {
       "region": "New Brunswick",
@@ -59,13 +59,6 @@
     },
     {
       "region": "New Brunswick",
-      "title": "N.B. chiefs say closure of salmon conservation facility will lead to ‘extinction’ - Global News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQnhNVkZESDVoSS05bU1FbGhhQklZMEVRRG1pXzRQYTVfVzBrTEUwTm9qQVpzT04yV2J6Tmh3VDBBUzU0SWZMc2h2NkZ0X0U4cnpUWThzdTFOcmJXVDNTaERsalM2d2tIS2JEVFlPdEdtbzFzeTBuTjBQc2tVNEs2bw?oc=5",
-      "published": "Mon, 13 Apr 2026 07:00:00 GMT",
-      "source": "Global News"
-    },
-    {
-      "region": "New Brunswick",
       "title": "Not all wetlands are protected equally, but an environmental group hopes to change that - CBC",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUmlNU3d3b0dRUHVvQ0dFdnhiTDNkSURVLTNVYzhoaklwQlA4UXM2YjFMRlJxRE0tTGhzSm9DRmd5eXVhOFhjZ3M2NGpSdERUY0Vvb3FJUjl4M0ZVRVhHTWFWOUJwMG1TeWpPdWNISVY2ak9pZURLRWNtTXFheGVEVEpYelJPOG5HWHQ5M1JLT1hRT1NMZ0JCYU94Yw?oc=5",
       "published": "Tue, 12 May 2026 07:00:00 GMT",
@@ -98,6 +91,13 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPckdockVfLVhaMUk3c2NpWklJbDZpTV9KbDZUbGtiMTczamZPZzQ0OF9pd2o3THRWa09SQjhlVjRxLW5xY1hnd3hTamhxMjhGOFA0R0lSZzBQVHl1SXFtZGI3M1FYRGJ6dVA4bmZVM3g0RzlGUk43alZZVEw2R1NsU3lvMHpBenhwQS1KbmRkNnVjeHdBdTd6MjRPd2h2ZXNubHlfdnFaY3BINnZxQ0VxaVNIMVJyTmI5U0F2RGd4OA?oc=5",
       "published": "Tue, 03 Mar 2026 08:00:00 GMT",
       "source": "NB Media Co-op"
+    },
+    {
+      "region": "New Brunswick",
+      "title": "Fredericton backyards abuzz with an insect that's finally being tracked - CBC",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSm9sblZzdWxKMUI2Qkx0MkVDMUtLOTJudkdxWmtrdVNwVWtEbkFCWE4wUXVTRHZQTXhTaUt5V0NOX0RXTEFkRERWbzVtQWNvYTRZV2FVd0N4SFl4aUcyZC14RGJ6OERxOWFtdlpqaUpXX0hZbGhYXzFza2E1OTlHdkEtNm83MmtQbDl2cjFUM3g3X0xpSTlJNA?oc=5",
+      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
+      "source": "CBC"
     },
     {
       "region": "New Brunswick",
@@ -140,6 +140,13 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOTB1SFo3aDJDYjBtbTBRc3cxTGUtZ0J5MUV6aTJEZmpCNHlHU2tiMnJqYW9kMHdjS3FFZUR1aVRwSGhtbzlTNHQ4UGpwWEkxV25jd3l0YWpVVU9LeTVQLUJmaVdEMUh0RVhMYUo1N2d3RVp3TUUza213d21UWURMTmMtLXdTcHl4TTJR?oc=5",
       "published": "Wed, 27 May 2026 07:00:00 GMT",
       "source": "CBC"
+    },
+    {
+      "region": "New Brunswick",
+      "title": "N.B. chiefs say closure of salmon conservation facility will lead to ‘extinction’ - Global News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQnhNVkZESDVoSS05bU1FbGhhQklZMEVRRG1pXzRQYTVfVzBrTEUwTm9qQVpzT04yV2J6Tmh3VDBBUzU0SWZMc2h2NkZ0X0U4cnpUWThzdTFOcmJXVDNTaERsalM2d2tIS2JEVFlPdEdtbzFzeTBuTjBQc2tVNEs2bw?oc=5",
+      "published": "Mon, 13 Apr 2026 07:00:00 GMT",
+      "source": "Global News"
     },
     {
       "region": "New Brunswick",
@@ -262,6 +269,13 @@
     },
     {
       "region": "New Brunswick",
+      "title": "How solar-powered devices in New Brunswick are capturing the sounds of rare birds from afar - CBC",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW1hdDVyRjBSSGtHQnFNTmhub2tyVGMxa2I5ME5HeTlyR0k0RjdTbzFEYmtmRm41ZEVmX2prdUpqRjR0a21ha3MxRGREOUkxZkUteGlpbEM0N2dTTlZqOGk5bEh6VFEtU2p2SlZBeG9kQ2Q0UEpyelZCajFvSVY3ZFNCV2VlYUdxLU94VjJiYl82SHFOWGtMNlpxRm9tSERScDZNWmZrcUlrYzY5?oc=5",
+      "published": "Wed, 31 Dec 2025 08:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "New Brunswick",
       "title": "New All-Season Chairlift Coming to New Brunswick Ski Hill as Part of $5.45M Upgrade - To Do Canada",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNk5PbUVCSXFGbVNOZEFqMXRzVlZlTDl1X21WbEliM196SlZwcEtEcWUzTC1VYWFxSGduZ29OWloyc2UxMVRTOXdRWlBrbkNwbWhVRjQ3eTQ1NzlZS1FzYkFzQWk0X0hORXNRczFrdUhsQmZLc25TVEQxNS1TSGpmVXdPc0tUUDgxbmxzZTJGSzRfNlBwNVJJaEFyWHlnTlN0SnhXY3FpN0NhSWx0cnfSAbMBQVVfeXFMUFFnWTdjSy14RWRvZVEzVDRfNHluT25JdXNYRkpqd2UxOWxGRVZUUE9waDBlZV9ZbWpyVUdVVUczNGczbUdTWFdIVzBxRGp6Q0VSMms4RGlLSkdCU3IzdUtrOWdUcDlmWUpBdjE2dnp2X2NkeHpzQzd6RU9wNkoyRXRrbHNXOVZXajVzLW9ZY2oyTTd1Z0VhclhGcUVjNUFZd3BkejlZVTJ2OVI4V3h3RnA4S1k?oc=5",
       "published": "Mon, 02 Nov 2026 08:00:00 GMT",
@@ -273,13 +287,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOWZJS3FrZ0ktUWlqSFhCa2otX2pCaGFRUlktOENhY1VfbnlQQXNBQ1dmR3lLNHB5TDJsaXFQcHdrZGdrTzlpaDJGN3EwcFR5OUZzU0hfWTFkSkRMbzhxQkNfM1pOTVlLMG5URGFBY3daS004c0hyVHBBWjdWUXExQlU0Nk50bi1LSE04QWR3?oc=5",
       "published": "Fri, 27 Mar 2026 07:00:00 GMT",
       "source": "Wired2Fish"
-    },
-    {
-      "region": "New Brunswick",
-      "title": "How solar-powered devices in New Brunswick are capturing the sounds of rare birds from afar - CBC",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW1hdDVyRjBSSGtHQnFNTmhub2tyVGMxa2I5ME5HeTlyR0k0RjdTbzFEYmtmRm41ZEVmX2prdUpqRjR0a21ha3MxRGREOUkxZkUteGlpbEM0N2dTTlZqOGk5bEh6VFEtU2p2SlZBeG9kQ2Q0UEpyelZCajFvSVY3ZFNCV2VlYUdxLU94VjJiYl82SHFOWGtMNlpxRm9tSERScDZNWmZrcUlrYzY5?oc=5",
-      "published": "Wed, 31 Dec 2025 08:00:00 GMT",
-      "source": "CBC"
     },
     {
       "region": "New Brunswick",
@@ -479,6 +486,13 @@
     },
     {
       "region": "New Brunswick",
+      "title": "New nature preserve on Ross Island is among N.B.'s largest - CBC",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeWlSb0dBSmFobmNCLXJPdHV2SldSUU9sZkRWWi15TGdKaGFVWWQtM05wNUF4b1pBZnhnTHc3SkxpNkhrZWRaOXZxdDFQT3dMNkVpZ2k0NmFXT3YxSFNXNzBYR1VnenN1dHJxMlJLcjNHQUlqY2FZbEZSV2RGOTIxNE5xZ2RTcDJIc0NLc0hRYm9SRzRZMXNmcExHNDJwUDdpb0NMRnVTNzFlaG9G?oc=5",
+      "published": "Thu, 04 Jul 2024 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "New Brunswick",
       "title": "Province a hotbed for ecological restoration 'hotspots,' says WWF - CBC",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUElCZHNHSFRTd3pYWkpiN2ZCc2RHVHFJYm5wVVlMT1p4d0dSWU1mUUtBR0tVeDk1aUlBTTFROVZqakdrN3dTbnFVRjN3Z1dfRjZhU0tzdERFdlk0UXEzUjVhMXNncnpyb211bDF4Yy1LVXlhclVEOGdHOWlxdGhENGliT0JRbkh2WmpYWjY2RThJckl4M2JoRA?oc=5",
       "published": "Sat, 15 Jul 2023 07:00:00 GMT",
@@ -500,13 +514,6 @@
     },
     {
       "region": "New Brunswick",
-      "title": "Atlantic Salmon recovery takes a regional approach - Parks Canada",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWGNpNXFrcTJtSU0tWXJsc2FocWlteUhWb1ZwbERzQzN0WEZETVc5bDV5b3V3d1J0ZTRqZUk1c21fRC1ielhnd1RhRnNxbWFBVTZsYTJOaElJbE9XVm9ybnQtLTZhVFFkbmF3RG45SU5la3pNWHN3OEwzdWRUMl9MRlVMZEduaDFZdWpSbVFOT2ZoRGtxbFNlYU1tMmp3VS12OXVRNTVLay05aUh0UURfdERvQ2hrUVMzMHJHbGRjV1gzcFM5YlUwZnZQQjhGaUFiYXVlRWRfZm43blZVUHlfbw?oc=5",
-      "published": "Wed, 09 Apr 2025 07:00:00 GMT",
-      "source": "Parks Canada"
-    },
-    {
-      "region": "New Brunswick",
       "title": "2 unique rainbow smelt populations make Lake Utopia special in Canada - CBC",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQS1lY0t1NFdoVFBZbDRzYTZBUmV1SWpLXzQxVVpiZGFldExwanQwOFRXMFF1Nl9mRlFMd3NSenVaWGtPeV9oT3R3d0czNkVSc0t3b3F1RW5tSEc5bFloQ1pXTjlneUN4UTVTaTl6ZWxUbjJPbVVoZl92THkxZ3NkbWNZcS1fcU1jbTRuSQ?oc=5",
       "published": "Sun, 26 Nov 2023 08:00:00 GMT",
@@ -514,10 +521,17 @@
     },
     {
       "region": "New Brunswick",
-      "title": "New nature preserve on Ross Island is among N.B.'s largest - CBC",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeWlSb0dBSmFobmNCLXJPdHV2SldSUU9sZkRWWi15TGdKaGFVWWQtM05wNUF4b1pBZnhnTHc3SkxpNkhrZWRaOXZxdDFQT3dMNkVpZ2k0NmFXT3YxSFNXNzBYR1VnenN1dHJxMlJLcjNHQUlqY2FZbEZSV2RGOTIxNE5xZ2RTcDJIc0NLc0hRYm9SRzRZMXNmcExHNDJwUDdpb0NMRnVTNzFlaG9G?oc=5",
-      "published": "Thu, 04 Jul 2024 07:00:00 GMT",
+      "title": "Province takes over former rehab centre near Grand Bay-Westfield for conservation area - CBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBvRk1HUVZyUEQxdnlxalhSOHVrUXZxOVNHdEgyODJuRTQwRGQxYmJYRl92M1QtSTRST0p1LVlfRTFWU2E4SzRuUENDaGVGbFoxQ09aYmZwM0VxNlZKS3hnaWdzdF9IdWVjNzdVdlJfa3IzMFZubGJZUVpzdGNheElSekZVSWFyaXdnYlB6VlFsc1owOWU3RkxQOHNMSUFMUGFBTg?oc=5",
+      "published": "Fri, 24 May 2024 07:00:00 GMT",
       "source": "CBC"
+    },
+    {
+      "region": "New Brunswick",
+      "title": "Atlantic Salmon recovery takes a regional approach - Parks Canada",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWGNpNXFrcTJtSU0tWXJsc2FocWlteUhWb1ZwbERzQzN0WEZETVc5bDV5b3V3d1J0ZTRqZUk1c21fRC1ielhnd1RhRnNxbWFBVTZsYTJOaElJbE9XVm9ybnQtLTZhVFFkbmF3RG45SU5la3pNWHN3OEwzdWRUMl9MRlVMZEduaDFZdWpSbVFOT2ZoRGtxbFNlYU1tMmp3VS12OXVRNTVLay05aUh0UURfdERvQ2hrUVMzMHJHbGRjV1gzcFM5YlUwZnZQQjhGaUFiYXVlRWRfZm43blZVUHlfbw?oc=5",
+      "published": "Wed, 09 Apr 2025 07:00:00 GMT",
+      "source": "Parks Canada"
     },
     {
       "region": "New Brunswick",
@@ -525,13 +539,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjd5ZXBQZGRxeXYxSy1RQVJpLV9mZVJmcFFEM2hYZDJGZGZLTFA0VmQ3ejFTQkhTeklPeWw0NS1MN2ZsbTZNU3IzNElxa2VhSmRlVFV6OFpaMmxVQzVPMUZ5NHRDcjh3TTFkWEdTcGJRbjlreEdadjJzcm00WktYbnlCQTZhRktseDJxMm1DWmMzSEM1cjV4NVA1MnoyTnRXdlM2TXhNTzJlQ3FDbUJ4VEtR?oc=5",
       "published": "Tue, 14 Dec 2021 08:00:00 GMT",
       "source": "City of Fredericton"
-    },
-    {
-      "region": "New Brunswick",
-      "title": "Parlee Brook Amphitheatre Trail: Nature’s Ice Cathedral Between Moncton & Fredericton - To Do Canada",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcmF4TkZWc0ZlWkwwb2Nqd01HVTIyQmdwQ2V1SWlIZlVtTGhPal9OSGZKVzg0eEVWWWhCbHVWbFowbDBFR0IzVjJnTEZRcFlsUzdxS0NPZHM0NllUZ25zVTFXVUpqWVNCSG85U0FPQjdKb1J1a0FJMjkya2wwRmY4WVpqY2ZQYkxjREM2am1lLW5wWHNLLXc5SlE0Tzk0TFFDS2hkRURxMEdERnVo0gGyAUFVX3lxTFB1dkl2Yzg5THVfRnlxeklZUjNuNHhwb1A0TGlRS1pQSTVDOGkxSzBmZ3hGalFXc2I0SUJudjVFOUIyZDdLdUVXcDJYNnRuRnpxTlQtYVgtTWZTUTAtX1BWR3p3ckhtUVZXdlFOUE5LUERzLTduajBDN3ZjVEpVT2c0QkJhd1J5UF9DSkItd1o3QnJVWTNjdmlBOW5FNmtuOWo2ZFNZSm1SSk1TeE9lMDhuV1E?oc=5",
-      "published": "Wed, 04 Feb 2026 08:00:00 GMT",
-      "source": "To Do Canada"
     },
     {
       "region": "New Brunswick",
@@ -549,10 +556,10 @@
     },
     {
       "region": "New Brunswick",
-      "title": "Province takes over former rehab centre near Grand Bay-Westfield for conservation area - CBC",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBvRk1HUVZyUEQxdnlxalhSOHVrUXZxOVNHdEgyODJuRTQwRGQxYmJYRl92M1QtSTRST0p1LVlfRTFWU2E4SzRuUENDaGVGbFoxQ09aYmZwM0VxNlZKS3hnaWdzdF9IdWVjNzdVdlJfa3IzMFZubGJZUVpzdGNheElSekZVSWFyaXdnYlB6VlFsc1owOWU3RkxQOHNMSUFMUGFBTg?oc=5",
-      "published": "Fri, 24 May 2024 07:00:00 GMT",
-      "source": "CBC"
+      "title": "Parlee Brook Amphitheatre Trail: Nature’s Ice Cathedral Between Moncton & Fredericton - To Do Canada",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcmF4TkZWc0ZlWkwwb2Nqd01HVTIyQmdwQ2V1SWlIZlVtTGhPal9OSGZKVzg0eEVWWWhCbHVWbFowbDBFR0IzVjJnTEZRcFlsUzdxS0NPZHM0NllUZ25zVTFXVUpqWVNCSG85U0FPQjdKb1J1a0FJMjkya2wwRmY4WVpqY2ZQYkxjREM2am1lLW5wWHNLLXc5SlE0Tzk0TFFDS2hkRURxMEdERnVo0gGyAUFVX3lxTFB1dkl2Yzg5THVfRnlxeklZUjNuNHhwb1A0TGlRS1pQSTVDOGkxSzBmZ3hGalFXc2I0SUJudjVFOUIyZDdLdUVXcDJYNnRuRnpxTlQtYVgtTWZTUTAtX1BWR3p3ckhtUVZXdlFOUE5LUERzLTduajBDN3ZjVEpVT2c0QkJhd1J5UF9DSkItd1o3QnJVWTNjdmlBOW5FNmtuOWo2ZFNZSm1SSk1TeE9lMDhuV1E?oc=5",
+      "published": "Wed, 04 Feb 2026 08:00:00 GMT",
+      "source": "To Do Canada"
     },
     {
       "region": "New Brunswick",
@@ -695,13 +702,6 @@
       "source": "NB Media Co-op"
     },
     {
-      "region": "New Brunswick",
-      "title": "Riverview Park gets conservation status preserving it for future generations - CBC",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFMyWDBRN1lZUExkX0VrNmZtSy16Q1ppckpRNF9NQ0V0ZkdRR1hxOFZScjJISWNJOGhfZjVHa1dSZTlmX05pT0gyY1p6TEdhcGZhcmZoc3lKRkY0QjNQUFBFeVZYcnk2WVZhbWZBWUZKZklfZlhHa2pIRjlOYkF5QWd6bjg0aEV6RXRXcTR5bGgzLVNVZmNTUTFnYw?oc=5",
-      "published": "Mon, 09 Jun 2025 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
       "region": "Nova Scotia",
       "title": "Over Fifteen Per Cent of Nova Scotia’s Land and Water Now Protected - Government of Nova Scotia",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0lRNF9lWXJiUjRISHhuRHl4YTFIbHdicmhqQWhoM3JTWUlYbnNDT044emlsUjVzX0dia19XZ0c1N2NScFdxTjBzZmc0dndydXI5MDR6eGs1c1Ayd3k1aVZZa2Rrd2p6eUhSYlQtRzFzM2JtY3NQcmFlcHdDZm9oanlVMXE2QUdlY1ZYNmczMTZEaW1DaVc1MWQ2R1Z4TWVqQ2c?oc=5",
@@ -759,6 +759,20 @@
     },
     {
       "region": "Nova Scotia",
+      "title": "Flocking together for Nova Scotia’s piping plovers - Canadian Geographic",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXhfZWZXVVp6TUw4MlZCa21GTHFmV29nYWtMM2pibWFfLVZGVEw5RlJWQVBpcHlaeDZ0aUNtcWU0MGJPeG5HX3JyeXpiWTN4OG5JMXpnUUMwZ0xnQVUwMUNxR0ZuMk9iZkh5ejRxRTEtaVBhbW1NNjl1S2w2eHEwZTROVDA4OUlSU0ZFZmxPeUNrbnM?oc=5",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "source": "Canadian Geographic"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Master of Wildlife Biology Student Builds Rehabilitation Skills at Nova Scotia’s Hope for Wildlife - University of Guelph",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa3dkS2ZNYzRKTkVVOEZsZVNRTzBxWGJLNXhsaWtJVF9oeW15MjNKV2tLZWM5LThxMnVhVm5ncVBsZTB3SmtlamdEMll1b3hjcW9nbWNUa0daWl8wbmQ3Y0xIYW5xRHRscjZPdGx6OTVoQUR2SkpicERyYy1HTFRSWXdTeWlNQ0plUWhHRVdINkRnTEtfbmI2YVJDSkpoNWRLNG50TDBocTFDS09WaUpGXzM0WTE3Z3NtQ01tVzh5N2NHVXJkWHZr?oc=5",
+      "published": "Mon, 06 Jul 2026 07:00:00 GMT",
+      "source": "University of Guelph"
+    },
+    {
+      "region": "Nova Scotia",
       "title": "Nova Scotia exceeds nature protection target, designating 15.16% of its land and waters as protected areas - arabcanadanews.ca",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZkVJWUVBWXRNNTdkVm9FQnp0WnBkeThfMkYzS2NZWGprZUtZaUdrZTBGeFhBR3FXaXMyZS1xLXdZd1ZGZHFYc1Q2VVdmVkxLVUt6cFFGUWZORG5OS3hlYXJSU25ZWUdFZktqTDVxOENuZHRRZ0EzaDJlNU9fc0w1YVBKOFdsdkRNZUlHeW51Z1dUOUtIbU1oSVpvaEVFWUJQUkhzb1gtLU1EaFpEU2N3RUFVdkhCMUZvX2pSSlFXN2xXMTNaUEY0Y1VhRW1uN2wzZnZRT1Jhaw?oc=5",
       "published": "Mon, 14 Dec 2026 16:57:51 GMT",
@@ -773,10 +787,10 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "Cape Breton University - New Children's Book by Dr. Katherine Jones Inspires Young Nova Scotians to Explore and Protect Local Habitats - Education News Canada",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPdXFxVHc5bFpRM3lfejc4VmlQOWl1SHJIN3dpd2RZNUVyZzRyeFIzaWI5R0czcDBGbTBVanFQTmEwbkVlUGFoSFAzZ2pRV0NvN3UxNmlVYmNHOUxCRXNTc3VmM25FZmRKWGJ0a2ZIX1Y5amRzNWtuVktqVEp1bXlQMlpoY3hQQjN0ZWI5TW90a24yX1lDdWlSRHd0WFNuS1RUWVpXM00tQVktenRvZGFtRENmRWxqOVVqamNkcURycVFtZW5wQTlhc1JHS2pPcXhQNWVndkhFd3VocTlhWkl1OUJhZVpRMjk3QW5YcVNzdkx2eEE3UERMbjhxU2xYZm0xODZvMF9VRHNrX2VOenBqaDAyc0RUZzFOMUE?oc=5",
-      "published": "Fri, 11 Dec 2026 05:04:24 GMT",
-      "source": "Education News Canada"
+      "title": "New Nature Reserve Announced; More Land, Water Protected in Nova Scotia - Government of Nova Scotia",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkE2M29CMVRlMUludFJjTk0zckJWSml1R25WQ280Z0YwRllzOW5kR0N3Q0xPQklWYXlHakFWMUpCXzRtQjVEOGhsTzNfS1B3V21adUVuODlPcF9uOUNQbU1UTXFDTW1nQkktMFpQdjlpZTF5THM0VG45aFpwNE1mMUpYdUU0a3RTMndBd2hnaDhaVEdpOWFyWWVhUzZ1UXhHaTcwX2xqaWttWjA?oc=5",
+      "published": "Wed, 27 May 2026 07:00:00 GMT",
+      "source": "Government of Nova Scotia"
     },
     {
       "region": "Nova Scotia",
@@ -787,27 +801,6 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "Flocking together for Nova Scotia’s piping plovers - Canadian Geographic",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXhfZWZXVVp6TUw4MlZCa21GTHFmV29nYWtMM2pibWFfLVZGVEw5RlJWQVBpcHlaeDZ0aUNtcWU0MGJPeG5HX3JyeXpiWTN4OG5JMXpnUUMwZ0xnQVUwMUNxR0ZuMk9iZkh5ejRxRTEtaVBhbW1NNjl1S2w2eHEwZTROVDA4OUlSU0ZFZmxPeUNrbnM?oc=5",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "source": "Canadian Geographic"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Look: African serval on the loose captured in Nova Scotia - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGI4UWp2YjBoX2d6SV8xYnAzTzh2bVJ5clRzVFB1X0Y1RDVJNk5Db2VOd2djX0w5VVVVOWtka3FWcEVDUHd4RXhtTmFxeFl1eHZDSmVncEtRTEk5R0RLSEo5b0VjUmdVRnNGR3YwN1BGUTlqWjdrSkxCR1lZb3Z2RjZHSlFGNC1YQjRRdkN6VUJZSUctcEtvaFZUdlJKb0xFTzh3ZzNXOGRmN090d2hPMzRR?oc=5",
-      "published": "Mon, 14 Dec 2026 17:11:34 GMT",
-      "source": "NewsBreak: Local News & Alerts"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Freshwater ecosystem conservation - Parks Canada",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGF1MlJPSWR3VC1PN0VEcGl0U1poaTAyVTJCRll2QUhkdlVhQTI2cWtnTDlWX21qTmp2Y2d4eEdvbndSYXZLdWJ1Vkc4SlNUNXg4U1A3TTc4VXFFUjNjX2I2Y3FhYjlLeXc0NnlQblRnbXlqU0ExTnlfUXNaQkZVRWZsRHM1RmpSaDBLWjNLTzkyLUkxeGEwZnVn?oc=5",
-      "published": "Fri, 27 Nov 2026 06:07:59 GMT",
-      "source": "Parks Canada"
-    },
-    {
-      "region": "Nova Scotia",
       "title": "'Put Nature First' initiative calls for 'cultural shift' in Nova Scotia's relationship with the environment - Halifax Examiner",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVlRENmQ5TzgycllfR1hYb0NlY0FvNUJPNUZsWWZkUy1oY25sMWlhWDdiMVhYU2FfYzdlQTlJMXAwRFFNai12azY2X2NESzRnRmEzVzNqdkdqbm5CMXA2N2hBcjNCakROS1FtaXlFc0ZjX0pBSDVqNzR1RmNodHByNFR5YXg0UHRqQ05KNWlLOUNiRlhfU1paTnA4U2M0MjNzR2ZuZ2htWWs4eFhGVG02TmtxMndHQUthaTFDc2IzdDByZ1cxNDZaWmFQSFF3dU1feVR2aXRySWFWUkRONVRj?oc=5",
       "published": "Tue, 03 Nov 2026 08:00:00 GMT",
@@ -815,276 +808,10 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "Public Consultation Opens on New Protected Areas - Government of Nova Scotia",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVjA4ekxZVzB3Zmg5QmJLanpLRFpnTTVxQU9WSjdDMmF5R0hVUVZXeHg5d0tVVzNzbnhOUjRxVEVTVDk4eTA5NEZ2RmFUR0MyRHdjdllCM1ZfTVNhczhQYU9OdVNFMDFiMld0bHg5OGVQTkZxdHcxTUdsMm5tVmpDQTloMHBKekY3T1RBZ2t1dw?oc=5",
-      "published": "Fri, 21 Aug 2026 07:00:00 GMT",
-      "source": "Government of Nova Scotia"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Ensuring a future for American beech trees - Parks Canada",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXl4bXY4R1FzUmRsUldTT0tkV0l0WnpWU2JyOXNEdzB2bDA0M3BpVHY0am1fN1k1V2NuWk1iLUVhNlA1Y3RnM3dkb3lJSDduajJkVnJZczc4d1lVRVE1Y25odUhnMld5WThWd0FxVWxxWDA4enZGeG84YzlJQkYwbVVmajgyU24xeDVKeTQwLTlTM2hfMEItUXZR?oc=5",
-      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "source": "Parks Canada"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Protecting nature: How Nova Scotia left $5 million on the table - Halifax Examiner",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3lEeVVvSDd5c2xUQVRxSjM2WFBwclRRNkFER1kzdXJzQjdWRXgxYVlObXIyUE9aYUhDWmFuWWNIb3hNVGtyNXBOejZPUFdUNDUtUDVZVXpVdkFvV2Y1YnUzMmtRMTVzYVk1YWE3QmR6alE4eGgxZ3ZtWmNidmszRUZNeUFDQWdObVYtN2FBV0ZJQU1VZXZOcmdPR2d1cUZZSDMyN0ZIaEM?oc=5",
-      "published": "Wed, 05 Aug 2026 07:00:00 GMT",
-      "source": "Halifax Examiner"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Nova Scotia unveils ‘Support Our Troops’ licence plate - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHdrc1lUWXlmM3lnVVFXeDd2dFNOSWVjUGxqajI1UllkaEtETndLMjNOam9ONkFmT0JTYVhVNFJDbmRJMGM0OGtnMFoyblpYRVNXeHNRWGZCZ1VIaTBBX2U2TkJQNjRzUXl1UlBtcUNFcjk0UmRzLXZkQzNxcmxzTEZuUG9saVBScWh1WG5JbUJpdnpaSmdRLVp3WjA3dC1TN1RRc0Q1SEo?oc=5",
-      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "CTV News"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Non-profit asks Nova Scotians to ‘adopt’ a bat as part of conservation efforts - Halifax - Global News",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zRGp5MVhHZ042SkpfMmlhSUF1WFRxNmJzWENjeGJKM3B6djNKaEUyV3AyVlJqZGc2TWJpeUZFakZENkoxeS1mTTFPZGJWclU0YTAxSFhFYXZDU0llU2ZnVXp0VUxMc0EzNWxLbw?oc=5",
-      "published": "Thu, 22 Oct 2026 07:00:00 GMT",
-      "source": "Global News"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "New Online Option for Hunting Licences - Government of Nova Scotia",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMk5XbEg1NlB5M045S1BKMm9QcFdIVjB2OTh2bWhhckFHTjZDblV6QmpPZndDZ1FFeHJLdlp0OUNGZFpveGtqdDN3aVNJQUtySFpFX2FaTF9faDZXaklDb3o5N193dnlJZXFKbmsxOEFpZlR0ZXJ1c1RMSzdUN3hlag?oc=5",
-      "published": "Mon, 10 Aug 2026 07:00:00 GMT",
-      "source": "Government of Nova Scotia"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Canada advances Wind West to bring major new clean power to Atlantic Canada - Canada.ca",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcmtJZnJBaTRBQlBLcnBDQm05R3BxVkh1bGhaTldkS0hOTVMxQ1kzeC13UDdZYWcxRVVSb0pRNmJMNkpHOGo4MW5JRTN2MXhvX2ptdmQ2dlFjYnpYcUJJN0Q1X2VtQU1LUk02SW5wNGJPSTM1TWZXa3VzX09IZTZFd3lfN0RWdjBWdF84eHVNaFQ5WjJhbjlXMzJMampvTGEta0gwRHNVcGpPYmlHUmFhdmlVd0QtaU9xV2h3cVpxRmZxXzVHdEJjdVE3c0k0NnlrRDc1ckRFcXZxV0E?oc=5",
-      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "source": "Canada.ca"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Master of Wildlife Biology Student Builds Rehabilitation Skills at Nova Scotia’s Hope for Wildlife - University of Guelph",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa3dkS2ZNYzRKTkVVOEZsZVNRTzBxWGJLNXhsaWtJVF9oeW15MjNKV2tLZWM5LThxMnVhVm5ncVBsZTB3SmtlamdEMll1b3hjcW9nbWNUa0daWl8wbmQ3Y0xIYW5xRHRscjZPdGx6OTVoQUR2SkpicERyYy1HTFRSWXdTeWlNQ0plUWhHRVdINkRnTEtfbmI2YVJDSkpoNWRLNG50TDBocTFDS09WaUpGXzM0WTE3Z3NtQ01tVzh5N2NHVXJkWHZr?oc=5",
-      "published": "Mon, 06 Jul 2026 07:00:00 GMT",
-      "source": "University of Guelph"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Nova Scotia town lifts water conservation limits first issued after dam break - Toronto Star",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQlhtcFVQd0V5aUlXNmFTSlZpVHlfdmlEdDdwUW84TV9UcVpNNEU2bWswOXhUX3RSUzF6N21FMXhWVmJHbnlYVVYxLUZ5VE52NVhlcnp4bVRpcWNEMEgyR3p4QUs4OS1HWFZ5TWNwc1FmbW5Jblp6cFV4cWFaNUhhZUdxeldWRUNTVDVoclVOOHh4d1VCdHk1b3hUWjV0SExQeWpRUnJUV2pLOTM3VEZMUjZ1NFF3Nk80QjdUbEY1U0lNeURtV0xyLUhISVl2UHdJdUNQTENuQmFPZUlKWnlQT3pBY2wxNWpLcDh1Q2diUGhWQ0tBSkN2emJhLTQ0ZUVRTWhrLXlR?oc=5",
-      "published": "Sat, 05 Sep 2026 07:00:00 GMT",
-      "source": "Toronto Star"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Collaborative stewardship with Mi'kmaw Earth Keepers of Nova Scotia - Parks Canada",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHItRnNrQ0lqeGs5Z1R4NUwzUEZXX09CRFFIN3NRNlExMDJiZDBEbkFvVmJtZlFTU2NwV2t6aS1tNHA3eGxhZ19KRXgtSXFvRjVnWmtBekZkYkVSdUk2TWEzaTBtTEVCWjVFaTJwQVdPUHE4OVVBM19ybDhNc09faDEtc3lGS1cwWDA5WWl3?oc=5",
-      "published": "Thu, 17 Sep 2026 07:00:00 GMT",
-      "source": "Parks Canada"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Taking bats under our wing; Conservation and preservation focus of Adopt-a-Bat program - pictouadvocate.com",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZXBKdEYycW9SNDhzZUtfbmVjcy1UZDFOX3BUUkx1UHlpVWFfVDZPR2NacW02N1phcDZPU1A1WGRsbE5KSmx2cS1KSW1BcnVmUVViZTJtemthMnU3RTNaUkRRb3dsTUJIdTRHV3hGXzNjUjdhc0ZuNWFKd0tQelRoOW51b0RFVTlTWW8tWmRKLTR0RmRLNnhHSWZULVFZbFJySGpnRi1RTmpZTHlTWjhFRklYN2VlbjRBWWN1Y0MxX0FKampkVGk4V1JLd0F2Mml2Z1ZYWmZSeUNYQlU5c2lfZ1ozRG83aE8xMVh0em5ja0JIMUZRUE9hZ3dnTWNoczhY?oc=5",
-      "published": "Sat, 31 Oct 2026 07:00:00 GMT",
-      "source": "pictouadvocate.com"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Mi'kmaq communities push back on Nova Scotia gas plants - The Narwhal",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrTlBQZ00ybDhrUVE5TTRVbHlmejBiTlVEcjNvd1FPMFpMbk1YbU1ET1p0Y2dyOU9UbjI4UE1MLVpkaHdqeDMzRW9ERWV6VTBIdzVyZkJnckNBRmlFd0huTTA5NHN6NzFQeGdQNVhWYnMxQUU?oc=5",
-      "published": "Thu, 24 Sep 2026 07:00:00 GMT",
-      "source": "The Narwhal"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "N.S. government tables omnibus bill aimed at public safety - CBC",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOENHb0o5ZVJ0RVQyNmlBUEU1czExOHR3Q3Z6MnJzWjJ1VW5jd2I4U2F1VWZsSFhyOUR0MlNIeTBWdVpHQWk3Ymtib2ZGUjE0WXlOdENteDZIRncwTVEweFgwTGtvMk80TGptVUNHZUFSalBNZUlBRXBDelV3cm9mdDZMeENxZUcySHE4Qmd6TlJ2Zjc4dkVwN1pNVE1sYnFsNGhCVW1tRVQ0VGlGN2pBY3R4cVlVQlVTUlhjNm04MTUtUXNpd1NN?oc=5",
-      "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+      "title": "Serval cat trapped after several days on the loose in Halifax neighbourhood - CBC",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ0RiQUU2RmpwYjJnSWVjVHloX1gwOTBYb2VCOFV6TmhaWVhjbDY0Vk14NURUTlRLZHp5Tjl6M2Z1WWlTbGVrNTloUWQ5bl9RODhQOVU2bk1iWjdOV1Y0cUpwWXBNbDhhY1NaVEgweWpGVWxCcVY3SGpFRVZkOW9vMTBvaWhldHppb0hUUVFsOENwYllVNE1nbWY4Z3RwU0szMkd4UVBRRHlVYUROc0g3dXJwX0duU2F0clpmazlaRVNCU0ZaYWww?oc=5",
+      "published": "Sun, 13 Dec 2026 18:22:18 GMT",
       "source": "CBC"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Thousands flock to Hope for Wildlife open house - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTXk0NUxXUHJCVFdGdm9PTWtST01ERVJMQUJ1Q3NsR3F6Z1Uwcmo5TzRBWHlvTzN0QXVTNEpaV29YeGR5cG8tWW8xdXl6bjhiQUw0SVo2STNrbjFQNEcwdzVtOGY5TzdOZ3RfUkQ4NEJFcUtMdk1YS1ZPQkUxa0VyZnlmdTQ3amtiSGxBRlZjMXRsaGNtUVZHcHpPZzBtT0xENmc?oc=5",
-      "published": "Sat, 29 Aug 2026 07:00:00 GMT",
-      "source": "CTV News"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Natural Resources Department still trying to capture Hammonds Plains' Limpy the bear, get him to wildlife park - Halifax Herald",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUV9CVDR6S3hXN3ZNOEJPYlFiRWJ1OUN1TE1hSjJDYWxhWkNaMERkUmxod051Wm9yY2loalpFLW9helRnTlJxWWNwVU1jVlhJZFo2dVBSRGp3SkRkT3hmb2U0Skh5RkE1TGdHb2c1LWlCb0IwdGRDX291VUNPX3A2MTZzT3htdw?oc=5",
-      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
-      "source": "Halifax Herald"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "New signs at Shubenacadie Wildlife Park feature species names in Mi'kmaw language - CBC",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNczBYSzdSUHRQQWJMX1dJaFhYYnQ3WVJSR3l5N1lwdGxTUXRJaF9fNFRWQ0VZTl9qM2JzT004WURtUzkyajVBSWtTenZqX1BzWE05aWpJRHlRRXBkaUJJTXhyWmtBbE41NURxYUp0STZJS3YzRi1mcVZkY3RFbko0MW1pLUZvYjZPSU1tanVSZ2Y1UDNYZVNIV3FEc2poZUlad0ptWHhSMmRkUTBWSE4yTkpVbE9Da0Nva0xLR0I0SUFSaFJ1ai1FN2V3d01pdlk?oc=5",
-      "published": "Sun, 11 Oct 2026 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "UPDATED: MCANS requests wildlife toll; province says no increase in tolls planned - pictouadvocate.com",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNzNzbm95SmFQeXc5NmYybFlyRFloTHZEdlZfUTRqSGhYaExvR2lDVk15NlpNeVdWSmRTOE1rSFNSSnJtSTZjT0dHcy1qaFBUbWtONE5pb2o5ZC1WRG9YZ2hYRnVvR0E0MFlpRnJSMDRoR3V2ZElua3c2VEtIOS1qb0N4bnd0WVg3MkpaSGZYSW9MS3NlczVOMFFiczU0SUtIdXJxbWN0eEF0d2VRVU0xRWRadm1ibE9KOUVqQnYzcVpLWk9yaDRYQS1qSEx3ckxEVkNTSUM5MkVtRmlBbmd5SDRBc3ZBa3h3YW9EZmE4YTVHVHpNSW9SUg?oc=5",
-      "published": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "pictouadvocate.com"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Mandatory water conservation measures in place for Town of Lunenburg after dam breach - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHZGbmVRVnZPdHlrTmx6SGNqaUVmQXhYdkpLWXkyWEYxRnh2c0RELWZ3aDBfWlhJbWdJSmpzQ1VHU0tXUDV1bDZGaFgzcTNZVFVMb1dKTWhxNkdqWi1sdmJpU0IxT0VORlhGWGlybWpzQlZsQVM3cXhsXzdORE00M29xT1RadzVaVW5uZzBWUVRKZnpiSGE1TUNQc1V3VllERmJNTDF0SDZXNXc?oc=5",
-      "published": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Nova Scotia moves to designate 5,100 hectares as new wilderness areas - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1RjdkUyenJ2TmhRYzUteTVRT0RoVlhKLWp2QjdrMUx2TGMzaUZrdURIaHFSYjJHY2NBUV9ReW9mUkxTbTdkay1FMjhOSDZBSnk1c2dOaXFfU2tjbzZrNHNxN0NjNWgtU3htcU0tc1V1ek8zbFhTMzhOdE5RV0ttc2tUSTBWM0VIUlpYOUVMbHh1TndaZ2RfVHhvaFp0YnVaMHJ4R2RtU0ZGNlBGQjFnMUc4Y1BhdGtNNjkxREZn?oc=5",
-      "published": "Fri, 21 Aug 2026 07:00:00 GMT",
-      "source": "CTV News"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Scientists want you to send pictures of the bugs and plants in your yard - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYldiY3p4WlhpeTVvVC1VcHpuZEZITXdmX0NBa2RkWDBTaWF2TlBfSHptaHRYS2JKMDRFR0VjUDd5SV9tcndQbW9HS2tlNlZDcmwtN1pDcVE2SEZ0SmNQREVBM3NNOVYzNUpaZVJvdk1maHVOVERoamFFRmNjOXdqQ2Q3OS1neWJ4aVBnVlVtM29FVF85ME5VV2M0eTNfdk1Nd0ZKM2RFaGNlU2VfaU1CeXlSaHBYVXpmOG5vUlNEZmdMM2paRE1r?oc=5",
-      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
-      "source": "CTV News"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "One in a million: ‘Nature chose her.’ Toddler faces 40+ surgeries in her lifetime - Halifax Herald",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPR2JfbnBTX3k3THJOcHRNckNfTEZBVFcxeC1IM1VtR3BfZS1hYkRnNW5rVl9URG4yQ3lNSlF1aWthcEEtMTlHb2VGU1JPYTM5YjRCZjF6LU85NXZMNnFnQlBnVmQyRXdaOGdJY2pfSTY5cWhhY1pHc0RUaHpkM01PY2VIdjBPTWM1UVpKYVdtajRJY3JmalRQM2kxbzFEd3J3QzBpZ1RGbEpkTEdaM1FIcUlSLXl2NjhVRXNuWm1GZ2hrLUQ3aG1Ydy1jMzA?oc=5",
-      "published": "Sat, 31 Oct 2026 07:00:00 GMT",
-      "source": "Halifax Herald"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Water restrictions lifted in Lunenburg, N.S., after dam breach - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3IxMGZ5YUs3Ty1CcVFGZ0FzM2JLUHdIbHQ2bEtLYm4zczVKU3NkMXZ0U1RDdl9rLWwyV0dZbzQyOWw1WXhEOFI1YWo5cVNpMlE3eHhxVklMS1NmU2hLendtd0FqN2twYjk4aGdxajN5QURnMW9RRnhsRFBhUkhxbUpmeUxIeV9ja1dQSVhUeE5xWGFITnRrNXJ5eUVWelZ4LVVoNm9UdWU1emlVNVQyeGRkLVFTYUc4cGFkeXNPVkpfOFA2?oc=5",
-      "published": "Sat, 05 Sep 2026 07:00:00 GMT",
-      "source": "CTV News"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Could a proposed development in Bayside be a repeat of the Eisner Cove Wetland controversy? - Halifax Herald",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUljalBGU0hCSkNmeUtpN1BBUlczZUgtOXZaOFM5SGNHTGtwel9CX1laMW5mQkt0end4RU9wSVpsekM5VGV5Q0lpOVRuZFBHTDVwWmtiVDZycVk4WTJEM1ptR1dUNnpfSC1rUHBmTzhlaUdLLUpKLTdBcE5HY25FUWFWYjJuaWx1RXpfZS05VVJpcEZmOVAtX3N0SlNzaGRqQjdiSkYzNnoxU0ZXTEE?oc=5",
-      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "source": "Halifax Herald"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Scientists want you to send pictures of the bugs and plants in your yard - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlh4ZEJjSm55V3JTNnFiVl9lT0RIRm9PdUo3MGw2WDVCc3I2NEw0ODFBbWdPUjVaTldYRHhHLWNBdVlVSFpTLURlTEN0T2ZXQWFFMTFrck02NHZEbmxxWlFCWi1sdVhLZkpvbVg5aGJKenhTQTB3REVwUXJ1UC1RSVIxSm9QakJxQ2tiNkk4RTdQTXh0Q1RqVTZoeXh1MXEyVlRveXpvT29KellicGVVUWg4dnNiRGVXRzhmLTlneDdEWWs?oc=5",
-      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
-      "source": "CTV News"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Nova Scotia business accused of buying illegal lobster denies allegations - CityNews Halifax",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQakpKZHYzcU9jVWdMSF9KLWllZ0l3c2Q1NjJGeWk4Y3N5RGtlbWNNMXFITFgtZy1venRxMGRxZXRQYUVuTF9MS0ZXM0ZnZE1ZenJrc3ZwT2diWWxNNDdvMWZabG1Dc1Vxd1lBRWlMdHE2NFVXUnpQRTNtMmtnYlkzeDJJUEdudzFqeHF1NnJ4b1pZbHNUZ0xuWHNYb0lGM2Z1NmRSeXU4WDg0ZnZRYzNNQ1FiOA?oc=5",
-      "published": "Sat, 17 Oct 2026 07:00:00 GMT",
-      "source": "CityNews Halifax"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Two lobster businesses facing charges for illegal buying in Nova Scotia - CityNews Halifax",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYksxWVNNRUlHZldzMUR2RkcyZVZFb054eHBxcWZvLURaTWFzOXZoN09YWkFleDg4TDFVZkRDWHM0OHN5ajFhWkZjb3NTeXV6NmtleG5pZWZIYUFsRkNLTDFEVjhKNy1SbThVSTNVdWhyMFNFR0NVY0N4ek9wT1k4Nm41MU0ybkxCRGdPT1F6TFVDbWhjSWg4STd3Y3k1NlVpTHIyVFdPcHlWU1pnWGluQg?oc=5",
-      "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-      "source": "CityNews Halifax"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Applications Open for Antlerless Deer Draw; Age Requirement Lowered - Government of Nova Scotia",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQUVTMElxWGxFZ01KUFI4bGE1UlV3ZW55QTI0bmRsZUo0VVIwOWVfTXdOWHZoZGRPUkdlUTBBS3h6cHc2RlNKMkF5YzdWZ0twM29MS0Q4bWJjMzUzbnJXWlVYS0lzU1p0ZHBSSmFGVFlCekVaYlloTEktdzNhWEVZRk1qYmxhTWdZTXdFbEo4RHRLZi1CQV9YV0tQZ0dhQTlTN1d5OTdn?oc=5",
-      "published": "Fri, 03 Jul 2026 07:00:00 GMT",
-      "source": "Government of Nova Scotia"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Lunenburg, N.S., to ease water conservation measures two days after dam breach - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTndkWTROZE03TEc5SHdOSGo2aVhuMzFRNFBQbkdpSmxyRnNWZ0Y0eDBzV0JoY2xhSzZmNjAwYm11Mnhxc3RvYkpKQ08zOXRDRGFEUklCdFp3aF9STmo3UXJZVERZa1FFT2FIU3JiMFBLSWFWV1V3OUNNQ3ZRQkh3a2FQU1owdHZqaWZxVFBzenoyeXYwcjA5TFBjYlFZS29qOWdZM1RBeXE5VzhBcmdLR1dqaHp5SmNYcUVIV2RPLWJSN1Bka1gwOWhHaTBnZFdPb29QdmNGYzM?oc=5",
-      "published": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "source": "CTV News"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Charges laid against two Nova Scotia businesses accused of illegal lobster buying - CityNews Halifax",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFZHNTNjOWk1SzJ6VTRSckx2VFFZT09IclpvWVV1R1RtQUkxeXF5RGhvZlVIU2JUa2xreWV3eDNQTW41aU9hMU1fZmpTUGgxQVY0SXl2dnNGY1VqOXFmcnk5YVNKM1NUdFh2aXAxbHVtd2thMVl1amJMREVUU0hQUW5rdWZmNEZ5M1NOSkY5Ulo0NFJoNGhKTHJ2RzFBaENUaktXV0doX2w1NF9sRElfMnFObzJvV3lNWXFEZ3pR?oc=5",
-      "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-      "source": "CityNews Halifax"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Crews contain, stabilize dam breach in Lunenburg, N.S. - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaGJ3MHdzRFZZRFEtc0pLY3lSUEEtaGFBU3pKYndTWTRSVFJmNnE0TDhnQlE5VnA5ZVVqM0FuNjZuemE1V0JHWFNMOFQxRE5aeWlKRjF2blBOVnJ2YXh5dVBMMVZudGFsYlBaaTlQR2tuUEdEUlRJQ0g3ZUVnNkY3Yk8wcXFEblNDR1dIWGhyQnFkVTJWT1ZFaHZtRk56SjBTcU9sbU9LQ3ZoWU5aMVFhYzh3bzNrakNIcDV4cnVZV0dsd2JVREp2SVFYbFBKMEFVMThNMGdVME4?oc=5",
-      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
-      "source": "CTV News"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "'Stewards of the land': Cape Breton groups heralded for salmon conservation efforts - CBC",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ROGF4c1BGM05VN1RNczdXVTVTRTNkRXdqYVlHX19zdDBkNTQ2ZUNnSEltemdBX0ZDcXB2QnVmTEFCOFlGeHV1LTU4bERTRG1UbTZGN2QxRVdDcnJCc1lnbmVBWXctUG12dlpWNlV6Mjk3X2lsUFlIQmhpNFlHV1k?oc=5",
-      "published": "Wed, 29 Jul 2026 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Farmers moving to Nova Scotia where farm costs same as 1-bedroom condo in B.C. - Global News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXEyVjY3Uld0OWRiQWd2WnR2ZEJOMFNmMmY2eENwbW5zZ3g4RHFfTklEWWpNYWFkbzhBUDBRYldvSVdvYjl1eHR5cW02SEVtLWh5RUV3U2llM3lTZUVCNThXTm9ua0FTcXUwTjVQRTFtV2tucE9PQkFpd3RGOEk2OFY1OEM1Q2xwQks4?oc=5",
-      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "source": "Global News"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "The Largest Artificial Lake In Nova Scotia Is A Freshwater Gem With Fishing, Wildlife, And Paddling - https://www.islands.com/",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVpoUWJUd05xLWlTMmY5QVRoRnM0RmN6bi1LaFROLS1ZU09vS1pOQXVaQkw2dFJEY2RsWC1CSVB0YUQxc0k0NUhrdnBSR0NmUEZwUUJHSHVrRHN4TW40LXo1THgxVkF0bnA5clVkX2dIaUJpRDk3cUR0Q0twMGIzbXdBeEJoOUlwSVRvTkw5QU5sendGY05PVGpGUGVKREo2RGZhZDFsVXF3RkFQRlNlcmdFZnpPb0h3Y1llNExoaDk5QnhyQ0t3LQ?oc=5",
-      "published": "Tue, 08 Sep 2026 07:00:00 GMT",
-      "source": "https://www.islands.com/"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Under An Hour From Halifax Sits Canada's Fun Wildlife Park With Scenic Wetlands And Trails - https://www.islands.com/",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSmRrbFZKM1JDQ2lMM21YRTVqN3ZQbDUtVkZ5OEsyV3hnY1FrMmVwS21mdXBycWUtUEZxZmV5ejRiWTNDemRxOTJsaXhnZVZ4TUJnSVNpc3VhZVlVTWo4ZFBjQnJ2QXhuMkZpbXJ5S01HZ1M3TmdTRmRNRjJLTDRsN01EU0JYQlhmdVpQTFYzOE53d1BvVXEzRkdsVThJXzJjUWhySlBFVk96TUNzN1phUHV4SkZndWRPVzd3NHYzeFB2Q2NVdmV0eGtXY3hPTmlqVDA5SjFENTQ?oc=5",
-      "published": "Sat, 15 Aug 2026 07:00:00 GMT",
-      "source": "https://www.islands.com/"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "N.S. seafood processor wants accuser to name names in $10-million lobster lawsuit - CityNews Toronto",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX29Oc1NERXd0MzRnZDJDNWNRVmNjdFFSVUhwYkxFazhwbDNFV0VKVm50ck5nUFRmcXRCaFJXVkVpTmhCN3pSSmlCV3RWV3FNUC1mTmo0NXB1OXRlakoyV2xyajl1cXNXc0FlTlFzZDU3QldacWh3TnktWjR6UUx5bTZiNVkzVVpjRTlyNUZuaXBPeHlwMGRGajVkNDVhOE1OWkZZNUloVEhJU3hKY0NnekluS0JqUFNSSUk4?oc=5",
-      "published": "Sun, 20 Sep 2026 07:00:00 GMT",
-      "source": "CityNews Toronto"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "New Nature Reserve Announced; More Land, Water Protected in Nova Scotia - Government of Nova Scotia",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkE2M29CMVRlMUludFJjTk0zckJWSml1R25WQ280Z0YwRllzOW5kR0N3Q0xPQklWYXlHakFWMUpCXzRtQjVEOGhsTzNfS1B3V21adUVuODlPcF9uOUNQbU1UTXFDTW1nQkktMFpQdjlpZTF5THM0VG45aFpwNE1mMUpYdUU0a3RTMndBd2hnaDhaVEdpOWFyWWVhUzZ1UXhHaTcwX2xqaWttWjA?oc=5",
-      "published": "Wed, 27 May 2026 07:00:00 GMT",
-      "source": "Government of Nova Scotia"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "An Oasis in a Nova Scotia Food Desert - Bluedot Living",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1ZXA1QXhIeEtKanJDY0FXSWtyOE04ZlVIREZHbmMyNGtjbDM4M3E5QXBvQ2VKQ0VPVjJYaWsycjRmTkVyTnZ3MzAzQVhITW4yVU5WNXd3V1dyczB1aDdQVm5tcXhYejZOejZKTzE2WjJwQQ?oc=5",
-      "published": "Mon, 13 Jul 2026 07:00:00 GMT",
-      "source": "Bluedot Living"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Nova Scotia legislation aims to support victims of intimate image abuse - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYmlkTWYxdzVPemFuYVhkT3drNTR6WV9ZVl83di1kYU1PSlpiX3k4SmlrR2ZXTmpHUDdjUHhvNG9qTmhRTHVjX0toSzlNQUZHNW12eTRucTFTOWdtVTF0NXBjZGNXVUVUR2xzVTN0MW1UZjJlZzNxNktKTG51RklPSWcxQWhKbEpES051dmNpcUJ6U3QtbFhWX1RYaThabkM5a3I4U2lMRTZ5eURZVkhjZnR6OFZScTltYjlRNE5NbmhtQQ?oc=5",
-      "published": "Thu, 10 Sep 2026 07:00:00 GMT",
-      "source": "CTV News"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Nova Scotia beef farmers highlight the importance of local grassland ecosystems during International Year - PR Newswire Canada",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbkN3X0Ffd3A5QzF2YWg4N1ExUHpCZmxBSmt3U2huT1I0YllrVVQtRVVHSzRPQU1PbE1Jang4SlZlS3YwRnUzeVRxZTEwNG9PeHZYRlNucVhxaWI0b2NKX0l1emhfdXNRZm0xNWJVZktnanZ2ZDZ0bUFtYUUyb0ZjeFVfMXFRcFU3UjRETmRwS0l1dEpJN0trOXhTQUgtOXlxNmtaTnFocWlfWmVGR2I5SmVNT3pYeUxWYlNXa2wycnpscWwzMGowWjgzVGdkb0lNN0U2WjBxbkFfcmhnbU1iZ1BaakM1TFA0VTRldUlsbw?oc=5",
-      "published": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "source": "PR Newswire Canada"
     },
     {
       "region": "Nova Scotia",
@@ -1095,10 +822,45 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "Retired wildlife biologist Bob Bancroft wants his name removed from Nova Scotia Forestry Hall of Fame - Halifax Examiner",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcVFyaVgtOHJjUURwMkk1Vlh0aXlqLU1RZEFnZWRUSllMNFJSNFB4RFp0SDhtT3hCSWJLYXd1RG1GNXBhQUxQYlpmOW1rczIyOTIyMDNHdVJKZDlhWWllS2FJeXlVUENYb1hrWWp3RzBVM2l3Nk44ZkdTYWFlazNMTk1BOE9GdkZrcE1SX3FXdEZ2RVRUTDdLR1hWZFRJbnZQX2gtUmpJR3RHRHlsXzE4Wm1qRkZhbXlOSjdqZ0xDNndlaTFoaWl1STY2Z0wyWEk2SW9zVXR1WGdyZmJM?oc=5",
-      "published": "Mon, 02 Mar 2026 08:00:00 GMT",
+      "title": "Freshwater ecosystem conservation - Parks Canada",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGF1MlJPSWR3VC1PN0VEcGl0U1poaTAyVTJCRll2QUhkdlVhQTI2cWtnTDlWX21qTmp2Y2d4eEdvbndSYXZLdWJ1Vkc4SlNUNXg4U1A3TTc4VXFFUjNjX2I2Y3FhYjlLeXc0NnlQblRnbXlqU0ExTnlfUXNaQkZVRWZsRHM1RmpSaDBLWjNLTzkyLUkxeGEwZnVn?oc=5",
+      "published": "Fri, 27 Nov 2026 06:07:59 GMT",
+      "source": "Parks Canada"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Public Consultation Opens on New Protected Areas - Government of Nova Scotia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVjA4ekxZVzB3Zmg5QmJLanpLRFpnTTVxQU9WSjdDMmF5R0hVUVZXeHg5d0tVVzNzbnhOUjRxVEVTVDk4eTA5NEZ2RmFUR0MyRHdjdllCM1ZfTVNhczhQYU9OdVNFMDFiMld0bHg5OGVQTkZxdHcxTUdsMm5tVmpDQTloMHBKekY3T1RBZ2t1dw?oc=5",
+      "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "source": "Government of Nova Scotia"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Protecting nature: How Nova Scotia left $5 million on the table - Halifax Examiner",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3lEeVVvSDd5c2xUQVRxSjM2WFBwclRRNkFER1kzdXJzQjdWRXgxYVlObXIyUE9aYUhDWmFuWWNIb3hNVGtyNXBOejZPUFdUNDUtUDVZVXpVdkFvV2Y1YnUzMmtRMTVzYVk1YWE3QmR6alE4eGgxZ3ZtWmNidmszRUZNeUFDQWdObVYtN2FBV0ZJQU1VZXZOcmdPR2d1cUZZSDMyN0ZIaEM?oc=5",
+      "published": "Wed, 05 Aug 2026 07:00:00 GMT",
       "source": "Halifax Examiner"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Cape Breton University - New Children's Book by Dr. Katherine Jones Inspires Young Nova Scotians to Explore and Protect Local Habitats - Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPdXFxVHc5bFpRM3lfejc4VmlQOWl1SHJIN3dpd2RZNUVyZzRyeFIzaWI5R0czcDBGbTBVanFQTmEwbkVlUGFoSFAzZ2pRV0NvN3UxNmlVYmNHOUxCRXNTc3VmM25FZmRKWGJ0a2ZIX1Y5amRzNWtuVktqVEp1bXlQMlpoY3hQQjN0ZWI5TW90a24yX1lDdWlSRHd0WFNuS1RUWVpXM00tQVktenRvZGFtRENmRWxqOVVqamNkcURycVFtZW5wQTlhc1JHS2pPcXhQNWVndkhFd3VocTlhWkl1OUJhZVpRMjk3QW5YcVNzdkx2eEE3UERMbjhxU2xYZm0xODZvMF9VRHNrX2VOenBqaDAyc0RUZzFOMUE?oc=5",
+      "published": "Fri, 11 Dec 2026 05:04:24 GMT",
+      "source": "Education News Canada"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "New Online Option for Hunting Licences - Government of Nova Scotia",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMk5XbEg1NlB5M045S1BKMm9QcFdIVjB2OTh2bWhhckFHTjZDblV6QmpPZndDZ1FFeHJLdlp0OUNGZFpveGtqdDN3aVNJQUtySFpFX2FaTF9faDZXaklDb3o5N193dnlJZXFKbmsxOEFpZlR0ZXJ1c1RMSzdUN3hlag?oc=5",
+      "published": "Mon, 10 Aug 2026 07:00:00 GMT",
+      "source": "Government of Nova Scotia"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Ensuring a future for American beech trees - Parks Canada",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXl4bXY4R1FzUmRsUldTT0tkV0l0WnpWU2JyOXNEdzB2bDA0M3BpVHY0am1fN1k1V2NuWk1iLUVhNlA1Y3RnM3dkb3lJSDduajJkVnJZczc4d1lVRVE1Y25odUhnMld5WThWd0FxVWxxWDA4enZGeG84YzlJQkYwbVVmajgyU24xeDVKeTQwLTlTM2hfMEItUXZR?oc=5",
+      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "source": "Parks Canada"
     },
     {
       "region": "Nova Scotia",
@@ -1116,17 +878,17 @@
     },
     {
       "region": "Nova Scotia",
+      "title": "Retired wildlife biologist Bob Bancroft wants his name removed from Nova Scotia Forestry Hall of Fame - Halifax Examiner",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcVFyaVgtOHJjUURwMkk1Vlh0aXlqLU1RZEFnZWRUSllMNFJSNFB4RFp0SDhtT3hCSWJLYXd1RG1GNXBhQUxQYlpmOW1rczIyOTIyMDNHdVJKZDlhWWllS2FJeXlVUENYb1hrWWp3RzBVM2l3Nk44ZkdTYWFlazNMTk1BOE9GdkZrcE1SX3FXdEZ2RVRUTDdLR1hWZFRJbnZQX2gtUmpJR3RHRHlsXzE4Wm1qRkZhbXlOSjdqZ0xDNndlaTFoaWl1STY2Z0wyWEk2SW9zVXR1WGdyZmJM?oc=5",
+      "published": "Mon, 02 Mar 2026 08:00:00 GMT",
+      "source": "Halifax Examiner"
+    },
+    {
+      "region": "Nova Scotia",
       "title": "N.S creating new nature reserve in Digby County, eyeing 3 more across province - CBC",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOblpvNEluc3pmUl9qSGdoVXc3Sy0xT3ZMLXZPVU1nbXBLcFl1M2VGRW1OV2hjeS05REhjM1dMRjdkU1J6M2ltdFhhLVpiTGVHTmtYN0IxLWRnWlBTNDdrVi00NzFFekxYMWRoZEN3Wnlfc2VFVnQ2eVpvNWdLX1I5VWg4MUJ5dFRHbmdia1dLc0o?oc=5",
       "published": "Wed, 27 May 2026 07:00:00 GMT",
       "source": "CBC"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Despite what N.S. environment minister says, Canada–Nova Scotia Nature Agreement does have timelines and unspent funding will be returned to Ottawa - Halifax Examiner",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOb0xmQjNJVUtwNE9Pb3hJMTJjM3YzeFdlWXdfQVprNU5mZmNqeVFBU0YzcHVpcEpMWkpKS3l3UGhnREJMY2V6MEFxaEVGMTdRbDNacDRUbGxBRkF3ajlUUzg3MnJMOWJDVGJteHd5NTlJa2lFSFJwNGc1dnRLWlpzeTJRT3BrS3dRcnJVVUJvelBwM2Q1bThpSnZoWFVVOVJzRjNWZ0JtUm11eDNfdUx0b3NOdUp1Y29aSnFHdEo3SmM1azc1aV80bzZKNkpVeGpiTHc3ZWhHbUk1cXJORUtqQW5paU9SN2JqeGw5OEpXc1I3aTlvUkxFa2RCYmlBZ2llSGp1NVhNX3EwX0FMTVBMRTFFSF8wWVVj?oc=5",
-      "published": "Tue, 03 Mar 2026 08:00:00 GMT",
-      "source": "Halifax Examiner"
     },
     {
       "region": "Nova Scotia",
@@ -1144,10 +906,24 @@
     },
     {
       "region": "Nova Scotia",
+      "title": "Despite what N.S. environment minister says, Canada–Nova Scotia Nature Agreement does have timelines and unspent funding will be returned to Ottawa - Halifax Examiner",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOb0xmQjNJVUtwNE9Pb3hJMTJjM3YzeFdlWXdfQVprNU5mZmNqeVFBU0YzcHVpcEpMWkpKS3l3UGhnREJMY2V6MEFxaEVGMTdRbDNacDRUbGxBRkF3ajlUUzg3MnJMOWJDVGJteHd5NTlJa2lFSFJwNGc1dnRLWlpzeTJRT3BrS3dRcnJVVUJvelBwM2Q1bThpSnZoWFVVOVJzRjNWZ0JtUm11eDNfdUx0b3NOdUp1Y29aSnFHdEo3SmM1azc1aV80bzZKNkpVeGpiTHc3ZWhHbUk1cXJORUtqQW5paU9SN2JqeGw5OEpXc1I3aTlvUkxFa2RCYmlBZ2llSGp1NVhNX3EwX0FMTVBMRTFFSF8wWVVj?oc=5",
+      "published": "Tue, 03 Mar 2026 08:00:00 GMT",
+      "source": "Halifax Examiner"
+    },
+    {
+      "region": "Nova Scotia",
       "title": "Nova Scotia Nature Trust now offers virtual tours - CBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVeW1OYzVtZEpVUEwtVzczNUxnVVd3OWtuLW5aR0YxRnJ4ekRZZ2loNllOMUdSQmNmMjRXVnpNZEZ6V0RSLUZIYXQzVlg2eHM3UlkycnB1REphUQ?oc=5",
       "published": "Sun, 24 May 2026 07:00:00 GMT",
       "source": "CBC"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Non-profit asks Nova Scotians to ‘adopt’ a bat as part of conservation efforts - Halifax - Global News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zRGp5MVhHZ042SkpfMmlhSUF1WFRxNmJzWENjeGJKM3B6djNKaEUyV3AyVlJqZGc2TWJpeUZFakZENkoxeS1mTTFPZGJWclU0YTAxSFhFYXZDU0llU2ZnVXp0VUxMc0EzNWxLbw?oc=5",
+      "published": "Thu, 22 Oct 2026 07:00:00 GMT",
+      "source": "Global News"
     },
     {
       "region": "Nova Scotia",
@@ -1158,10 +934,10 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "'Shock and awe' at DNR: Wildlife division gone, managers sacked, and restructured department geared for natural resources exploitation and extraction - Halifax Examiner",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPV1BGNndMUTQ3bTAteU1xWU9LMm5fV1FvcDhHSVNZa3pLeUxNdkJPNTZJQnpYVVJZSVc2cUtSUHJZSVB2ZkFOdkJwVm0xb0ZTZDJVUFdSRUlWR0k5bWRMbWdDbXNkNDFiQjVZWUpHTHpMYTFiSDY4a01qdlRGVmtzbmlwRXNFWGVsQnZXTEZxcS1talc0SHpnTGQ0TWphUWw2a3RVdm95UG1oUGl0b1A0bFNVQ1A2SG53UFE3VmxNUXEtdFdONGlQMEFHYmxmTktXRnZZX0dlVFNtck5IRG1nNzd1MFlQelhneHR1d3gxMkRvTWpkb3Z6aV93RkdSRGFWMnhzVFJHbU5qTkk0RmdJUDlSNFc2Um45NlE3bG1wcUtSQzEx?oc=5",
-      "published": "Thu, 19 Feb 2026 08:00:00 GMT",
-      "source": "Halifax Examiner"
+      "title": "Canada advances Wind West to bring major new clean power to Atlantic Canada - Canada.ca",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcmtJZnJBaTRBQlBLcnBDQm05R3BxVkh1bGhaTldkS0hOTVMxQ1kzeC13UDdZYWcxRVVSb0pRNmJMNkpHOGo4MW5JRTN2MXhvX2ptdmQ2dlFjYnpYcUJJN0Q1X2VtQU1LUk02SW5wNGJPSTM1TWZXa3VzX09IZTZFd3lfN0RWdjBWdF84eHVNaFQ5WjJhbjlXMzJMampvTGEta0gwRHNVcGpPYmlHUmFhdmlVd0QtaU9xV2h3cVpxRmZxXzVHdEJjdVE3c0k0NnlrRDc1ckRFcXZxV0E?oc=5",
+      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "source": "Canada.ca"
     },
     {
       "region": "Nova Scotia",
@@ -1172,24 +948,24 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "5 most snake-filled waterbodies in the Maritimes: Shubenacadie River, Grand Lake, Morell River and more - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQR0h1UG1RQWFhV0RwYUVjU2dBUFFEcGx2TW5ob1dMYnFMRlEtNDBxTHQtZndnamFOengtMHQ5SGlnWGpubWI1T05oMnh6dmd3OFZsai1POUNiMWdLYVdQc3JuUXpySEpja2VnMTB5YUVoRkZubWZ0VERLUXM2VE1Wa1pzU0hOWkRQd2xKaWR6UzkwR1FueWFNY3JpZjJZdWJuQTZNeGxPMTVEbWEzLWtPb2NyWjYySFlmMWhBdGNLV1E3ZkJCX3Z2VmRTeDdIR0JrVHlwNnB4ZU80TlJnSTI0cEI4NDg4QjM2eEdTRFVsQk9TU1ptNWFXRWJGZHlzdXYwLUNXVHM3U0fSAY4CQVVfeXFMT0N1eXIydXdiMU05Sm91N0ZvcDN6aEdCYlBkLWFRQ3k2cFUwSVczcFpFX2I3RERIcWFOVnhfQm85MUtyNS1fMXgwSk0ybndUM2gzdDF6RXdUQVN0MDFlQjdPenNCSUJlMl9GbjJVbklJcWY3Mkc4eGJDeFlIRkpvaENzalJDTV8xcHllNExBVGlKQVc5MHdCaU5vbHRzMmNuOGpvTlkxZmJTeHlVVE94NkdmUVpOQU9XUkJPVThNY21lMG9OSVVhZFIyVndBODY5Q2lWak1zUkMzQlp4YWEtVFZ4NTBZUXgteVFMV2dqYTNTVktsSC0tUHEtdUVVTXNsc0RHYkY1cHJmcE9mSEFn?oc=5",
-      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
-      "source": "The Times of India"
+      "title": "Applications Open for Antlerless Deer Draw; Age Requirement Lowered - Government of Nova Scotia",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQUVTMElxWGxFZ01KUFI4bGE1UlV3ZW55QTI0bmRsZUo0VVIwOWVfTXdOWHZoZGRPUkdlUTBBS3h6cHc2RlNKMkF5YzdWZ0twM29MS0Q4bWJjMzUzbnJXWlVYS0lzU1p0ZHBSSmFGVFlCekVaYlloTEktdzNhWEVZRk1qYmxhTWdZTXdFbEo4RHRLZi1CQV9YV0tQZ0dhQTlTN1d5OTdn?oc=5",
+      "published": "Fri, 03 Jul 2026 07:00:00 GMT",
+      "source": "Government of Nova Scotia"
     },
     {
       "region": "Nova Scotia",
-      "title": "Petition · Stop the provincial government from destroying Nova Scotia’s wildlife habitat - Canada - Change.org",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbGpycVF2OWhxaDFsSjlYcHVGZWI5ZUNLLWtHZEpkUkpQeW9wZUp5c1VhSk1DWmZGUDhVR1lwcXVXbGUzNlhzOWxqMDJuZjlwRDJlcXhod05IZWdnSWppTGJLdWlyZXB1MG14MVpKaEwzdktOSFJZc210dnc1Z2tUM2pvSmdFZ21VbXJTXzcyODB5cmZVajFoWlhTRDVqYXM5Rnl1Vw?oc=5",
-      "published": "Fri, 20 Feb 2026 08:00:00 GMT",
-      "source": "Change.org"
+      "title": "'Shock and awe' at DNR: Wildlife division gone, managers sacked, and restructured department geared for natural resources exploitation and extraction - Halifax Examiner",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPV1BGNndMUTQ3bTAteU1xWU9LMm5fV1FvcDhHSVNZa3pLeUxNdkJPNTZJQnpYVVJZSVc2cUtSUHJZSVB2ZkFOdkJwVm0xb0ZTZDJVUFdSRUlWR0k5bWRMbWdDbXNkNDFiQjVZWUpHTHpMYTFiSDY4a01qdlRGVmtzbmlwRXNFWGVsQnZXTEZxcS1talc0SHpnTGQ0TWphUWw2a3RVdm95UG1oUGl0b1A0bFNVQ1A2SG53UFE3VmxNUXEtdFdONGlQMEFHYmxmTktXRnZZX0dlVFNtck5IRG1nNzd1MFlQelhneHR1d3gxMkRvTWpkb3Z6aV93RkdSRGFWMnhzVFJHbU5qTkk0RmdJUDlSNFc2Um45NlE3bG1wcUtSQzEx?oc=5",
+      "published": "Thu, 19 Feb 2026 08:00:00 GMT",
+      "source": "Halifax Examiner"
     },
     {
       "region": "Nova Scotia",
-      "title": "Landmark court win forces Canada to strengthen protections for Atlantic Piping Plover - Ecojustice",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNENocFVLZ0czSFB2SXh2dlBWN2ZOVUhnZDJ6bnB2ejczWkhFWHU2YS1Bam1MNGhkQk5TbkdqSVVjVFQzYS1Fb05TMkNIZ2RuUHpya2VCeV9zaUVHWm5RTkFaRGFxS3JKTkF1VFVUV3ZRekVEMTBjeDY3TDJkYlAtUWxZZ0g2eG9jMkMwOWRsN1NXUW1za0poeENsc2ZyNEQxYlFLYUFSVERYV0RaaXdxblY5NA?oc=5",
-      "published": "Wed, 29 Apr 2026 07:00:00 GMT",
-      "source": "Ecojustice"
+      "title": "Nova Scotia town lifts water conservation limits first issued after dam break - Toronto Star",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQlhtcFVQd0V5aUlXNmFTSlZpVHlfdmlEdDdwUW84TV9UcVpNNEU2bWswOXhUX3RSUzF6N21FMXhWVmJHbnlYVVYxLUZ5VE52NVhlcnp4bVRpcWNEMEgyR3p4QUs4OS1HWFZ5TWNwc1FmbW5Jblp6cFV4cWFaNUhhZUdxeldWRUNTVDVoclVOOHh4d1VCdHk1b3hUWjV0SExQeWpRUnJUV2pLOTM3VEZMUjZ1NFF3Nk80QjdUbEY1U0lNeURtV0xyLUhISVl2UHdJdUNQTENuQmFPZUlKWnlQT3pBY2wxNWpLcDh1Q2diUGhWQ0tBSkN2emJhLTQ0ZUVRTWhrLXlR?oc=5",
+      "published": "Sat, 05 Sep 2026 07:00:00 GMT",
+      "source": "Toronto Star"
     },
     {
       "region": "Nova Scotia",
@@ -1207,6 +983,34 @@
     },
     {
       "region": "Nova Scotia",
+      "title": "Landmark court win forces Canada to strengthen protections for Atlantic Piping Plover - Ecojustice",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNENocFVLZ0czSFB2SXh2dlBWN2ZOVUhnZDJ6bnB2ejczWkhFWHU2YS1Bam1MNGhkQk5TbkdqSVVjVFQzYS1Fb05TMkNIZ2RuUHpya2VCeV9zaUVHWm5RTkFaRGFxS3JKTkF1VFVUV3ZRekVEMTBjeDY3TDJkYlAtUWxZZ0g2eG9jMkMwOWRsN1NXUW1za0poeENsc2ZyNEQxYlFLYUFSVERYV0RaaXdxblY5NA?oc=5",
+      "published": "Wed, 29 Apr 2026 07:00:00 GMT",
+      "source": "Ecojustice"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Petition · Stop the provincial government from destroying Nova Scotia’s wildlife habitat - Canada - Change.org",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbGpycVF2OWhxaDFsSjlYcHVGZWI5ZUNLLWtHZEpkUkpQeW9wZUp5c1VhSk1DWmZGUDhVR1lwcXVXbGUzNlhzOWxqMDJuZjlwRDJlcXhod05IZWdnSWppTGJLdWlyZXB1MG14MVpKaEwzdktOSFJZc210dnc1Z2tUM2pvSmdFZ21VbXJTXzcyODB5cmZVajFoWlhTRDVqYXM5Rnl1Vw?oc=5",
+      "published": "Fri, 20 Feb 2026 08:00:00 GMT",
+      "source": "Change.org"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Collaborative stewardship with Mi'kmaw Earth Keepers of Nova Scotia - Parks Canada",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHItRnNrQ0lqeGs5Z1R4NUwzUEZXX09CRFFIN3NRNlExMDJiZDBEbkFvVmJtZlFTU2NwV2t6aS1tNHA3eGxhZ19KRXgtSXFvRjVnWmtBekZkYkVSdUk2TWEzaTBtTEVCWjVFaTJwQVdPUHE4OVVBM19ybDhNc09faDEtc3lGS1cwWDA5WWl3?oc=5",
+      "published": "Thu, 17 Sep 2026 07:00:00 GMT",
+      "source": "Parks Canada"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Thousands flock to Hope for Wildlife open house - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTXk0NUxXUHJCVFdGdm9PTWtST01ERVJMQUJ1Q3NsR3F6Z1Uwcmo5TzRBWHlvTzN0QXVTNEpaV29YeGR5cG8tWW8xdXl6bjhiQUw0SVo2STNrbjFQNEcwdzVtOGY5TzdOZ3RfUkQ4NEJFcUtMdk1YS1ZPQkUxa0VyZnlmdTQ3amtiSGxBRlZjMXRsaGNtUVZHcHpPZzBtT0xENmc?oc=5",
+      "published": "Sat, 29 Aug 2026 07:00:00 GMT",
+      "source": "CTV News"
+    },
+    {
+      "region": "Nova Scotia",
       "title": "Shakeup at N.S. Natural Resources intended to 'modernize' support for development - CBC",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaXJ0aHdUOXNDMHZYUGV5ZFZoNDFiX2RCSHlwdHpmUV83cG01cnJJUGtmaTFTQktwVmNXVmlCbHJOSjRqbC1GOVZDak9xMEpadmhCWTI0M1Z6dWlqa3pKSUtnTTdTeXJQQ1ZOUHBDSzEzRGt3ZE53UkdjbGxXVC13XzUzNFRqUGljejd6aG5yYkZKbVB4OU41dm82QVVXZlBkNnI0T0s2d2JZZ0dNbm82QklBOVhOUnIxNGtZTQ?oc=5",
       "published": "Fri, 20 Feb 2026 08:00:00 GMT",
@@ -1214,10 +1018,17 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "Nova Scotia breaches conditions of $28.5 million nature agreement with Ottawa - Halifax Examiner",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV0s3dTE4SkMyUFBOOTFhM1h0eVBnbGlHbjIxX0EtTHFPdllqbGNWR0hqUF96UExyWC1KV0pwdjhaZTBzQjg4eVl2S2tkaVpTR1dQUGlTNjdBbVBqZnFBcFhIVTR5OUdpbTBLR0JTZFVFYnhqNG5sVFdMN2NySWFuWTJQaWFyRVF5QzZjdUU0R2FjR19lWms4UlJWTjNqNXppVFdUNE5wWkZNbTBPOHQ0eFhNTWkxRlBqMTRtNg?oc=5",
-      "published": "Thu, 23 Oct 2025 07:00:00 GMT",
-      "source": "Halifax Examiner"
+      "title": "N.S. government tables omnibus bill aimed at public safety - CBC",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOENHb0o5ZVJ0RVQyNmlBUEU1czExOHR3Q3Z6MnJzWjJ1VW5jd2I4U2F1VWZsSFhyOUR0MlNIeTBWdVpHQWk3Ymtib2ZGUjE0WXlOdENteDZIRncwTVEweFgwTGtvMk80TGptVUNHZUFSalBNZUlBRXBDelV3cm9mdDZMeENxZUcySHE4Qmd6TlJ2Zjc4dkVwN1pNVE1sYnFsNGhCVW1tRVQ0VGlGN2pBY3R4cVlVQlVTUlhjNm04MTUtUXNpd1NN?oc=5",
+      "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Mi'kmaq communities push back on Nova Scotia gas plants - The Narwhal",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrTlBQZ00ybDhrUVE5TTRVbHlmejBiTlVEcjNvd1FPMFpMbk1YbU1ET1p0Y2dyOU9UbjI4UE1MLVpkaHdqeDMzRW9ERWV6VTBIdzVyZkJnckNBRmlFd0huTTA5NHN6NzFQeGdQNVhWYnMxQUU?oc=5",
+      "published": "Thu, 24 Sep 2026 07:00:00 GMT",
+      "source": "The Narwhal"
     },
     {
       "region": "Nova Scotia",
@@ -1228,20 +1039,6 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "N.S. approach to land protection raises concerns - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUmRmdFVKa0JrTkdCSnJwVTZMc2k5LTFtWThHMGw1NGxlVHllbjd3Q1Fwb2NzUWJWeWdVZHBNQ1lYaFVyRGZHdHF3R0ZHbHJsTEtsS0F1d0U0bXdQOHBSUWhDWWd1Vjg3a0JhalR4bFNrM21XQTQ1NEdzUWZGN0JXNjV2dUxOY21FQWUxaGlJRHBWLVVHQndncFZFVVJfbVhzQ0V5VUJ0THI4bFVNLWhKSTRWakZQMUtSdHFpd2ZVU0V1WGc?oc=5",
-      "published": "Fri, 27 Feb 2026 08:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Conservation group looks to protect mainland moose and stop wind project - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUNlM1B6UmVVaXgzd0FfRUlfdjMycV9JUU1QMjlIRzl0dGZHdzVQZ1hQQm1mcmNScnY1OUJneDVYZmxSZHZNVnVoOE1GU0JkYnpJb2RvQ0g5STh4eEtKa21PaHU0NGZGMnRPdkZxQ3h5RmRpUmtHc2tENVROcW9pS0JSd3o1ODlxMnhmbE5uRTRJWjk2QU5wS2ltVDBRUFU4c0Rzbm9MdUdxLXFCX2VaSGRCVXR1ZjJRT1RrZmtLZGhUejdFaVZz?oc=5",
-      "published": "Fri, 27 Mar 2026 07:00:00 GMT",
-      "source": "CTV News"
-    },
-    {
-      "region": "Nova Scotia",
       "title": "Coalition of 55 groups demands Houston government act on protecting natural areas in Nova Scotia - Halifax Examiner",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObjhvSFZtbTVaWXV0YUdTTkFuU18zb0QyaGR1b24zbXRldWxQV1BzNzlYTU5YWEdIcjhrX1lpdXdGV01JNlZJaUFDR2tvZzhZZ2ZwaEJWX1VQblVnZUV5cUpTZWQxY0FUY2ZGSTljelNaa1NidGpYekV0eEVWeTZmZkNSQlExRmFxRmVHNk9YZ1lxY2Q0M081OHk5cnk3S2E2Nmw2Qk1BQzQ0MC1KTFFqdlEtNnNBYTFHVDZnczZUTWlySzNoZ0M4UXBoMDhGU2JDeE1UQmx2M1l1WjltaS1PNlJCeEoxSmg1?oc=5",
       "published": "Thu, 11 Jun 2026 07:00:00 GMT",
@@ -1249,10 +1046,24 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "Consultation on New Protected Areas Begins - Government of Nova Scotia",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0RIRXJ3N3RDQVZNX0pvM1FIODRGR0x4ZFVmaUpVOWIxeGRKbDBtbDlhMGpxUmZLdUlyQS1QU3pQcmpQY3VlZkVXSnJYaGh2SVAxQWhDaDhOTW9rYkZTNjROd1dobE42SEx5am1jWko2eTJ4RlNvT3VhdFdYRnJKekE4cHh4MU0?oc=5",
-      "published": "Fri, 19 Jul 2024 07:00:00 GMT",
-      "source": "Government of Nova Scotia"
+      "title": "N.S. approach to land protection raises concerns - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUmRmdFVKa0JrTkdCSnJwVTZMc2k5LTFtWThHMGw1NGxlVHllbjd3Q1Fwb2NzUWJWeWdVZHBNQ1lYaFVyRGZHdHF3R0ZHbHJsTEtsS0F1d0U0bXdQOHBSUWhDWWd1Vjg3a0JhalR4bFNrM21XQTQ1NEdzUWZGN0JXNjV2dUxOY21FQWUxaGlJRHBWLVVHQndncFZFVVJfbVhzQ0V5VUJ0THI4bFVNLWhKSTRWakZQMUtSdHFpd2ZVU0V1WGc?oc=5",
+      "published": "Fri, 27 Feb 2026 08:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Taking bats under our wing; Conservation and preservation focus of Adopt-a-Bat program - pictouadvocate.com",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZXBKdEYycW9SNDhzZUtfbmVjcy1UZDFOX3BUUkx1UHlpVWFfVDZPR2NacW02N1phcDZPU1A1WGRsbE5KSmx2cS1KSW1BcnVmUVViZTJtemthMnU3RTNaUkRRb3dsTUJIdTRHV3hGXzNjUjdhc0ZuNWFKd0tQelRoOW51b0RFVTlTWW8tWmRKLTR0RmRLNnhHSWZULVFZbFJySGpnRi1RTmpZTHlTWjhFRklYN2VlbjRBWWN1Y0MxX0FKampkVGk4V1JLd0F2Mml2Z1ZYWmZSeUNYQlU5c2lfZ1ozRG83aE8xMVh0em5ja0JIMUZRUE9hZ3dnTWNoczhY?oc=5",
+      "published": "Sat, 31 Oct 2026 07:00:00 GMT",
+      "source": "pictouadvocate.com"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Scientists want you to send pictures of the bugs and plants in your yard - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYldiY3p4WlhpeTVvVC1VcHpuZEZITXdmX0NBa2RkWDBTaWF2TlBfSHptaHRYS2JKMDRFR0VjUDd5SV9tcndQbW9HS2tlNlZDcmwtN1pDcVE2SEZ0SmNQREVBM3NNOVYzNUpaZVJvdk1maHVOVERoamFFRmNjOXdqQ2Q3OS1neWJ4aVBnVlVtM29FVF85ME5VV2M0eTNfdk1Nd0ZKM2RFaGNlU2VfaU1CeXlSaHBYVXpmOG5vUlNEZmdMM2paRE1r?oc=5",
+      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+      "source": "CTV News"
     },
     {
       "region": "Nova Scotia",
@@ -1263,31 +1074,45 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "Saint Mary's-based Centre sets gold standard for shoreline protection in Atlantic Canada - Saint Mary's University",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdzJBZGxVU0xMZkRDSVBSU2pVcnIzdXZZR1JxSlhNQ19vcDNQbkNMT3dwZlZCelhJLWdUaXpGVkE3bmdzYy1kSUdxcHpFOUc1NEd6WEoxLUdKb1E4and3Nmlvb0JLbmViOUUxRXdzUXhpdzNmY01nNF9PQmtqclpPVndfMmpUeGJ3cjBqWUZaejZLb2U3U1ZTMHdyVlJUai1aTl9oUDl2ZXhvVURKOHFMeERjVWpDM2RmWGNNV1JVYw?oc=5",
-      "published": "Thu, 29 Jan 2026 08:00:00 GMT",
-      "source": "Saint Mary's University"
+      "title": "Nova Scotia moves to designate 5,100 hectares as new wilderness areas - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1RjdkUyenJ2TmhRYzUteTVRT0RoVlhKLWp2QjdrMUx2TGMzaUZrdURIaHFSYjJHY2NBUV9ReW9mUkxTbTdkay1FMjhOSDZBSnk1c2dOaXFfU2tjbzZrNHNxN0NjNWgtU3htcU0tc1V1ek8zbFhTMzhOdE5RV0ttc2tUSTBWM0VIUlpYOUVMbHh1TndaZ2RfVHhvaFp0YnVaMHJ4R2RtU0ZGNlBGQjFnMUc4Y1BhdGtNNjkxREZn?oc=5",
+      "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "source": "CTV News"
     },
     {
       "region": "Nova Scotia",
-      "title": "As public blasts 'weakened' land protection laws, N.S. government says tweaks coming - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObWFLVFRyRUg0OWRCdDhpQmQweF8tejZ3dzdRZnZ6cXJJcmhKTEFjeWFwcGRjaG9nYVVtRjJoYlBzeHlRNjlWN0c1NVVWbTI3d0VzM3RfMHNJbkw3QTVhZnpHM0FpVko1V0k0SFRfYmY1ci04d2puR1phalpmRnRRN2NVWF90eXFGMnVlS0pxSzNKZk1nTXZZcEJYamFGUlA3S090Y1YwRlp6cFhqRXhKWGFKc3FhNk44aVVueDhBbWJMalAwQ3BDbA?oc=5",
-      "published": "Mon, 23 Mar 2026 07:00:00 GMT",
+      "title": "Conservation group looks to protect mainland moose and stop wind project - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUNlM1B6UmVVaXgzd0FfRUlfdjMycV9JUU1QMjlIRzl0dGZHdzVQZ1hQQm1mcmNScnY1OUJneDVYZmxSZHZNVnVoOE1GU0JkYnpJb2RvQ0g5STh4eEtKa21PaHU0NGZGMnRPdkZxQ3h5RmRpUmtHc2tENVROcW9pS0JSd3o1ODlxMnhmbE5uRTRJWjk2QU5wS2ltVDBRUFU4c0Rzbm9MdUdxLXFCX2VaSGRCVXR1ZjJRT1RrZmtLZGhUejdFaVZz?oc=5",
+      "published": "Fri, 27 Mar 2026 07:00:00 GMT",
+      "source": "CTV News"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Scientists want you to send pictures of the bugs and plants in your yard - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlh4ZEJjSm55V3JTNnFiVl9lT0RIRm9PdUo3MGw2WDVCc3I2NEw0ODFBbWdPUjVaTldYRHhHLWNBdVlVSFpTLURlTEN0T2ZXQWFFMTFrck02NHZEbmxxWlFCWi1sdVhLZkpvbVg5aGJKenhTQTB3REVwUXJ1UC1RSVIxSm9QakJxQ2tiNkk4RTdQTXh0Q1RqVTZoeXh1MXEyVlRveXpvT29KellicGVVUWg4dnNiRGVXRzhmLTlneDdEWWs?oc=5",
+      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+      "source": "CTV News"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Mandatory water conservation measures in place for Town of Lunenburg after dam breach - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHZGbmVRVnZPdHlrTmx6SGNqaUVmQXhYdkpLWXkyWEYxRnh2c0RELWZ3aDBfWlhJbWdJSmpzQ1VHU0tXUDV1bDZGaFgzcTNZVFVMb1dKTWhxNkdqWi1sdmJpU0IxT0VORlhGWGlybWpzQlZsQVM3cXhsXzdORE00M29xT1RadzVaVW5uZzBWUVRKZnpiSGE1TUNQc1V3VllERmJNTDF0SDZXNXc?oc=5",
+      "published": "Wed, 02 Sep 2026 07:00:00 GMT",
       "source": "CBC"
     },
     {
       "region": "Nova Scotia",
-      "title": "Nova Scotia Nature Trust launches In Our Nature campaign - Global News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV0JWR0VQZTBPN1BPUUdUZXlXVS1WQkFvMWtNTnZfTXhUemNqNVlqLUhDdFpoV3FJU0hpeUtSdWtDNXJBZHg5cTRUSVBYWERrQTN1ZzdQLUNhUExCZ0RIaDFWdDY2MTRlaE9Ba3RUd0FybS1XVUliVEZueVJ2VVBITGZ4dVNxNEV2aTV5TWN5Szh1c1lWdzBRRQ?oc=5",
-      "published": "Tue, 17 Jun 2025 07:00:00 GMT",
-      "source": "Global News"
+      "title": "Nova Scotia unveils ‘Support Our Troops’ licence plate - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHdrc1lUWXlmM3lnVVFXeDd2dFNOSWVjUGxqajI1UllkaEtETndLMjNOam9ONkFmT0JTYVhVNFJDbmRJMGM0OGtnMFoyblpYRVNXeHNRWGZCZ1VIaTBBX2U2TkJQNjRzUXl1UlBtcUNFcjk0UmRzLXZkQzNxcmxzTEZuUG9saVBScWh1WG5JbUJpdnpaSmdRLVp3WjA3dC1TN1RRc0Q1SEo?oc=5",
+      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "CTV News"
     },
     {
       "region": "Nova Scotia",
-      "title": "Habitat Highlight: Assessing aquatic connectivity in Nova Scotia - Pêches et Océans Canada",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMkZIMUNUanNwU1YzS2NkMjZCaUtKYkpzanRrZnpiWVZNT3lOQWJKSHFyNDk1cEVEdTF5V0c4QXNmYmZ3ZGY3bWhoaGRYWWR2b09hMDBSQlNzQ2ZSeGJqaGVlUXJydXl2aVAwbG9CR2h1RDliZ3pfZHNvQTVTNmZyZFI0dm5aZHcyTE42QW14dlBuSDdPSXpNLW9ER29aOWZyWEl5LUdGd1B5V2NYVXhTQk5sMnRlN1YxUk1NVUxzNjg5U2E2RS1MS0paV2g0NG9Q?oc=5",
-      "published": "Wed, 07 May 2025 07:00:00 GMT",
-      "source": "Pêches et Océans Canada"
+      "title": "Natural Resources Department still trying to capture Hammonds Plains' Limpy the bear, get him to wildlife park - Halifax Herald",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUV9CVDR6S3hXN3ZNOEJPYlFiRWJ1OUN1TE1hSjJDYWxhWkNaMERkUmxod051Wm9yY2loalpFLW9helRnTlJxWWNwVU1jVlhJZFo2dVBSRGp3SkRkT3hmb2U0Skh5RkE1TGdHb2c1LWlCb0IwdGRDX291VUNPX3A2MTZzT3htdw?oc=5",
+      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "source": "Halifax Herald"
     },
     {
       "region": "Nova Scotia",
@@ -1298,6 +1123,13 @@
     },
     {
       "region": "Nova Scotia",
+      "title": "As public blasts 'weakened' land protection laws, N.S. government says tweaks coming - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObWFLVFRyRUg0OWRCdDhpQmQweF8tejZ3dzdRZnZ6cXJJcmhKTEFjeWFwcGRjaG9nYVVtRjJoYlBzeHlRNjlWN0c1NVVWbTI3d0VzM3RfMHNJbkw3QTVhZnpHM0FpVko1V0k0SFRfYmY1ci04d2puR1phalpmRnRRN2NVWF90eXFGMnVlS0pxSzNKZk1nTXZZcEJYamFGUlA3S090Y1YwRlp6cFhqRXhKWGFKc3FhNk44aVVueDhBbWJMalAwQ3BDbA?oc=5",
+      "published": "Mon, 23 Mar 2026 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Nova Scotia",
       "title": "Mi'kmaw conservation organizations working to restock Bras d'Or Lake with eels - CBC",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeGxvckRJdWtnR3BZMnBnVDJFMk5naE45UVRzOE9GX0gxMlhtb0NkelNvNkI0SThrRm5FRlhMLWhTcW9rWnQ2Y01pNnN1Zk9ubDJyUm95MU1Rd2hqbDhaR1NYTkZwSVVUc01WLUZOVWdOZmRqbUllYkNUb3F2bXJ2MFpsSjBTc2dPVWlSM2lQbHVCcllaWlJLQ1B4WFBjUEI2NVE?oc=5",
       "published": "Wed, 17 Jun 2026 07:00:00 GMT",
@@ -1305,10 +1137,31 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "Conservation Officers Help Residents in Pictou County - Government of Nova Scotia",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVU80OTJ0NVFNS1BCdWpaQWdPYUZtcXNHeDZWMVg3QWlqejBIel9mTlZ5bW9JSUhSbDJDRlkxMEIyX1NyeTBzNjU0MklmekVDTGNVQndKOWh4cHhEaHBWczREUEN3ZC1icXVpN1ljNGhoa3hjWllLQ2JVTjk2SHEyeFpROHM3ZDJFODJGVVc5ekE5TmcyNnc?oc=5",
-      "published": "Thu, 08 Feb 2024 08:00:00 GMT",
-      "source": "Government of Nova Scotia"
+      "title": "UPDATED: MCANS requests wildlife toll; province says no increase in tolls planned - pictouadvocate.com",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNzNzbm95SmFQeXc5NmYybFlyRFloTHZEdlZfUTRqSGhYaExvR2lDVk15NlpNeVdWSmRTOE1rSFNSSnJtSTZjT0dHcy1qaFBUbWtONE5pb2o5ZC1WRG9YZ2hYRnVvR0E0MFlpRnJSMDRoR3V2ZElua3c2VEtIOS1qb0N4bnd0WVg3MkpaSGZYSW9MS3NlczVOMFFiczU0SUtIdXJxbWN0eEF0d2VRVU0xRWRadm1ibE9KOUVqQnYzcVpLWk9yaDRYQS1qSEx3ckxEVkNTSUM5MkVtRmlBbmd5SDRBc3ZBa3h3YW9EZmE4YTVHVHpNSW9SUg?oc=5",
+      "published": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "source": "pictouadvocate.com"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "New signs at Shubenacadie Wildlife Park feature species names in Mi'kmaw language - CBC",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNczBYSzdSUHRQQWJMX1dJaFhYYnQ3WVJSR3l5N1lwdGxTUXRJaF9fNFRWQ0VZTl9qM2JzT004WURtUzkyajVBSWtTenZqX1BzWE05aWpJRHlRRXBkaUJJTXhyWmtBbE41NURxYUp0STZJS3YzRi1mcVZkY3RFbko0MW1pLUZvYjZPSU1tanVSZ2Y1UDNYZVNIV3FEc2poZUlad0ptWHhSMmRkUTBWSE4yTkpVbE9Da0Nva0xLR0I0SUFSaFJ1ai1FN2V3d01pdlk?oc=5",
+      "published": "Sun, 11 Oct 2026 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Saint Mary's-based Centre sets gold standard for shoreline protection in Atlantic Canada - Saint Mary's University",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdzJBZGxVU0xMZkRDSVBSU2pVcnIzdXZZR1JxSlhNQ19vcDNQbkNMT3dwZlZCelhJLWdUaXpGVkE3bmdzYy1kSUdxcHpFOUc1NEd6WEoxLUdKb1E4and3Nmlvb0JLbmViOUUxRXdzUXhpdzNmY01nNF9PQmtqclpPVndfMmpUeGJ3cjBqWUZaejZLb2U3U1ZTMHdyVlJUai1aTl9oUDl2ZXhvVURKOHFMeERjVWpDM2RmWGNNV1JVYw?oc=5",
+      "published": "Thu, 29 Jan 2026 08:00:00 GMT",
+      "source": "Saint Mary's University"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Water restrictions lifted in Lunenburg, N.S., after dam breach - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3IxMGZ5YUs3Ty1CcVFGZ0FzM2JLUHdIbHQ2bEtLYm4zczVKU3NkMXZ0U1RDdl9rLWwyV0dZbzQyOWw1WXhEOFI1YWo5cVNpMlE3eHhxVklMS1NmU2hLendtd0FqN2twYjk4aGdxajN5QURnMW9RRnhsRFBhUkhxbUpmeUxIeV9ja1dQSVhUeE5xWGFITnRrNXJ5eUVWelZ4LVVoNm9UdWU1emlVNVQyeGRkLVFTYUc4cGFkeXNPVkpfOFA2?oc=5",
+      "published": "Sat, 05 Sep 2026 07:00:00 GMT",
+      "source": "CTV News"
     },
     {
       "region": "Nova Scotia",
@@ -1319,17 +1172,24 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "More Land Designated for Parks, Protected Areas - Government of Nova Scotia",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLU5QeVVpMVhNVXBERm5qeVZST0k0dkxXSHhtUXFPS21XcWtwQVoxc3dhcDJVRW5zQklSc0RIOHd4eFRsYjlGc3Y5aUVINEZkVUx4RDNSR1g0TWNpSndzRS02NW9NcHVEU0NYeVJKcDcxSnpFazY1MU1JZXllZ3lyWTR2Q1doYkNEN2RV?oc=5",
-      "published": "Wed, 05 Nov 2025 08:00:00 GMT",
-      "source": "Government of Nova Scotia"
+      "title": "Moose Conservation Association of Nova Scotia Submits Objection to the Environmental Assessment for the Proposed Eigg Mountain Wind Farm in Antigonish County - 989 XFM",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaGlTQ2xZRHdvMlI1dkpzaGFOVVk3SktsMnFiT1dIdC1VbTlNWUNxYVpaT3h5eDJKR2NHT3V3THpCRGdiQjlBY1BtOUxxY0twbTJyZGlSYnc2R1Zvak9sVkdiTFhWZDdpQjNwVlFjd2duZHR0eHZFLW1OZTBSZUtXNkx2bFNTUFNfTzRpdmk1Q2VRY0RnaXdEaDdiZUdiRGhBNzZKMnJGM29QVzVVNS1vUVc2SS1LX1FRNXhqMWZ6bjZMVm1ZTTFSSm1wb2F2RlVhUnROZDIyWE9hQ1pma3lmVF92MGQ3YVMtTnBSbm1DaEV3Szg2SmlkajBqUTdrSUVkNU5MYWoyYWd2V0RB?oc=5",
+      "published": "Wed, 25 Mar 2026 07:00:00 GMT",
+      "source": "989 XFM"
     },
     {
       "region": "Nova Scotia",
-      "title": "‘A very large step backwards for conservation for Nova Scotia:’ Q and A with Mike Lancaster on ‘final felling’ forestry harvesting plans in proposed Ingram River Wilderness Area - Halifax Examiner",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOSEItOTJtVnhzR1NDTFNhUEV2TUpXUjlNR1AtNkpsdXA1LXpVNVZPUG9ESl9UY0s2YU52eG9IbExpdmFib3VVNEFyZ0x5VWR2c2JNRGdtSW5COGphZmNNcVo4ZGF1Rl9oSUZ2MFNHbTlQdzJSODdaeEZ3MlRaMDJucjVXakM4T1BVY3kzRmd4WXBNUkg3RUFIZ2pEWFc3akVFbUZza21ONjItVnhxSzlKZXZVbl9wbElmSm5RNUkyN3Y5UUhaYzRmTlI1OXhKN0ZXb1ctZkZvZWg4OTh0cGpFMWwwQ09PSkJ4ckhLclZOd3VNRHBPN19pc3FGV2JZN2hmVG9Fakx6a1dNcHNrNFZQQWtpLUtwaDhvQmhqbUxLSmh0Z3E5SnNJa0QzdGt2c3FkUnhBQXUzWXJGYXpPLVpGcmdvaVQzaTNod20xMXdyaw?oc=5",
-      "published": "Mon, 21 Jul 2025 07:00:00 GMT",
-      "source": "Halifax Examiner"
+      "title": "Regional Assessment Begins of Potential Exploratory Drilling in the Canada-Nova Scotia Offshore Area - BOE Report",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb3BRR0xSYnhwbEV6UWZ5QTMydHlBNlBXSWp4azN1di1TQ3lhS1ctMFFXcmNUQS1XNHd6RUxhajYxX1lWbzJ4bmhTWFBnMDBzQi1TWWl6Q1VwUE51SmJhUFc3WS1XeTJiWllQeUQwVkN0cWU2MnJhTWxqSVdsMnpjNUdFWUZSLWJ5S0hwb3lBYVAwQzRRajBKX1pQT3Z4aC1WYUNDWjFvbmV2ZUwtaXJCalZ3N1lQMnBrckE2RU05TDRaNnl0bXpYbXhXcU5GOFXSAdQBQVVfeXFMUHZTTFZJWWlfXzMtMjVpODRVOFBOMFJoaXB0OVc5ZXlYZ1FWb0tsOUNPRUtqWmZOcWlvakgyMC1zNWJieUlYemV0OXYyZ2V0RWw2WEo0Rk1IN3RIRFU5SXVfanl6TkVJZE9QNUlxT0J6ckxnRFFYd0NYY0cyT1ZjRTA0NjQ3UjFMUmgwUW1wYTJEX2hvQzVCNng0Zkh6WVFnaG1NT1NVOU1fS0NQWjhaNms5RTJ2WnoyZmtCRmNfUDRkb0wxbTItYnVSX2tabUhtZUp5cTc?oc=5",
+      "published": "Wed, 08 Jul 2026 07:00:00 GMT",
+      "source": "BOE Report"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "'Stewards of the land': Cape Breton groups heralded for salmon conservation efforts - CBC",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ROGF4c1BGM05VN1RNczdXVTVTRTNkRXdqYVlHX19zdDBkNTQ2ZUNnSEltemdBX0ZDcXB2QnVmTEFCOFlGeHV1LTU4bERTRG1UbTZGN2QxRVdDcnJCc1lnbmVBWXctUG12dlpWNlV6Mjk3X2lsUFlIQmhpNFlHV1k?oc=5",
+      "published": "Wed, 29 Jul 2026 07:00:00 GMT",
+      "source": "CBC"
     },
     {
       "region": "Nova Scotia",
@@ -1340,38 +1200,10 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "Moose Conservation Association of Nova Scotia Submits Objection to the Environmental Assessment for the Proposed Eigg Mountain Wind Farm in Antigonish County - 989 XFM",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaGlTQ2xZRHdvMlI1dkpzaGFOVVk3SktsMnFiT1dIdC1VbTlNWUNxYVpaT3h5eDJKR2NHT3V3THpCRGdiQjlBY1BtOUxxY0twbTJyZGlSYnc2R1Zvak9sVkdiTFhWZDdpQjNwVlFjd2duZHR0eHZFLW1OZTBSZUtXNkx2bFNTUFNfTzRpdmk1Q2VRY0RnaXdEaDdiZUdiRGhBNzZKMnJGM29QVzVVNS1vUVc2SS1LX1FRNXhqMWZ6bjZMVm1ZTTFSSm1wb2F2RlVhUnROZDIyWE9hQ1pma3lmVF92MGQ3YVMtTnBSbm1DaEV3Szg2SmlkajBqUTdrSUVkNU5MYWoyYWd2V0RB?oc=5",
-      "published": "Wed, 25 Mar 2026 07:00:00 GMT",
-      "source": "989 XFM"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "'Find some respect for endangered species that share this province with humans': Nature Nova Scotia pens letter to premier - Halifax Examiner",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPS2dWTUZwVy1xYXJxdzJ0Y0N6RmJjTjJlYzBHUUs5Z0R3RFloZXlmWFRxXzFINjhNN1NlRzFJYlpLRVVvY2ZVcEwtVUFkUC1pLW1Oa01FWWRtTGRxZmtEUmFmYVFxS0pMblI2Z3Bxd3VSNXlaU1BtelhOc3B2WXRuaEJxWGZJNHZhblFQSURNRFVNeUk2QU1jLVd1WERKNVlnUFVrWFItWGx1R0xWMk1PX3lIVnppMjdTTkp4OGdzU2xOWmlmVzdKV3NBM1Y5UlYwU3BiSlJ0QUl4UXRKXzU0d2pHaU01VE95MlhLdkpMYVk0ei1KQ1B6X3FjMEM?oc=5",
-      "published": "Mon, 21 Jul 2025 07:00:00 GMT",
-      "source": "Halifax Examiner"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Habitat Highlight: Managing aquatic invasive species in Nova Scotia watersheds - Pêches et Océans Canada",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNS0lPZTFfaWJvcEJIRFZCMmdQR0xUQVBDSDVoWkZKNkJfSnE5Y2RiU0lQTGN6Wm9PcUlUb3o3cGdiOVBEcHhRbk1QMVVSWWkzZjI4UWd5RzN2eVdnUkdaNXVSaTVJcUJCNlhrMWFCUUcyWVJ1Z1N6VHRKdGRGU1FVUVFDTWV5ekZxaUhQUktZN09MS2lja3czS054bXdyMFpBWURWU1B1cVFBWWR2LUZaOG1WMGtST2R3R2Jtc3JrNFd5WHY0cmNETnJiTFNHYkRKUm9sRFJUd290cWtKZUNmRnFGbHRxRDk5RWdCX1JiZlFlR1hLeGtJ?oc=5",
-      "published": "Wed, 08 May 2024 07:00:00 GMT",
-      "source": "Pêches et Océans Canada"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Habitat Highlight: Addressing the acidification of watersheds in Nova Scotia - Pêches et Océans Canada",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNS3pfaUh1U0xzZWV6ZzM0NHdpUkxrN0w2cjduWDdvOEFnNUhUak5iclVvNXNxQ3UzR0JtemhfUGFlNFltZ2FRTmVwZXBxNGdKRl9qQ2RnbGRUN0tWdEVHYUtjeEJTYmo3QmNGbXZRZnY0MEVIVnVTTldNWFRUczY3Y01QQUFESnhCN3V3clU1Y29KVXltckI4TE5VUk9kLVZXeTkwWVdKRkloNV8wTDZHeHRXUlVTRXRRM0RkT2tqOWdaNzM1S0VwQWpyWXJ3M0pHLVBWS05YeGhhNFlKeGRfbVJfRS1LVFVWWHhERlpwNA?oc=5",
-      "published": "Tue, 21 May 2024 07:00:00 GMT",
-      "source": "Pêches et Océans Canada"
-    },
-    {
-      "region": "Nova Scotia",
-      "title": "Environmentalists question 'routine clarification' of Nova Scotia's wetlands policy - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObGFsbEhFNDA2VTZRdjhVbVl5RmtjMGxxbVdCNERvalpnRVRCbnR5TUNlZGRiMUhqYUdZdzBJY1pPSjl3UDNOR0J0M29FUHNfaU1DODN4ajFqOVJzRXEtbXdWeXNwRHd3Y0lrbEZHQnRiQ2FyMmJaNGd5VndXZ29nX2hySjM1RUFJa0FRNzZ0a1hSUXpDQ0Z0SzdSdzk1TkJmZFE?oc=5",
-      "published": "Fri, 29 Sep 2023 07:00:00 GMT",
-      "source": "CBC"
+      "title": "Could a proposed development in Bayside be a repeat of the Eisner Cove Wetland controversy? - Halifax Herald",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUljalBGU0hCSkNmeUtpN1BBUlczZUgtOXZaOFM5SGNHTGtwel9CX1laMW5mQkt0end4RU9wSVpsekM5VGV5Q0lpOVRuZFBHTDVwWmtiVDZycVk4WTJEM1ptR1dUNnpfSC1rUHBmTzhlaUdLLUpKLTdBcE5HY25FUWFWYjJuaWx1RXpfZS05VVJpcEZmOVAtX3N0SlNzaGRqQjdiSkYzNnoxU0ZXTEE?oc=5",
+      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "source": "Halifax Herald"
     },
     {
       "region": "Nova Scotia",
@@ -1382,13 +1214,6 @@
     },
     {
       "region": "Nova Scotia",
-      "title": "All Eyes on Shubenacadie Sam for Annual Prediction - Government of Nova Scotia",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWjR1Si0zZE03REc1YnBoU1d2eEJMX0UxYkxIeWRUOUotdHhmVWd3UEU0QUFWeG1uTkozXzluZnk2cGpCeFNZRnpsZnpQa0tENnpIeGRhT1lPdG1Zc0lfcnhKOVcySmNMMEJnWFJyc0NrQ1Y2SHc0ZExfVUZVdzhXLWVaOGN2MDRaUjNWNQ?oc=5",
-      "published": "Tue, 27 Jan 2026 08:00:00 GMT",
-      "source": "Government of Nova Scotia"
-    },
-    {
-      "region": "Nova Scotia",
       "title": "Majority of Nova Scotians want more protected areas, poll finds - Halifax Examiner",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSXVtMFJpc2ZKN3BfZXNqWnhqMDdpTWF1bkhFbXBrRzgzOUs2MjJ6Y1pwR1VGYk5lbmtyeHVQYzFEbHVfdHdkeklxbnoxclhKZE1QUVNnNVFhSExZdXlBUGNHSlFXeGIxVWFQVU5aU2RLZ1pZS0laWENOdHBrTEhUVmN4Ny1SZVA4YUVxRjBQR0VNeHBLODlicVppVzVGNVZyZklHR2k2NzBkZw?oc=5",
       "published": "Wed, 22 Apr 2026 07:00:00 GMT",
@@ -1396,10 +1221,185 @@
     },
     {
       "region": "Nova Scotia",
+      "title": "Lunenburg, N.S., to ease water conservation measures two days after dam breach - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTndkWTROZE03TEc5SHdOSGo2aVhuMzFRNFBQbkdpSmxyRnNWZ0Y0eDBzV0JoY2xhSzZmNjAwYm11Mnhxc3RvYkpKQ08zOXRDRGFEUklCdFp3aF9STmo3UXJZVERZa1FFT2FIU3JiMFBLSWFWV1V3OUNNQ3ZRQkh3a2FQU1owdHZqaWZxVFBzenoyeXYwcjA5TFBjYlFZS29qOWdZM1RBeXE5VzhBcmdLR1dqaHp5SmNYcUVIV2RPLWJSN1Bka1gwOWhHaTBnZFdPb29QdmNGYzM?oc=5",
+      "published": "Fri, 04 Sep 2026 07:00:00 GMT",
+      "source": "CTV News"
+    },
+    {
+      "region": "Nova Scotia",
       "title": "Conservation organizations, students concerned about layoff at Acadia's herbarium - CBC",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNjBrMjRuWnhhaGc5TzFXc0RWanlzd2tXLU1OOGpCMHQ5ZGpYU2hLZV9VTlladS1yN296V2xSLWZuUk5tZVNsTzlBZFAyUlMtb19OZTF1LW95QWpINi0ydzJ3d3FPam1iOXBJclNoOTVMYURRUk1xT1F6RE1KU0YwczRNc2x6UWFDSWhwTllJXzhuOGJBNHhPZ29nWHZpX2RQaU8xcEtwNnBzdmN2N3pLLXdURUlHXzlrTUVKMExNQU9Zb1QtUk5UcnBsUlNxdw?oc=5",
       "published": "Thu, 19 Mar 2026 07:00:00 GMT",
       "source": "CBC"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Nova Scotia business accused of buying illegal lobster denies allegations - CityNews Halifax",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQakpKZHYzcU9jVWdMSF9KLWllZ0l3c2Q1NjJGeWk4Y3N5RGtlbWNNMXFITFgtZy1venRxMGRxZXRQYUVuTF9MS0ZXM0ZnZE1ZenJrc3ZwT2diWWxNNDdvMWZabG1Dc1Vxd1lBRWlMdHE2NFVXUnpQRTNtMmtnYlkzeDJJUEdudzFqeHF1NnJ4b1pZbHNUZ0xuWHNYb0lGM2Z1NmRSeXU4WDg0ZnZRYzNNQ1FiOA?oc=5",
+      "published": "Sat, 17 Oct 2026 07:00:00 GMT",
+      "source": "CityNews Halifax"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Farmers moving to Nova Scotia where farm costs same as 1-bedroom condo in B.C. - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXEyVjY3Uld0OWRiQWd2WnR2ZEJOMFNmMmY2eENwbW5zZ3g4RHFfTklEWWpNYWFkbzhBUDBRYldvSVdvYjl1eHR5cW02SEVtLWh5RUV3U2llM3lTZUVCNThXTm9ua0FTcXUwTjVQRTFtV2tucE9PQkFpd3RGOEk2OFY1OEM1Q2xwQks4?oc=5",
+      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "source": "Global News"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Crews contain, stabilize dam breach in Lunenburg, N.S. - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaGJ3MHdzRFZZRFEtc0pLY3lSUEEtaGFBU3pKYndTWTRSVFJmNnE0TDhnQlE5VnA5ZVVqM0FuNjZuemE1V0JHWFNMOFQxRE5aeWlKRjF2blBOVnJ2YXh5dVBMMVZudGFsYlBaaTlQR2tuUEdEUlRJQ0g3ZUVnNkY3Yk8wcXFEblNDR1dIWGhyQnFkVTJWT1ZFaHZtRk56SjBTcU9sbU9LQ3ZoWU5aMVFhYzh3bzNrakNIcDV4cnVZV0dsd2JVREp2SVFYbFBKMEFVMThNMGdVME4?oc=5",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "source": "CTV News"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "All Eyes on Shubenacadie Sam for Annual Prediction - Government of Nova Scotia",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWjR1Si0zZE03REc1YnBoU1d2eEJMX0UxYkxIeWRUOUotdHhmVWd3UEU0QUFWeG1uTkozXzluZnk2cGpCeFNZRnpsZnpQa0tENnpIeGRhT1lPdG1Zc0lfcnhKOVcySmNMMEJnWFJyc0NrQ1Y2SHc0ZExfVUZVdzhXLWVaOGN2MDRaUjNWNQ?oc=5",
+      "published": "Tue, 27 Jan 2026 08:00:00 GMT",
+      "source": "Government of Nova Scotia"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Two lobster businesses facing charges for illegal buying in Nova Scotia - CityNews Halifax",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYksxWVNNRUlHZldzMUR2RkcyZVZFb054eHBxcWZvLURaTWFzOXZoN09YWkFleDg4TDFVZkRDWHM0OHN5ajFhWkZjb3NTeXV6NmtleG5pZWZIYUFsRkNLTDFEVjhKNy1SbThVSTNVdWhyMFNFR0NVY0N4ek9wT1k4Nm41MU0ybkxCRGdPT1F6TFVDbWhjSWg4STd3Y3k1NlVpTHIyVFdPcHlWU1pnWGluQg?oc=5",
+      "published": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "source": "CityNews Halifax"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "New nature reserve announced in Nova Scotia’s Digby County - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdXR1RG9KZ0NhaWNtZWxqWlFsNUhfUFNWaFJBM2tnY0U5QVRId0VyXzVfZ0tJdjRxYWk1THBRWE14a1dObmIxYl82SklwVjdqWjdPVFZFZExfSlRwVTNqX2doa2FNeXNJUDczb0M4RkpXcEYyTmlwdVB4UV9zM2I0ZndGU2V1d1BVQzNCLU94TkxrSVlVbEtyQW5sZXIzT2Q3ZmxQVDlqLU5aQXRTNkNj?oc=5",
+      "published": "Wed, 27 May 2026 07:00:00 GMT",
+      "source": "CTV News"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "An Oasis in a Nova Scotia Food Desert - Bluedot Living",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1ZXA1QXhIeEtKanJDY0FXSWtyOE04ZlVIREZHbmMyNGtjbDM4M3E5QXBvQ2VKQ0VPVjJYaWsycjRmTkVyTnZ3MzAzQVhITW4yVU5WNXd3V1dyczB1aDdQVm5tcXhYejZOejZKTzE2WjJwQQ?oc=5",
+      "published": "Mon, 13 Jul 2026 07:00:00 GMT",
+      "source": "Bluedot Living"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Mainland moose will be harmed by wind turbine project: Advocates - CityNews Halifax",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaHh1Ujc4aGtjVEFmdkVuTHd2QXRnaVZ3RFlUMVFXOWZjRVJ6czE1a3FkaFBZcGlTT19rbDhQNzZmcXp3NDZoM1FCSU5qSDZpcWJMbGdUV2YxUlN0OUJOcE1XOGJlQnNnY0F6SDRITnNsVU8wZEdRUk4wTGtDZTdVamRoUTJ2VFZZYjRSYTViSUpBQnlYM1J1WnBQdThYQ3JSSWFJVlNMU20?oc=5",
+      "published": "Mon, 13 Apr 2026 07:00:00 GMT",
+      "source": "CityNews Halifax"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "N.S. wildlife rehabilitation centre sees influx of orphaned white-tailed deer - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdUUxM2xjQUNma1djOEl3Y202NzNzUFNyekZ6dDdpMTVieHo3emhSOHgyS2VjRmRCTUNRWFdiYUdmMXdXdFZFTG4tTHFpS3J6ckxWZzdhaTB3bTRNSVh5NnFTbThzRmFaV2xuZ21ncWpMVHZ6Uk5OT2xqYjlVbTVCRDM4b1RrYzBrNHBlVUVrNWx5YUFqbDNvWVlzRVlsNl9oNDE5Y3o0a2gwTGJyd0lkWWRBVXNnelhvb3pUdVBmOWtpNDNGeWd3?oc=5",
+      "published": "Wed, 17 Jun 2026 07:00:00 GMT",
+      "source": "CTV News"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Charges laid against two Nova Scotia businesses accused of illegal lobster buying - CityNews Halifax",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFZHNTNjOWk1SzJ6VTRSckx2VFFZT09IclpvWVV1R1RtQUkxeXF5RGhvZlVIU2JUa2xreWV3eDNQTW41aU9hMU1fZmpTUGgxQVY0SXl2dnNGY1VqOXFmcnk5YVNKM1NUdFh2aXAxbHVtd2thMVl1amJMREVUU0hQUW5rdWZmNEZ5M1NOSkY5Ulo0NFJoNGhKTHJ2RzFBaENUaktXV0doX2w1NF9sRElfMnFObzJvV3lNWXFEZ3pR?oc=5",
+      "published": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "source": "CityNews Halifax"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "This Nova Scotia house ‘listens to the land’ - Wallpaper*",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVlBBd2kxbVN3bFFITmVSRk1rbFpwdEhkcGZXSlhxQjRXZmNONDVWUUxZTjFTdV9zNUF2YlgyeWNmOTN2VHZNSHR6WHhEcFZXelZqU242dS1ZZldrZ0E0STQ1Tnh0aUxHNGVhN3FJdEc2QzhtLWVzbDBoUC1zSUFRT281YmhwYzFabG9hcWZ2LWdHVl8za3VOdzd2NV81Q1FtN3htNg?oc=5",
+      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+      "source": "Wallpaper*"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Nova Scotia is getting its first dedicated black bear cub rehab centre - Cottage Life",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNclFGdlJTdGpuSFlacTRIbExIZVBRUnZZRkhnLWJ6T21lWjM1QUFFUWg0TVZzOUdaMERBUnpyZmpDcmpBSmNKTXpqa1ZqdTctTTZVdXNxQVQwbUtBX21sM0d1RTlRd1hmcFR1NHQ4RU5RQVBCWjU0ZmtnZXp6bVBSRW5ka1c0VUdyZ0tBQ0EtZnRpMm5INWJ3R0lrWkF5aDA0SVB5cWZkZw?oc=5",
+      "published": "Wed, 04 Mar 2026 08:00:00 GMT",
+      "source": "Cottage Life"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Nature Trust launches virtual tours of protected lands - Global News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXRPdUtPT25yV1N6dlFjWnh4Y1V1RXBudUFMSURZNjJuUE85blFHMVdLczlZUkFBRXNzSzdNY1NHdlNET2hMMHlWaWFpc0JSeEJlcVZJSkNoWHJwR2pLbVpKYjJzaGRTcTF2OXMwbTVpS1piMllZNkNJSzc2S1FXTlNUQ2xHSEZpUlZyUnNwdktNalUxQVE?oc=5",
+      "published": "Mon, 11 May 2026 07:00:00 GMT",
+      "source": "Global News"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "The Largest Artificial Lake In Nova Scotia Is A Freshwater Gem With Fishing, Wildlife, And Paddling - https://www.islands.com/",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVpoUWJUd05xLWlTMmY5QVRoRnM0RmN6bi1LaFROLS1ZU09vS1pOQXVaQkw2dFJEY2RsWC1CSVB0YUQxc0k0NUhrdnBSR0NmUEZwUUJHSHVrRHN4TW40LXo1THgxVkF0bnA5clVkX2dIaUJpRDk3cUR0Q0twMGIzbXdBeEJoOUlwSVRvTkw5QU5sendGY05PVGpGUGVKREo2RGZhZDFsVXF3RkFQRlNlcmdFZnpPb0h3Y1llNExoaDk5QnhyQ0t3LQ?oc=5",
+      "published": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "source": "https://www.islands.com/"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Nova Scotia’s first black bear rehab centre to open this spring - The Signal",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUTJHVzUyT2tUUmJRV043cDh3c0QwVjZpUEtOc0gtQVpPR2RRWGphOUc4XzE0VlF3NE5iT3o4WDZnZHNCSHFOS255UTdmSjE5Y0llTjczdGFUVl9YSElJaGNXS2sxVU1DcGtuMGpqTDV2MWJoLV9ONXIxajMwZGsteEZoQm5ZakRlX2IxeA?oc=5",
+      "published": "Thu, 12 Feb 2026 08:00:00 GMT",
+      "source": "The Signal"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Blue lobster, but without the vodka: a visit to Dal’s marine biodiversity centre - Halifax Examiner",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2VFS2xNYTM4WV9xRWVVZkV0ejBLNnh4RzZ6bjVuSjNYaVJ4d25QVVBkNWw4RWY5X0Q1aDlxMk4yOXg0SnF3ck1lVExlVml2a2Z2anVYa2FKb1ByTWxTRXhLdi1sYVRMSFF4Zl8wcmFFZmFRc2NVSTNzaVVPODJ1WTMzM1RHQ092cjZac1AtaDY0NWpEV1J6ZlVKUHZ0WlJYWVB6T3o0V2RyVGJkSUt4QlhDUkVSdWVHVzNxeF9DTQ?oc=5",
+      "published": "Thu, 11 Jun 2026 07:00:00 GMT",
+      "source": "Halifax Examiner"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "It used to host heavy industry. Now, Big Glace Bay Lake, N.S. is flourishing as a home for wildlife - Canadian Geographic",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS0xQMERXaTFfMGpoZkVvanlsTGJ2eVVwQ2tMQjQtSVFRNDJJcjJKTDRzekN6Q1JDeHlMTncxWUdud0hWaEJoUFJyMkFkWlhaZHB4a1ppX0t4b240aHZ0cXpOY0RjSmpVV2pldjFsQ3BZVktFVGZhVDJCZ1RjQXRoMFVtWnp3WFBORkNfT3VqN1pPZmQxTzdJcXROcGEzMW5DRlphdm5mMTlBVjN1Yi1KbkFFZ3hBcVZJOUpKdERpWjVIYS1CeHc?oc=5",
+      "published": "Tue, 21 Apr 2026 07:00:00 GMT",
+      "source": "Canadian Geographic"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Under An Hour From Halifax Sits Canada's Fun Wildlife Park With Scenic Wetlands And Trails - https://www.islands.com/",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSmRrbFZKM1JDQ2lMM21YRTVqN3ZQbDUtVkZ5OEsyV3hnY1FrMmVwS21mdXBycWUtUEZxZmV5ejRiWTNDemRxOTJsaXhnZVZ4TUJnSVNpc3VhZVlVTWo4ZFBjQnJ2QXhuMkZpbXJ5S01HZ1M3TmdTRmRNRjJLTDRsN01EU0JYQlhmdVpQTFYzOE53d1BvVXEzRkdsVThJXzJjUWhySlBFVk96TUNzN1phUHV4SkZndWRPVzd3NHYzeFB2Q2NVdmV0eGtXY3hPTmlqVDA5SjFENTQ?oc=5",
+      "published": "Sat, 15 Aug 2026 07:00:00 GMT",
+      "source": "https://www.islands.com/"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "N.S. group seeking to protect 11,000 hectares of wilderness around Ingram River - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMTlYSzVVUGFXVHd3Z2Y5cV80dFduVEc4VktHRE5JSG55STBUbmh5eXF4dlhtVlZkMFFRNkozMlVJU0lEck40UFRKSzZGNm9rSHNBVnZlTVk3M0RZRWpWbVZzZjZlQU9DNTJsRVpsaFoxa0NaOUgyWTBGd3lCR0drcmtYeldyM21fTlpmRHJ4Rmw2Vm1mLTRmU2w3dUNQOFg4c3RFci1Wc2Q4bFh2ZW0tMXBFUnNhbDJzb3JiSzlKSmp6dkFEcGMtUQ?oc=5",
+      "published": "Sun, 08 Mar 2026 08:00:00 GMT",
+      "source": "CTV News"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Harry the Swan Doing Well in Nova Scotia says Rescue Group - VOCM",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XVFVERVNiY1E1bExDa3JqeHpHelpiQ0UtdzhZLVF4RnRDTW1FM0VnRmdhRUs3ZktnZG5XUDJicE5KeEhEcmtrRDd6bw?oc=5",
+      "published": "Sat, 11 Apr 2026 07:00:00 GMT",
+      "source": "VOCM"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Advocates concerned Cape Breton beach nourishment project putting piping plovers at risk - Halifax Examiner",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdnBjWXlxQllsVDhfNmZTeXpVWTVVQWNCeldOZ3EzR2NpNmhLaFVTaXpUT19KbGtPNXc3T0ZnSkoyckJydHZBTFYweVZ1VGhrU2Vqc0VKUTNKc19vLUV2ejZ5RWgyTkdlTURNZWZRNkZZLS1SdzhNR1ZLMUdfSmFxelZsUWs2a1lHU1dlOGIzRWoyVy1pLUZKRm9wNXR4R1JKZ29WdzZkTTU5TjZNYXZpcVhINUNQYldmdWxGbXVEVnk2bGhNWHRwTE5qS1VTMENGTndwcUY4VlljZXA4XzZv?oc=5",
+      "published": "Tue, 03 Mar 2026 08:00:00 GMT",
+      "source": "Halifax Examiner"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Most Nova Scotians want province to protect more land: survey - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RZFlUZ2xmZllZMDQySUxYOFhfYVdwSk9uQXpZRkIwRlYzUU1TRWpiM0l4d0xuaGRkTEtMRk9ORDdiLThyOU1reTg1T1U4c0ViTy1Mdzl6OGFkZw?oc=5",
+      "published": "Wed, 22 Apr 2026 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Cape Breton groups alarmed as more Atlantic salmon deemed endangered - CBC",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUVBBbkxkQjA3RG5TTGNka1VjY0ZFQVFyVG1PNmdRTU9sTnpad01LazUwSjB0cGZKdGVhT3ViZF94bjRsLXFiWjNHeWZkbzBITUxQZEdTVTJfRzBQa0M4WjBJS0dqMFlEVkNyeEhqV2JndDJjQ0NZTVF5Q1Q0d3o3X1NmNXhXbk1fR2JjQnVjUkxkeG96VkptOUZGSFZWdm01dUdWdFdVMA?oc=5",
+      "published": "Fri, 30 Jan 2026 08:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Nova Scotia",
+      "title": "Shubenacadie Wildlife Park opens for summer season May 15 - Halifax Herald",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNENxaGhLdmlXazVVeXJRem5WSmtibGlETGlyQnRfU3IyZ3hEakhuUTlwdlhqMXZORFh2Z1FOdV9IZ0UtSzRnWjhFelUtRi1hWmNsQ210R3Z5a0l0RXpaQ2RVa25Vd3QzMGhVVm5GblMtZWVxa1BoMUZfS0NYa0JqVFc4bzJWLVNlNkEwQlJiNnhxQkdD?oc=5",
+      "published": "Thu, 14 May 2026 07:00:00 GMT",
+      "source": "Halifax Herald"
     },
     {
       "region": "Prince Edward Island",
@@ -1550,16 +1550,16 @@
     },
     {
       "region": "Prince Edward Island",
-      "title": "Removing starling nests can be deadly for baby birds, P.E.I. wildlife rescuer warns - CBC",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOVFkTW1QSTU0bTRIdFFCeEtFS2JoNlU2a1VIQ2hFVkdMcnNOMXhSY1pNZzdNZGgtTEVYXy1TTVZDVXFDel9KMkRMd05xbFpTUWpSbUd0Z3dwc3RkNnpUYWNsa01tSnc1dC1RSFdDbm5lZjFPY1ExWFZpaVdRazEyWkY4OWtDXzFQdi0yWDJpcHl0NDJZYUk4?oc=5",
-      "published": "Mon, 01 Jun 2026 07:00:00 GMT",
+      "title": "A later hay harvest is helping one of P.E.I.’s threatened birds survive - CBC",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLXd3WWM2MUx0SV9KUHF4alZndVFyajJGQWJaYTJONHZaa0RsVVozV2dVLVg1QmNCZ0w4R3NFVDFBTi1UbEFWRmNVR3NLS2pXaTQ2TFp3ZERKWC1td3VQay1lT1UxbnNLUUNXS085N3lVMU5ES1ltYVI3LWZoTkVsdDJUQnpUSDZhYXFFUm1rMzVwdTQwQlp4bQ?oc=5",
+      "published": "Sat, 18 Jul 2026 07:00:00 GMT",
       "source": "CBC"
     },
     {
       "region": "Prince Edward Island",
-      "title": "A later hay harvest is helping one of P.E.I.’s threatened birds survive - CBC",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLXd3WWM2MUx0SV9KUHF4alZndVFyajJGQWJaYTJONHZaa0RsVVozV2dVLVg1QmNCZ0w4R3NFVDFBTi1UbEFWRmNVR3NLS2pXaTQ2TFp3ZERKWC1td3VQay1lT1UxbnNLUUNXS085N3lVMU5ES1ltYVI3LWZoTkVsdDJUQnpUSDZhYXFFUm1rMzVwdTQwQlp4bQ?oc=5",
-      "published": "Sat, 18 Jul 2026 07:00:00 GMT",
+      "title": "Removing starling nests can be deadly for baby birds, P.E.I. wildlife rescuer warns - CBC",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOVFkTW1QSTU0bTRIdFFCeEtFS2JoNlU2a1VIQ2hFVkdMcnNOMXhSY1pNZzdNZGgtTEVYXy1TTVZDVXFDel9KMkRMd05xbFpTUWpSbUd0Z3dwc3RkNnpUYWNsa01tSnc1dC1RSFdDbm5lZjFPY1ExWFZpaVdRazEyWkY4OWtDXzFQdi0yWDJpcHl0NDJZYUk4?oc=5",
+      "published": "Mon, 01 Jun 2026 07:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -1711,17 +1711,24 @@
     },
     {
       "region": "Prince Edward Island",
-      "title": "Visitor guidelines - Parks Canada",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0NEFjUUtZZlJQVmxPQk15blZjeUgyaHFvMUpIVk9zWnktN2dOV1VtUGE4cFgzaXlOblNiM3VDM3Y0SkZrMDlPV0ZoT3p6RU5BYWZKT2FCaW9xSTByWFQwR2l5RGdxSHZLa2NsVmpiNzAzX1E?oc=5",
-      "published": "Mon, 28 Jul 2025 07:00:00 GMT",
-      "source": "Parks Canada"
-    },
-    {
-      "region": "Prince Edward Island",
       "title": "Five parcels of land protected under Natural Area Protection Act - Government of Prince Edward Island",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSnFxdy1Gb19kaEYtZzgtcVJyNEo5TEJyTFhlMnlQNjJhLXVHdGNMT3VOZTFmOUt1dFlEX1A1RUFyek9HSlBBVnN4R0xHT2IyQWdXMExfeTZpNTZpM1VIS2tYaHNtRk5TcWlNWUpIY3Vad1pHZUU3ekJIZkxyUXB3RE51bHNuOTZCdFNWNjQ1MDZrTExNdVA4Ym56enVTQ181VDFBa3M1T0o4UQ?oc=5",
       "published": "Tue, 26 Jul 2016 07:00:00 GMT",
       "source": "Government of Prince Edward Island"
+    },
+    {
+      "region": "Prince Edward Island",
+      "title": "5 most snake-filled waterbodies in the Maritimes: Shubenacadie River, Grand Lake, Morell River and more - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQR0h1UG1RQWFhV0RwYUVjU2dBUFFEcGx2TW5ob1dMYnFMRlEtNDBxTHQtZndnamFOengtMHQ5SGlnWGpubWI1T05oMnh6dmd3OFZsai1POUNiMWdLYVdQc3JuUXpySEpja2VnMTB5YUVoRkZubWZ0VERLUXM2VE1Wa1pzU0hOWkRQd2xKaWR6UzkwR1FueWFNY3JpZjJZdWJuQTZNeGxPMTVEbWEzLWtPb2NyWjYySFlmMWhBdGNLV1E3ZkJCX3Z2VmRTeDdIR0JrVHlwNnB4ZU80TlJnSTI0cEI4NDg4QjM2eEdTRFVsQk9TU1ptNWFXRWJGZHlzdXYwLUNXVHM3U0fSAY4CQVVfeXFMT0N1eXIydXdiMU05Sm91N0ZvcDN6aEdCYlBkLWFRQ3k2cFUwSVczcFpFX2I3RERIcWFOVnhfQm85MUtyNS1fMXgwSk0ybndUM2gzdDF6RXdUQVN0MDFlQjdPenNCSUJlMl9GbjJVbklJcWY3Mkc4eGJDeFlIRkpvaENzalJDTV8xcHllNExBVGlKQVc5MHdCaU5vbHRzMmNuOGpvTlkxZmJTeHlVVE94NkdmUVpOQU9XUkJPVThNY21lMG9OSVVhZFIyVndBODY5Q2lWak1zUkMzQlp4YWEtVFZ4NTBZUXgteVFMV2dqYTNTVktsSC0tUHEtdUVVTXNsc0RHYkY1cHJmcE9mSEFn?oc=5",
+      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
+      "source": "The Times of India"
+    },
+    {
+      "region": "Prince Edward Island",
+      "title": "Visitor guidelines - Parks Canada",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0NEFjUUtZZlJQVmxPQk15blZjeUgyaHFvMUpIVk9zWnktN2dOV1VtUGE4cFgzaXlOblNiM3VDM3Y0SkZrMDlPV0ZoT3p6RU5BYWZKT2FCaW9xSTByWFQwR2l5RGdxSHZLa2NsVmpiNzAzX1E?oc=5",
+      "published": "Mon, 28 Jul 2025 07:00:00 GMT",
+      "source": "Parks Canada"
     },
     {
       "region": "Prince Edward Island",
@@ -1774,17 +1781,17 @@
     },
     {
       "region": "Prince Edward Island",
-      "title": "Jennifer Dewland Named DUC’s Prince Edward Island Volunteer of the Year - Ducks Unlimited Canada",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQkxiZEdCay1qdll0a2JkSUFzVkNraEZFUV9uU1RUTUNFRkUyQ3BHaTFMMlRBWHVOVENVYm1UTlRBRmpuS3VEU1BwVW44T2VPX1F1MjhncWZFUzFLNTVtUzJyMm1pbWwxU1ZLMGJvRUNWODNmcEw2cDNkaGczQ2IzUktVWTAyNkZkOFUxbWNERC1RNHg5dFA3Wk1NRXJNQy02V1duN050dzR3OWdOYVZfY05XZ3NZdm1uTDdhaUwtbkJGZDZKaTFQSw?oc=5",
-      "published": "Thu, 18 Apr 2024 07:00:00 GMT",
-      "source": "Ducks Unlimited Canada"
-    },
-    {
-      "region": "Prince Edward Island",
       "title": "Climate Challenge Fund: Supporting PEI’s environmental innovators - Government of Prince Edward Island",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSDNLVksxZ0NZbm1rTElqNjRuRG9wZTJQWjhRcHU5SnQwYUU4VHhxMllaN0NDZGMwRTlBXzB1a195cm0yZFhyX2pxZ0xYOGlOWDNHTTYxWWhwX3JZYjlpdWFkanptclQtX2FzVGxzQnBiNHhpSnlkajJkRkJJQmVWMW5Lck91LVZ2NHJOQzZDQlpoV2daZHl5ejBBNkdBT0tfR09yd21rNmc?oc=5",
       "published": "Fri, 22 Apr 2022 07:00:00 GMT",
       "source": "Government of Prince Edward Island"
+    },
+    {
+      "region": "Prince Edward Island",
+      "title": "Jennifer Dewland Named DUC’s Prince Edward Island Volunteer of the Year - Ducks Unlimited Canada",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQkxiZEdCay1qdll0a2JkSUFzVkNraEZFUV9uU1RUTUNFRkUyQ3BHaTFMMlRBWHVOVENVYm1UTlRBRmpuS3VEU1BwVW44T2VPX1F1MjhncWZFUzFLNTVtUzJyMm1pbWwxU1ZLMGJvRUNWODNmcEw2cDNkaGczQ2IzUktVWTAyNkZkOFUxbWNERC1RNHg5dFA3Wk1NRXJNQy02V1duN050dzR3OWdOYVZfY05XZ3NZdm1uTDdhaUwtbkJGZDZKaTFQSw?oc=5",
+      "published": "Thu, 18 Apr 2024 07:00:00 GMT",
+      "source": "Ducks Unlimited Canada"
     },
     {
       "region": "Prince Edward Island",
@@ -1837,17 +1844,17 @@
     },
     {
       "region": "Prince Edward Island",
-      "title": "Species at risk 'simply not protected' on P.E.I., says new report - CBC",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNXExaC05RkdabC10VHpQNktoek56UGhlS1Z4ZGtwRnc0MVRhOUNmMnB6X0ZzSmcxc0RpRy05OENuM0xIci1CV1VyVEtweURvYW45aF92RTFZYUdfODNUY1hONGxxbkY0dXk5WDZMTmJ4UWhyU25CaERXWkwzLXJRUDNHVVBYVnZLVDF3TWpvUzBpYm9GTGppaXgwNzl0UWdjRWlaaQ?oc=5",
-      "published": "Mon, 21 Mar 2022 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Prince Edward Island",
       "title": "Islanders: don’t take wetlands for granted - Ducks Unlimited Canada",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNl9LMUlxX253LUJ1ZVZSYXhQcWRxeUNQQ3BUX3pBUlFocnJPM0JJc214YUJVWEtNeDFKM01XUHY4VDZtOTczcEpSVk5FZWFHSmY4SHE0cXZzRGZwLTZGaHFFZkM3ZmtuS2xESHFfUlhGN013NG9iUi1JWGdwN0lld2lfS0N3Nmx5VzdNYUxlMW9jSDkyR1BFQWNKaFdOU1FE?oc=5",
       "published": "Mon, 01 Feb 2021 08:00:00 GMT",
       "source": "Ducks Unlimited Canada"
+    },
+    {
+      "region": "Prince Edward Island",
+      "title": "Species at risk 'simply not protected' on P.E.I., says new report - CBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNXExaC05RkdabC10VHpQNktoek56UGhlS1Z4ZGtwRnc0MVRhOUNmMnB6X0ZzSmcxc0RpRy05OENuM0xIci1CV1VyVEtweURvYW45aF92RTFZYUdfODNUY1hONGxxbkY0dXk5WDZMTmJ4UWhyU25CaERXWkwzLXJRUDNHVVBYVnZLVDF3TWpvUzBpYm9GTGppaXgwNzl0UWdjRWlaaQ?oc=5",
+      "published": "Mon, 21 Mar 2022 07:00:00 GMT",
+      "source": "CBC"
     },
     {
       "region": "Prince Edward Island",
@@ -1921,16 +1928,16 @@
     },
     {
       "region": "Prince Edward Island",
-      "title": "New reserve to protect 49 hectares of woodland near St. Peters Bay - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVVdUX3dqVWlvYnR0NE5GX2RFR2JxMUlMWUVORExUamM3ajA4U0EyUkFJWWZnU0VUQkNRTVVzTE0zTGFEcEJXbGFyNi0yWXpSOEdoWGQ2OElBWlFCLVBuRTVldUp6X0piSXoxQ3p1QWNTanBXZlp3YlpNYk96UFhYZ3Y2MHhtX08tX1R2TXFma0pxeUdVeWxVdXh6TG9JY1haQmtsc3k5MVY?oc=5",
-      "published": "Wed, 10 Aug 2022 07:00:00 GMT",
+      "title": "New tool helps Islanders identify wetlands and know where development is restricted - CBC",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS0YyTjRGMF9LTG1PYU1kSjFOejN2ZXNxajJPQXowMnhDVnFpZUhpYW84MTc1aG5oS3BDSXI1RnhQdjkxRFF4Vm5CRkxIdkJlRm9FVFZkQ1pSTmpNYTd2UTA0b1Axck5IamE3Rmo2ZVZLY0JvWWpONGsyaTdZTUJ0a0piajFfNFVzR0hPdEc0RkdJcHdrX1h3?oc=5",
+      "published": "Sun, 15 Jun 2025 07:00:00 GMT",
       "source": "CBC"
     },
     {
       "region": "Prince Edward Island",
-      "title": "New tool helps Islanders identify wetlands and know where development is restricted - CBC",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS0YyTjRGMF9LTG1PYU1kSjFOejN2ZXNxajJPQXowMnhDVnFpZUhpYW84MTc1aG5oS3BDSXI1RnhQdjkxRFF4Vm5CRkxIdkJlRm9FVFZkQ1pSTmpNYTd2UTA0b1Axck5IamE3Rmo2ZVZLY0JvWWpONGsyaTdZTUJ0a0piajFfNFVzR0hPdEc0RkdJcHdrX1h3?oc=5",
-      "published": "Sun, 15 Jun 2025 07:00:00 GMT",
+      "title": "New reserve to protect 49 hectares of woodland near St. Peters Bay - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVVdUX3dqVWlvYnR0NE5GX2RFR2JxMUlMWUVORExUamM3ajA4U0EyUkFJWWZnU0VUQkNRTVVzTE0zTGFEcEJXbGFyNi0yWXpSOEdoWGQ2OElBWlFCLVBuRTVldUp6X0piSXoxQ3p1QWNTanBXZlp3YlpNYk96UFhYZ3Y2MHhtX08tX1R2TXFma0pxeUdVeWxVdXh6TG9JY1haQmtsc3k5MVY?oc=5",
+      "published": "Wed, 10 Aug 2022 07:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -1970,17 +1977,17 @@
     },
     {
       "region": "Prince Edward Island",
-      "title": "Wildlife report suggests 23 species have disappeared from P.E.I. - TownAndCountryToday.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2labV8xNWJ0dDdHU3dvUnJKbVVwYnJSbGhPY0VOU1lBMy1DUXpLOVVKWldCT2hyZVZkMXZxS1FaMXBDZVBjbDdRQ1hKSmJKbEhYWTJBRnBrT2t0TE1HZm5ESDJGQmxDNGN3alFZeUJUWldoT2tBT19CM1ZSR1FBT01GSVlHazBRLVhKc3FLY1ZhWnhKQkdGcGNnaFRYNXhsYnJKdmNiYTV6eXN0clNZTWhFZG93SS12WUk2NjlDb1c?oc=5",
-      "published": "Mon, 29 Sep 2025 07:00:00 GMT",
-      "source": "TownAndCountryToday.com"
-    },
-    {
-      "region": "Prince Edward Island",
       "title": "Island Nature Trust gets new federal funding for land protection - CBC",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDJGLUFHSVUzWkVmTjR4bUpZdzFRMEVkN2FTSktPNXZyWnozSEFwUDBzbnl6T0x0Ukt4ZlNqQldxUXZXN3VLb01oRkRneVhHeHFWRDI0dklySnhwV3VWcXNuMGhaN1JWNURxbFlGbDFfMzFOZXdhMEYzS0pyQnNrLUlDVGpBLVRTQ1RLbmdDQXBVV2FwcWY0ckRXaDVtaGlXeFM0azRBTll0MzJKLTR1eUU4WQ?oc=5",
       "published": "Fri, 25 Nov 2022 08:00:00 GMT",
       "source": "CBC"
+    },
+    {
+      "region": "Prince Edward Island",
+      "title": "Wildlife report suggests 23 species have disappeared from P.E.I. - TownAndCountryToday.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2labV8xNWJ0dDdHU3dvUnJKbVVwYnJSbGhPY0VOU1lBMy1DUXpLOVVKWldCT2hyZVZkMXZxS1FaMXBDZVBjbDdRQ1hKSmJKbEhYWTJBRnBrT2t0TE1HZm5ESDJGQmxDNGN3alFZeUJUWldoT2tBT19CM1ZSR1FBT01GSVlHazBRLVhKc3FLY1ZhWnhKQkdGcGNnaFRYNXhsYnJKdmNiYTV6eXN0clNZTWhFZG93SS12WUk2NjlDb1c?oc=5",
+      "published": "Mon, 29 Sep 2025 07:00:00 GMT",
+      "source": "TownAndCountryToday.com"
     },
     {
       "region": "Prince Edward Island",
@@ -2047,6 +2054,13 @@
     },
     {
       "region": "Prince Edward Island",
+      "title": "Curious about bats? Call 1-833-434-BATS (2287) - UPEI",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZlFldk8wTjlscGx3RU56V0p1MUNLWktDUC10b0Uyc1RpUl9tZFhiT1RwZXdZWS1CNWliX215QjEwdWRnQzJyWDh3aUJBOTJxNXpZWXljZlVUTUdfdGplX210enREQlFkUjRJTk85bUpxb1I2QmRkTTZwRnQ0OHRVN3ZLd1d1eE1lY1cwaEY4S2xFWEJKa3c?oc=5",
+      "published": "Mon, 01 Jun 2020 07:00:00 GMT",
+      "source": "UPEI"
+    },
+    {
+      "region": "Prince Edward Island",
       "title": "‘Bigger than Belize’: Conservation authorities push back against provincial boundary changes - CTV News",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSGFzbDlmaUlLaUZZZ2p0eWhMMVpoVVphZTBnZGxpR1lxOThfVFNQYUhweE1KMUFMamdBMUNTU1JZRkI3Q3haUXc4RXpxN2IyTG9qZ0o1d3VtUkZDY2EtRTN5M2t6dTdzM0QzTXM1TUtSTFViSVd3WGhlV3RLUDNXM01DM3Atb2R5bmRLa3RlWTRpdWR6M3pQSFZLQjdiYzlqb3dUME4xY3FxSkZ5SjFtRkZVVEppb2ljdlNKb2dwUnBBMy1vOHp3?oc=5",
       "published": "Thu, 04 Dec 2025 08:00:00 GMT",
@@ -2058,13 +2072,6 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFcDJzN2FMajMxMGNCT0pYYXFrM0xyNHRYUC0yN1VVQnNEd190MzNHbnI4S2gtUWhaWVA2SldFY3UyY1NIR3VPRXpwby1fN3RJR005VUR2UnZyaE52aXNz?oc=5",
       "published": "Mon, 03 Jun 2024 07:00:00 GMT",
       "source": "Nature"
-    },
-    {
-      "region": "Prince Edward Island",
-      "title": "Curious about bats? Call 1-833-434-BATS (2287) - UPEI",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZlFldk8wTjlscGx3RU56V0p1MUNLWktDUC10b0Uyc1RpUl9tZFhiT1RwZXdZWS1CNWliX215QjEwdWRnQzJyWDh3aUJBOTJxNXpZWXljZlVUTUdfdGplX210enREQlFkUjRJTk85bUpxb1I2QmRkTTZwRnQ0OHRVN3ZLd1d1eE1lY1cwaEY4S2xFWEJKa3c?oc=5",
-      "published": "Mon, 01 Jun 2020 07:00:00 GMT",
-      "source": "UPEI"
     },
     {
       "region": "Prince Edward Island",
@@ -2124,16 +2131,16 @@
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Mount Pearl emergency water conservation order remains in place - CBC",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGQ2eVJVMmk4MWFFYng5WERaX0dxRzEzODBOMS1fVHpzdTBIRWYzM2MxRVlsWHE0OFVRRzZ0Z0VQMlFCSFpTa0RLUHBEcXh0WFo2clRoNE1sOGlXaDl6MF93WXpIcEdvMUp0dnpDVHE3NjJmZWZJeDk0Z3Z2dzRSSldaUEFJNWFKM3Z1QlVYTG5xU2k3MEppS3JvMlR6dFYtZ3ZVcG5R?oc=5",
-      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "title": "Picture perfect: N.L. photographer named Canadian wildlife photographer of the Year - CBC",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObzI5d3JNSXVVNWdNaUNPTzhEVWI3TVN2bEVFVTJsNlY1WnduMkVNeWZhVDJGa2YxRWN6ZzdiNzlKc3NHSnlGMDhrTFJCSGFPQmVISDR1TEE1Tk53ZlU3UktEZmRJYXItVXdCc3ZoZWVaWVZrazdzZTl0c3BMaGNYXzVtcm9PLTlhaHY2QzRVcGc4N1J2Smh0LS1jaw?oc=5",
+      "published": "Sun, 06 Sep 2026 07:00:00 GMT",
       "source": "CBC"
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Picture perfect: N.L. photographer named Canadian wildlife photographer of the Year - CBC",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObzI5d3JNSXVVNWdNaUNPTzhEVWI3TVN2bEVFVTJsNlY1WnduMkVNeWZhVDJGa2YxRWN6ZzdiNzlKc3NHSnlGMDhrTFJCSGFPQmVISDR1TEE1Tk53ZlU3UktEZmRJYXItVXdCc3ZoZWVaWVZrazdzZTl0c3BMaGNYXzVtcm9PLTlhaHY2QzRVcGc4N1J2Smh0LS1jaw?oc=5",
-      "published": "Sun, 06 Sep 2026 07:00:00 GMT",
+      "title": "Mount Pearl emergency water conservation order remains in place - CBC",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGQ2eVJVMmk4MWFFYng5WERaX0dxRzEzODBOMS1fVHpzdTBIRWYzM2MxRVlsWHE0OFVRRzZ0Z0VQMlFCSFpTa0RLUHBEcXh0WFo2clRoNE1sOGlXaDl6MF93WXpIcEdvMUp0dnpDVHE3NjJmZWZJeDk0Z3Z2dzRSSldaUEFJNWFKM3Z1QlVYTG5xU2k3MEppS3JvMlR6dFYtZ3ZVcG5R?oc=5",
+      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -2145,9 +2152,9 @@
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "N.L. government axed possible conservation area to protect local industry, minister says - CBC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQy1LS2xac3ptQnBWSHFPWHhjd20xWXNoVG02UzhqeUFvbGZtWk1hYTlmejNmNy1YdmNxdC1SemFNaE5NeFo1N3cyODNNZkd1UGktZkFHblNtSFVBYzFRb2lGd0NzcGNJaW02RzZfZ2VMMnl0RFhRbWdfc1Y0RG90VmRHWmJoSUk?oc=5",
-      "published": "Wed, 04 Feb 2026 08:00:00 GMT",
+      "title": "Come to Newfoundland, save a puffin — and leave thinking about light pollution - CBC",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSll4WGhiUk9uaFhpcWNiY3o2bXpVc2I0aEdtNE9KbEttVGNTWjRMVHVuLVN3MkpVenVHT19GVTZod1IxdncwcjliYm44RktzR0NzODRZTUxxQ2VOOTkwZDktSS01bnByMGhibHpPSUlfQkowdnpkMEVuVEVzZ256dGhoa0UzR1Z5RjQzQndtUkdTOGc?oc=5",
+      "published": "Wed, 26 Aug 2026 07:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -2159,9 +2166,9 @@
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Come to Newfoundland, save a puffin — and leave thinking about light pollution - CBC",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSll4WGhiUk9uaFhpcWNiY3o2bXpVc2I0aEdtNE9KbEttVGNTWjRMVHVuLVN3MkpVenVHT19GVTZod1IxdncwcjliYm44RktzR0NzODRZTUxxQ2VOOTkwZDktSS01bnByMGhibHpPSUlfQkowdnpkMEVuVEVzZ256dGhoa0UzR1Z5RjQzQndtUkdTOGc?oc=5",
-      "published": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "title": "N.L. government axed possible conservation area to protect local industry, minister says - CBC",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQy1LS2xac3ptQnBWSHFPWHhjd20xWXNoVG02UzhqeUFvbGZtWk1hYTlmejNmNy1YdmNxdC1SemFNaE5NeFo1N3cyODNNZkd1UGktZkFHblNtSFVBYzFRb2lGd0NzcGNJaW02RzZfZ2VMMnl0RFhRbWdfc1Y0RG90VmRHWmJoSUk?oc=5",
+      "published": "Wed, 04 Feb 2026 08:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -2215,79 +2222,9 @@
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Environmental group releases protection plan for Newfoundland, 25 years in the making - CBC",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSGE3bXRZMm9zbmlfY3JRdmVDQVF5T2wwMUlRUk5NMkJESjZ6WkhaUnhSelJkdllpSVNsOHNMY2wxTV8xU0x5R0JnWVVjVVZaUEZUVGx3aTU2UWxWbWc4TG9KU0tfSHlqa3ZSNjNMNE5KeEVZcVlDQWhXMTY0eTg2cDhGVTJXNV9yM21EUm9KMTVYV3dHS2lvZlBFTEp4TTVSRk1zQg?oc=5",
-      "published": "Wed, 03 Jun 2020 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Residents push for marine conservation area off Newfoundland's southwest coast - CBC",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWNqYkZGUVN5LVlFX1ZkZElhbHo5aUM2UjJiakYyTGJlUXhrMXZOcEJTaWxKdlNLSm5sQllrSlhmdGtNS2hHSFRHTmhiWmNfWXNtUkxhN1V3NTRmRDVES0tONWxKN3N4cUNhczMyLU5acDlxSzhJMGttZUhjTXB0RFpwamRpZVZzY2c5b091TEY4cEo4ODJTRXAyN2FVcXdBb3RxVHZaNzIyeVF0ZGc?oc=5",
-      "published": "Wed, 13 Aug 2025 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "9 species protected under province's Endangered Species Act - CBC",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU0I1cHNnU3BhNC1ZT0xJYldxMWR4REFLczVZTjJ1ZXUtZFpvTjFUNVhZRW9yZFE1NDBndkd3QUFWb3pvWGttdktMZGNzV0ViYVc1elQtWlAxVTYyZDNLRFJnYnpBRGhQZjdpREFHQVdoaVkydlYxVHRjbkY5QWp4MUlTMGI1X2c2UWpxMVROLU9QSXBzUDFFZ3NpVnF5RUJrdWtuNUJkYU11cUQ1MTg1ckVjUmktY3pwbDE5RWFDOA?oc=5",
-      "published": "Wed, 29 Apr 2015 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
       "title": "Avian flu responsible for thousands of dead birds in Newfoundland, suggest preliminary tests - CBC",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWjI3Wm9iSzF2UW1CTlpTR01yaW01OUw1Ni1iUnFsZmVEeFZvV090c2hzNzIwc0cwSTQ5Mm02R01hZ2JuOS01TWhwY29RTThmeWFSZjVEdEtjRG92YkhKUGR3d1RCRjZYbjdyNGVPOHF5NktfQl8xbE5aMVlWb1dCSFB0LVFsS1FabHNpek1n?oc=5",
       "published": "Fri, 22 Jul 2022 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Introduce wild turkeys to Newfoundland? Not so fast, says director of wildlife - CBC",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcHlOT3dTS1FSOWM0X3o2NDdVZEs1d1QwVGI4WTNVQXFWQllEd1EwRjNuV2V6YUdWTHB2RWVNV0txY2d2MXhnSjZKcDhXY2JyVTExbnMzS3JuNC1xWE4yRERJWVZBUDE5bGxFdGZoSi1FNWdaVmtoNkpNX0NWOU1yVkp6MVctck1SZjZVMjc3TFE3MXJhV051RQ?oc=5",
-      "published": "Fri, 22 Nov 2019 08:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "South coast fjords could soon be protected marine area, Miawpukek First Nation says - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYzhmelZPLW40dldJdHI1WG9Sakp5OGVsRjhQc2FMVE1xMnJ5M05CdFkyMFBKSzJSOG5OTGt0X3JYYi1vZlRuaE9oWmljclloZTlEQnJZYm5aSkd2RW5SMGdDV0tJZDBQUGJ2SkctTng4Wk5sbHJ0ZUxkbXh4VkJJejJ4dmI2NXBBTnZwUTd4ajFnLU5wcUF4a25Dcmo1TXoxeXc?oc=5",
-      "published": "Sun, 16 Jun 2024 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Freshwater Bay land to be nature reserve after fundraising goal achieved - CBC",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWlIbzJsY20zZVcwbVA0amNwQXM2d2drYkkzQnVxb0VOaUJJUHJLZjJwbFJyMFUxdmFocWV2a3duQkd5MlRtMWtGcFdSMkRKbkxCMnFwSkR6WXpTLUlPNHZMWXE2SjhOd0JVYUU1S0UtSEk5TDlPLXV4aXZScEVqNjlHLUROa1ZZSVdlWC1HWVgydUF1TDJjSmhkTDU?oc=5",
-      "published": "Thu, 24 Oct 2019 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "No evidence of panthers in Newfoundland despite reports, say wildlife officials - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXBGcGNhVXg1aWtrbDBLWE9nRUljM1BHam1SVXNuOU5pV3J2d25wb213TjRTZ1J0cWkxWkhBbU04WWNzNnh6c3JLXzhnMU4zMjJUYVZOM1FrY0RadlVXX1luaURiOFVHT1dXei10WEVlYS04ZXRENHNGemQxM1NsNjlBNzVXMUZ2TDJ6b25xUjJZeXowdHVxUWxFM0lnQ0t0MmdxVnhGbWpzNVg0aDctbTJ6UQ?oc=5",
-      "published": "Fri, 06 Oct 2017 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "What the swift collapse of some Labrador caribou can tell us about endangered species - CBC",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUTNmSFFTZUZnYWVkLUlGNk5tVWk1NUhFZWpqcTZJUVNqUENHRHdsN1JweF9NRzFIMVQ5TlVrVnB0cGdWX2hzTjlTZWNOcllvdXdZWjdVekJXc1lNNVlKQ1dpTmxDdk5fc19nX0NhdjhMUmJHbXpaU1BBZGV4dDJGTHRBQUx4VUdpamVkQVFaTXBSZw?oc=5",
-      "published": "Mon, 12 Feb 2018 08:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Once endangered Newfoundland pine marten making comeback - CBC",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlpRT2pZbHdrVm9veGlFRnB5V3ZsWE1PdFRJemd6TXVXaDZBSHBRSFN3YllxM3ctekJhVGZlRDcyOEVkNVkyYy0tQ3BvcHBCZmVLNDRJTjZoQl9KUWM4S3RBb0ljSS1JUWdrVlctdXlzS2ptcFhSdE43VVQ3U255UlV4LS1JbWh4UTRIUzhOT1B4aGZBM2hsR3c5TWl1d2M?oc=5",
-      "published": "Thu, 09 Mar 2017 08:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "How one group is trying to protect the rugged coast off Burgeo - CBC",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkdaZzVoSjFXUEszLVk3OWQwcnFjX2ZidmV5WUZNNjR2Qmw3TlZJbVpqaU1ZUVFyMmFCZ2hFQmMtcExzcFZiTDljVl9XOUI3MUxWd1VfcG1SOVRLRDRrTUNCNFF2UjByV1FPMXZvVDZ1aDk4d2VLaFBrd3FDZ1N6YQ?oc=5",
-      "published": "Mon, 23 Sep 2024 07:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -2299,30 +2236,16 @@
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Moose aren't a native Newfoundland species — but they were brought here to save one - CBC",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVZQTm9yUk9GNUM5U0tYVkFZYk1vejRURUhNbWNBRXBsMi1kM2xQdWNsb3FvVmhiMkZSYzBlS1o0MnVsdVlZWnlOZDlZVndnaWR2ZmxFV2otYzdwRzdkTUlCOUFXLW5rNTF3QjRkZVc2TFVLRnFrd2hZY2N0djFoMkt5V2RHNlFZVzFUc0xWa091cExTU1EtMzhJSUc1ZHNxUUlMcFhTZWFrdzEtR0NJQjdxT1JXakRHaFZDRUljZ2EtYnpySlJISlF4b0FhVDhnZk1LVG9TUDc1cWVX?oc=5",
-      "published": "Sun, 18 May 2025 07:00:00 GMT",
+      "title": "Residents push for marine conservation area off Newfoundland's southwest coast - CBC",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWNqYkZGUVN5LVlFX1ZkZElhbHo5aUM2UjJiakYyTGJlUXhrMXZOcEJTaWxKdlNLSm5sQllrSlhmdGtNS2hHSFRHTmhiWmNfWXNtUkxhN1V3NTRmRDVES0tONWxKN3N4cUNhczMyLU5acDlxSzhJMGttZUhjTXB0RFpwamRpZVZzY2c5b091TEY4cEo4ODJTRXAyN2FVcXdBb3RxVHZaNzIyeVF0ZGc?oc=5",
+      "published": "Wed, 13 Aug 2025 07:00:00 GMT",
       "source": "CBC"
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Labradorians warned to be on guard for rabies outbreaks - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGRiODN4MlhST19oVVNkOEJwUFZkY1VjdmUwU1JtQlMteHI5SkVlRmJNY2d1MjFyYjZhbnlrbVZHb3FxMVlmVmoyM3VfS3kzR0lYd09VNVoxWEFzRDY5aUcxVVNnbTlVeV9nbURiNHc5UG9QdkE2YWh6cFJpSzAzMDc2R0twSkpUUzFseFVZNHUwZ182Tk81aVRtVVNDeHRUTUhUVXdQa1VEMGJ6czRWcldBVGt5RV9t?oc=5",
-      "published": "Wed, 18 Feb 2015 08:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Newfoundland and Labrador investigating second alleged illegal caribou hunt - CBC",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTNvOGpNMHhPUUEzNlVLNkNnd0FCLU5KMGM4ektGQnFPVXZ1TnpBbHpxaEE5UW5CaXl1ZnVVb2xnRzU0cTUxTzdndy0zcGVGU2tzbmZIRVZMWEdwNXE3dFdjcXRCbHRnMWtRWTNBaVVQaF9FNlhHM3BNWXJxQllEeEJBNzNtM3NoNEJkcW04TmZyTmVTc2c?oc=5",
-      "published": "Fri, 12 Mar 2021 08:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Despite N.L.'s wet weather, conservation officers pushing residents to prepare for wildfires - CBC",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFl4ckZCME9YUGMxbDlCMmg3ay1iSm5UUjJZX054bjFQS0NrNzNLNzdvazhxLUJVZnVNQkhrRDlhOWtsZm9TUEJXdEdMV2VPTTdPek53b01qbVNsREEwMlMtRC1BT200S2ZYMnBPc2pvQzVjaGEtOTdYV1AyUUNiSER1a1VkLVpwdWwzMUJtcVhxV2tsZGhqZnBfNGt3eEtxUlYwYnRnX2tpUWxOY3VWS0ZVMV9VV29ZSjFtNW5pbnE1OVFp?oc=5",
-      "published": "Tue, 13 Jun 2023 07:00:00 GMT",
+      "title": "No evidence of panthers in Newfoundland despite reports, say wildlife officials - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXBGcGNhVXg1aWtrbDBLWE9nRUljM1BHam1SVXNuOU5pV3J2d25wb213TjRTZ1J0cWkxWkhBbU04WWNzNnh6c3JLXzhnMU4zMjJUYVZOM1FrY0RadlVXX1luaURiOFVHT1dXei10WEVlYS04ZXRENHNGemQxM1NsNjlBNzVXMUZ2TDJ6b25xUjJZeXowdHVxUWxFM0lnQ0t0MmdxVnhGbWpzNVg0aDctbTJ6UQ?oc=5",
+      "published": "Fri, 06 Oct 2017 07:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -2334,23 +2257,51 @@
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Qalipu, conservation group sign agreement to protect Gander Lake area - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2J4Yk9oTVdXVzctOFd0NTA1VzBNR19UcjAyRlN3NmxHNnVGM2kxZXpnZ0R2VkZoTGw1SzFJTTg4NmpYcVFQNnB6cldCMXJ2Vy1HSWtuTm5vTGRiZFBmSkk0QzR1Znl1UXpfdXlWRVdVUW5JQWNUMFNSWHdobWEzYURsSm9CUkhz?oc=5",
-      "published": "Thu, 02 May 2024 07:00:00 GMT",
+      "title": "Environmental group releases protection plan for Newfoundland, 25 years in the making - CBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSGE3bXRZMm9zbmlfY3JRdmVDQVF5T2wwMUlRUk5NMkJESjZ6WkhaUnhSelJkdllpSVNsOHNMY2wxTV8xU0x5R0JnWVVjVVZaUEZUVGx3aTU2UWxWbWc4TG9KU0tfSHlqa3ZSNjNMNE5KeEVZcVlDQWhXMTY0eTg2cDhGVTJXNV9yM21EUm9KMTVYV3dHS2lvZlBFTEp4TTVSRk1zQg?oc=5",
+      "published": "Wed, 03 Jun 2020 07:00:00 GMT",
       "source": "CBC"
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Rick Bouzan, wildlife federation president, charged with salmon poaching - CBC",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUG0zSVpqLXBEWUFvVDZvX1dWcWQ4QTh1RGZuZDZXaG9QbUVxMWxjSUN2QmhuLU90MjhRa0JVVFpRUEVEOVFOSzBLNUc0NFFBU0I5V3VaRHNTZGduTU5vQXN5ZlZ0dDhLNXhGSlMydWVyNmROZ0V3WVRYMTV4UU5BaDR3cVVlVGE4Y084RXVWZlE5QmZV?oc=5",
-      "published": "Wed, 07 Oct 2015 07:00:00 GMT",
+      "title": "What the swift collapse of some Labrador caribou can tell us about endangered species - CBC",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUTNmSFFTZUZnYWVkLUlGNk5tVWk1NUhFZWpqcTZJUVNqUENHRHdsN1JweF9NRzFIMVQ5TlVrVnB0cGdWX2hzTjlTZWNOcllvdXdZWjdVekJXc1lNNVlKQ1dpTmxDdk5fc19nX0NhdjhMUmJHbXpaU1BBZGV4dDJGTHRBQUx4VUdpamVkQVFaTXBSZw?oc=5",
+      "published": "Mon, 12 Feb 2018 08:00:00 GMT",
       "source": "CBC"
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Disease wiping out bats in Atlantic Canada hasn't hit Newfoundland, says wildlife expert - CBC",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVTVwcmJVT3VyaE1YTWQwcFhLaFJVNldVaEUydjhOZk5SdXROWUVaQURyRFZmNFg1S0ZWUm1IQkhTNkZqUnFWYWtiZG9NaE5BYm9nQ0FLT19Mc1E1T01JdW1wT0ZrQmdUZ3JVa1hmNTRzc0pBRUF2Vy05M3A1Rm8yeDBrWjVJV2F5bG83alBqZk4?oc=5",
-      "published": "Sun, 10 Apr 2016 07:00:00 GMT",
+      "title": "Labradorians warned to be on guard for rabies outbreaks - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGRiODN4MlhST19oVVNkOEJwUFZkY1VjdmUwU1JtQlMteHI5SkVlRmJNY2d1MjFyYjZhbnlrbVZHb3FxMVlmVmoyM3VfS3kzR0lYd09VNVoxWEFzRDY5aUcxVVNnbTlVeV9nbURiNHc5UG9QdkE2YWh6cFJpSzAzMDc2R0twSkpUUzFseFVZNHUwZ182Tk81aVRtVVNDeHRUTUhUVXdQa1VEMGJ6czRWcldBVGt5RV9t?oc=5",
+      "published": "Wed, 18 Feb 2015 08:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "How one group is trying to protect the rugged coast off Burgeo - CBC",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkdaZzVoSjFXUEszLVk3OWQwcnFjX2ZidmV5WUZNNjR2Qmw3TlZJbVpqaU1ZUVFyMmFCZ2hFQmMtcExzcFZiTDljVl9XOUI3MUxWd1VfcG1SOVRLRDRrTUNCNFF2UjByV1FPMXZvVDZ1aDk4d2VLaFBrd3FDZ1N6YQ?oc=5",
+      "published": "Mon, 23 Sep 2024 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "South coast fjords could soon be protected marine area, Miawpukek First Nation says - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYzhmelZPLW40dldJdHI1WG9Sakp5OGVsRjhQc2FMVE1xMnJ5M05CdFkyMFBKSzJSOG5OTGt0X3JYYi1vZlRuaE9oWmljclloZTlEQnJZYm5aSkd2RW5SMGdDV0tJZDBQUGJ2SkctTng4Wk5sbHJ0ZUxkbXh4VkJJejJ4dmI2NXBBTnZwUTd4ajFnLU5wcUF4a25Dcmo1TXoxeXc?oc=5",
+      "published": "Sun, 16 Jun 2024 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Introduce wild turkeys to Newfoundland? Not so fast, says director of wildlife - CBC",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcHlOT3dTS1FSOWM0X3o2NDdVZEs1d1QwVGI4WTNVQXFWQllEd1EwRjNuV2V6YUdWTHB2RWVNV0txY2d2MXhnSjZKcDhXY2JyVTExbnMzS3JuNC1xWE4yRERJWVZBUDE5bGxFdGZoSi1FNWdaVmtoNkpNX0NWOU1yVkp6MVctck1SZjZVMjc3TFE3MXJhV051RQ?oc=5",
+      "published": "Fri, 22 Nov 2019 08:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Despite N.L.'s wet weather, conservation officers pushing residents to prepare for wildfires - CBC",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFl4ckZCME9YUGMxbDlCMmg3ay1iSm5UUjJZX054bjFQS0NrNzNLNzdvazhxLUJVZnVNQkhrRDlhOWtsZm9TUEJXdEdMV2VPTTdPek53b01qbVNsREEwMlMtRC1BT200S2ZYMnBPc2pvQzVjaGEtOTdYV1AyUUNiSER1a1VkLVpwdWwzMUJtcVhxV2tsZGhqZnBfNGt3eEtxUlYwYnRnX2tpUWxOY3VWS0ZVMV9VV29ZSjFtNW5pbnE1OVFp?oc=5",
+      "published": "Tue, 13 Jun 2023 07:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -2362,23 +2313,58 @@
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "ATVs destroying Labrador wetlands, says hunting and fishing group - CBC",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkUyTEN0ZmMzZTl2d3JPNDU3N1Q1WmRRSG9WWWhGU3FJTGlEUEo5UUF1VlFGMjhzRHVqSVpuTU1qTDJpajJHc2NLZWs2Z0ZFYkVNQ0JzSXJfT3YzSGwyd3pDdmJWX0JIU0o4SlczLTFnTEJOTFFMUlVab2Jac0JDRm4yQUg4Z2hCOE1pZWc2cVo2T3NpY2c4?oc=5",
-      "published": "Thu, 26 Sep 2019 07:00:00 GMT",
+      "title": "Newfoundland and Labrador investigating second alleged illegal caribou hunt - CBC",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTNvOGpNMHhPUUEzNlVLNkNnd0FCLU5KMGM4ektGQnFPVXZ1TnpBbHpxaEE5UW5CaXl1ZnVVb2xnRzU0cTUxTzdndy0zcGVGU2tzbmZIRVZMWEdwNXE3dFdjcXRCbHRnMWtRWTNBaVVQaF9FNlhHM3BNWXJxQllEeEJBNzNtM3NoNEJkcW04TmZyTmVTc2c?oc=5",
+      "published": "Fri, 12 Mar 2021 08:00:00 GMT",
       "source": "CBC"
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Industry has too much sway in marine protected areas, says scientist - CBC",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNblRBOXRxQkllSUlFSGtpVHdTV0hZaUR4eE5fdEl5MDhTMmVEOWRwQmRxNWdBdnk3cVBCTEluNEFDalF1WE43cjVCVmo0Yk5uRjVhM1dDUTlFQmpBNEJOS3ZHdXRBQ08tNUc5Wkd5T0g0Mi11ckdiVWp3WDNKaWpnaXNtNEZMSGpJczQ1Nk4tSWUxSFIwOFdwYw?oc=5",
-      "published": "Thu, 01 Jun 2017 07:00:00 GMT",
+      "title": "Wind energy companies can now bid on nearly 1.7 million hectares of Crown land in Newfoundland - CBC",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHcwdDc5bXlsVGpGR2VjWDJ6RGQtV1FCLXVubTRSeTdrTUlMWVlLTGJ0MXl4VE43cDBWV2pxQnRsdWpJTjgzaGJSd0lXZWxGMjVHeVVIVko2VkZpd2FZWXM1eldZcHYtTkM2V2o5Q3UxdjNTaVdZalhpSGNubTlfR21LVkdHOE9OM3Nnd3VHTGthRUxOLXc?oc=5",
+      "published": "Wed, 14 Dec 2022 08:00:00 GMT",
       "source": "CBC"
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Surprise visitor: Conservation officer 'amazed' to spot sea turtle off northern Labrador coast - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQazFKREFzSFFicWdSN3pZYUREazFrNUlYMG1KLXB1RWUwSFFtV2dNNDVJX3k2OVc1cWN6VmVhVk1IQkU1Y1JYU0t1MTBYOUMtR2FPb0VCc2d1VXdWVVBXUzBtQzlVajA5eEpNbnJLLWItNnZRU005aTlpUEtDSWVRQk82b3p0N05LSHc?oc=5",
-      "published": "Tue, 22 Aug 2023 07:00:00 GMT",
+      "title": "Once endangered Newfoundland pine marten making comeback - CBC",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlpRT2pZbHdrVm9veGlFRnB5V3ZsWE1PdFRJemd6TXVXaDZBSHBRSFN3YllxM3ctekJhVGZlRDcyOEVkNVkyYy0tQ3BvcHBCZmVLNDRJTjZoQl9KUWM4S3RBb0ljSS1JUWdrVlctdXlzS2ptcFhSdE43VVQ3U255UlV4LS1JbWh4UTRIUzhOT1B4aGZBM2hsR3c5TWl1d2M?oc=5",
+      "published": "Thu, 09 Mar 2017 08:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Moose aren't a native Newfoundland species — but they were brought here to save one - CBC",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVZQTm9yUk9GNUM5U0tYVkFZYk1vejRURUhNbWNBRXBsMi1kM2xQdWNsb3FvVmhiMkZSYzBlS1o0MnVsdVlZWnlOZDlZVndnaWR2ZmxFV2otYzdwRzdkTUlCOUFXLW5rNTF3QjRkZVc2TFVLRnFrd2hZY2N0djFoMkt5V2RHNlFZVzFUc0xWa091cExTU1EtMzhJSUc1ZHNxUUlMcFhTZWFrdzEtR0NJQjdxT1JXakRHaFZDRUljZ2EtYnpySlJISlF4b0FhVDhnZk1LVG9TUDc1cWVX?oc=5",
+      "published": "Sun, 18 May 2025 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "9 species protected under province's Endangered Species Act - CBC",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU0I1cHNnU3BhNC1ZT0xJYldxMWR4REFLczVZTjJ1ZXUtZFpvTjFUNVhZRW9yZFE1NDBndkd3QUFWb3pvWGttdktMZGNzV0ViYVc1elQtWlAxVTYyZDNLRFJnYnpBRGhQZjdpREFHQVdoaVkydlYxVHRjbkY5QWp4MUlTMGI1X2c2UWpxMVROLU9QSXBzUDFFZ3NpVnF5RUJrdWtuNUJkYU11cUQ1MTg1ckVjUmktY3pwbDE5RWFDOA?oc=5",
+      "published": "Wed, 29 Apr 2015 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Freshwater Bay land to be nature reserve after fundraising goal achieved - CBC",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWlIbzJsY20zZVcwbVA0amNwQXM2d2drYkkzQnVxb0VOaUJJUHJLZjJwbFJyMFUxdmFocWV2a3duQkd5MlRtMWtGcFdSMkRKbkxCMnFwSkR6WXpTLUlPNHZMWXE2SjhOd0JVYUU1S0UtSEk5TDlPLXV4aXZScEVqNjlHLUROa1ZZSVdlWC1HWVgydUF1TDJjSmhkTDU?oc=5",
+      "published": "Thu, 24 Oct 2019 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Bird in the hand: How the murre has helped sustain outport fishermen for centuries - CBC",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUVppb1hkTHhONVU4a3poV2ZZZmI4bmhOY0ZJWjNmZXFDUmI1bHRrOHo5OUt4Vldtc2p0WUJkRjM3eU1KX3EyMVFUa3NNblplWS1NaGlGb21KR1dRMUhjNGRDMWRpbmtXYjJRVnhwRzNCcy1pdWM3SHl6eTZYTGJTY3EwbkgwS0xjVHlXd2ZCLTdGZXdk?oc=5",
+      "published": "Sun, 11 Apr 2021 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Go inside the outbreak ravaging Gros Morne's forests - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNHZfeFhmS2NYV1NTMXRJMmRmNnlOcXZzOVZ3UFpkSXN2eHB6YmstVEZBUVdQRjgzbUoyY3ZDLVJuSVFsQ2MzSFpxNXp0emJiVmkxVG1WMXFQa2Ewd2w3LU9zZEJZZ19yY09GbzdkYlN6VWpxQ3hadFJFYnZ1RE5oVWJUd1BwSENlTXRQZ3BFNk90MFByNE1sZlBGSmJoTWl6SXZn?oc=5",
+      "published": "Sun, 23 Nov 2025 08:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -2390,9 +2376,9 @@
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Wind energy companies can now bid on nearly 1.7 million hectares of Crown land in Newfoundland - CBC",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHcwdDc5bXlsVGpGR2VjWDJ6RGQtV1FCLXVubTRSeTdrTUlMWVlLTGJ0MXl4VE43cDBWV2pxQnRsdWpJTjgzaGJSd0lXZWxGMjVHeVVIVko2VkZpd2FZWXM1eldZcHYtTkM2V2o5Q3UxdjNTaVdZalhpSGNubTlfR21LVkdHOE9OM3Nnd3VHTGthRUxOLXc?oc=5",
-      "published": "Wed, 14 Dec 2022 08:00:00 GMT",
+      "title": "ATVs destroying Labrador wetlands, says hunting and fishing group - CBC",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkUyTEN0ZmMzZTl2d3JPNDU3N1Q1WmRRSG9WWWhGU3FJTGlEUEo5UUF1VlFGMjhzRHVqSVpuTU1qTDJpajJHc2NLZWs2Z0ZFYkVNQ0JzSXJfT3YzSGwyd3pDdmJWX0JIU0o4SlczLTFnTEJOTFFMUlVab2Jac0JDRm4yQUg4Z2hCOE1pZWc2cVo2T3NpY2c4?oc=5",
+      "published": "Thu, 26 Sep 2019 07:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -2411,37 +2397,9 @@
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Bird in the hand: How the murre has helped sustain outport fishermen for centuries - CBC",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUVppb1hkTHhONVU4a3poV2ZZZmI4bmhOY0ZJWjNmZXFDUmI1bHRrOHo5OUt4Vldtc2p0WUJkRjM3eU1KX3EyMVFUa3NNblplWS1NaGlGb21KR1dRMUhjNGRDMWRpbmtXYjJRVnhwRzNCcy1pdWM3SHl6eTZYTGJTY3EwbkgwS0xjVHlXd2ZCLTdGZXdk?oc=5",
-      "published": "Sun, 11 Apr 2021 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Nature Conservancy of Canada protects 606 acres on Crabbes River - CBC",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcE8yUG5MWVBEQk84Qk42WDhONlFYZzZwQnp6Y1U0dDNZTlhXSVpqM2hlOTNoLXFwazlqWHZKSWJvNXM3eTE2T2FnU0doZUtFYXhWai1MR1pESDVvZlkyMWxlZDJSWlVfY2hNSU5xM01ueDh0MHBvLW5SZTZDWmRpQ3Y2S0lERkg5Z2tiTjh6bDJRVjBQRGJBWFhTVFU2RnRJenZmMWRyNkV6MGIxdHdfN2d2Qlhja05YSk03dFk0Qk1fT05rLXc?oc=5",
-      "published": "Sat, 15 Nov 2014 08:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Go inside the outbreak ravaging Gros Morne's forests - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNHZfeFhmS2NYV1NTMXRJMmRmNnlOcXZzOVZ3UFpkSXN2eHB6YmstVEZBUVdQRjgzbUoyY3ZDLVJuSVFsQ2MzSFpxNXp0emJiVmkxVG1WMXFQa2Ewd2w3LU9zZEJZZ19yY09GbzdkYlN6VWpxQ3hadFJFYnZ1RE5oVWJUd1BwSENlTXRQZ3BFNk90MFByNE1sZlBGSmJoTWl6SXZn?oc=5",
-      "published": "Sun, 23 Nov 2025 08:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Sidearm removals dangerous, NAPE warns - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXJXamphU0JnaGRvb2M5SE9Nc2xhd2R0eFJmY3E4V2RMRGZLeHVwQWVibnFydUU5RWNDQmVFa21GZldNdWh0OWJRNzMyeXVYWExabHJqQkE0QzFmNUY5MkZLaTlRZklDbjAzeVBDUWdUY2ZfVzJCdGZ5cnI4c0ljLVc0LVNLaUFXYlZlM2ZzYm9PWmkxR2pkbUN0TWxuYXoyTEE?oc=5",
-      "published": "Wed, 27 Apr 2011 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Hot spot of ocean biodiversity discovered off coast of Makkovik, thanks to fisherman - CBC",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaktNcWVpUldWRGUwaTFjNzR2SVhDVFhCQWJHVzBJaTMwTnZEbUhfV2VmN1pwOEo1dmJDZEJIVVNYT2g3cW54TEJ6OUsyYzcxWkRXSmlSdG96QnVWVFRQcEFoanY4VFRmeW5ReTdvUFNqbWpabzJtUlhEbk1qcmVpQ3I0V004Z2F5OEYya1MwVkliZ0pNN2J0bXlCSngtWE5nazY2U2U3OFhZdTRwcEFR?oc=5",
-      "published": "Mon, 11 Oct 2021 07:00:00 GMT",
+      "title": "Rick Bouzan, wildlife federation president, charged with salmon poaching - CBC",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUG0zSVpqLXBEWUFvVDZvX1dWcWQ4QTh1RGZuZDZXaG9QbUVxMWxjSUN2QmhuLU90MjhRa0JVVFpRUEVEOVFOSzBLNUc0NFFBU0I5V3VaRHNTZGduTU5vQXN5ZlZ0dDhLNXhGSlMydWVyNmROZ0V3WVRYMTV4UU5BaDR3cVVlVGE4Y084RXVWZlE5QmZV?oc=5",
+      "published": "Wed, 07 Oct 2015 07:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -2453,27 +2411,6 @@
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Newfoundland Power ends conservation warning; 8,600 still in the dark in N.L. - CBC",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUVpfR1dKNjRrRE4xVlh1ZlA1bUp3MFRWRTI3UmJwMUQ2RUJ1UFcyWjBlLWVFS1BIOHVYTXdwMWZ5WlhwUFJqbjA0U3FnLUJZLVhoNnF4bVVpeG9UMk8yOWNaMDVqVmItU3BEUDViSHQxZ1hwYTdiUXhYQV9YV2VsNlNFRQ?oc=5",
-      "published": "Sun, 12 Mar 2017 08:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Deadly white-nose syndrome confirmed in Newfoundland bats - CBC",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY3dSelQ0bHZURHRDNkZHZXRKUkFUMXZKS1ZZWHBhd3JFWmZuTF96NlFUUWEzRl9sMDZETHVSQWZOa25TeUtIcGlheEdfbVpQNEhVdHg2YjViU25lQzdXNGliREUzSUxoSThPdnZsNGUwTlRQVmZXZ29sSy12LXZYZEJqWmFGeERRbkFQX2VSb050WmVTME0zaXdB?oc=5",
-      "published": "Fri, 11 May 2018 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Spike in coyote sightings nothing unusual, says wildlife specialist - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdFAzeGxpT3RRWEIyclVXeHN6YWhwX05kYUt4RlRPaVp5enM0NkZ1X0VzLTZkX0lKbk9MRl9nZDk3NDlzWGlCV2FLTFJhWWYxdnc2elVxbVZuWk5QVzViYXR1dklSMnpUV3JlVDYtS1UyUUkycHkxMDZiX0F4N2RGZko3eFRzcTNwYVdRdTNOX2tMSEpjc2Z4VTFiNzYyOTZkZmk2WVYyQkNHdGRqakJ4alhzSmp2ZnRNbldfOE03amUtbU5UeDJMWA?oc=5",
-      "published": "Sun, 12 Apr 2015 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
       "title": "Land & Sea: One step ahead of nature - CBC",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVUpTWDlHMUFseDlFV1BQamYtb2dlTDlpZmpzeFhkZ2JJMG45OEh5WUQ0Z3Bwb0VzUDZ3VDBydXktY2p3TVBJd1pyeUZvSGw4RTl5WkJSaVh3QVFhNWFZVTMyRlNHTWlQOEdLZ2VrUEFGSlA4WkNVLU5zallxQUlaSTRkVFNHMy1uVHBuOWZTR2J2cWxPM3R2RHpB?oc=5",
       "published": "Tue, 18 Feb 2025 08:00:00 GMT",
@@ -2481,9 +2418,23 @@
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Moose carcasses dumped by conservation officers - CBC",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY0tqTVBtMWxBU2xsOTdSanNHSFNiMnhOcHM1YlNDVlFKaVQ1QVlUT2t0Mms0N1pRUzhxM1VOUk5OSW4taGZreWJFdlBFMUl2T1FlZUpDYnExTmNCb1NLVGVzOHo1VENnam42REFDbkVhV0Q2SGNmVkZCcjVjMXhmR1ZoQ1UteklRTjVfbjluZW5EUENmQXRGelZOZkZfVzVKa2dmeTlldFZHLV95djgw?oc=5",
-      "published": "Mon, 06 May 2013 07:00:00 GMT",
+      "title": "Qalipu, conservation group sign agreement to protect Gander Lake area - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2J4Yk9oTVdXVzctOFd0NTA1VzBNR19UcjAyRlN3NmxHNnVGM2kxZXpnZ0R2VkZoTGw1SzFJTTg4NmpYcVFQNnB6cldCMXJ2Vy1HSWtuTm5vTGRiZFBmSkk0QzR1Znl1UXpfdXlWRVdVUW5JQWNUMFNSWHdobWEzYURsSm9CUkhz?oc=5",
+      "published": "Thu, 02 May 2024 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Disease wiping out bats in Atlantic Canada hasn't hit Newfoundland, says wildlife expert - CBC",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVTVwcmJVT3VyaE1YTWQwcFhLaFJVNldVaEUydjhOZk5SdXROWUVaQURyRFZmNFg1S0ZWUm1IQkhTNkZqUnFWYWtiZG9NaE5BYm9nQ0FLT19Mc1E1T01JdW1wT0ZrQmdUZ3JVa1hmNTRzc0pBRUF2Vy05M3A1Rm8yeDBrWjVJV2F5bG83alBqZk4?oc=5",
+      "published": "Sun, 10 Apr 2016 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Surprise visitor: Conservation officer 'amazed' to spot sea turtle off northern Labrador coast - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQazFKREFzSFFicWdSN3pZYUREazFrNUlYMG1KLXB1RWUwSFFtV2dNNDVJX3k2OVc1cWN6VmVhVk1IQkU1Y1JYU0t1MTBYOUMtR2FPb0VCc2d1VXdWVVBXUzBtQzlVajA5eEpNbnJLLWItNnZRU005aTlpUEtDSWVRQk82b3p0N05LSHc?oc=5",
+      "published": "Tue, 22 Aug 2023 07:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -2495,58 +2446,51 @@
     },
     {
       "region": "Newfoundland and Labrador",
+      "title": "Industry has too much sway in marine protected areas, says scientist - CBC",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNblRBOXRxQkllSUlFSGtpVHdTV0hZaUR4eE5fdEl5MDhTMmVEOWRwQmRxNWdBdnk3cVBCTEluNEFDalF1WE43cjVCVmo0Yk5uRjVhM1dDUTlFQmpBNEJOS3ZHdXRBQ08tNUc5Wkd5T0g0Mi11ckdiVWp3WDNKaWpnaXNtNEZMSGpJczQ1Nk4tSWUxSFIwOFdwYw?oc=5",
+      "published": "Thu, 01 Jun 2017 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Sidearm removals dangerous, NAPE warns - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXJXamphU0JnaGRvb2M5SE9Nc2xhd2R0eFJmY3E4V2RMRGZLeHVwQWVibnFydUU5RWNDQmVFa21GZldNdWh0OWJRNzMyeXVYWExabHJqQkE0QzFmNUY5MkZLaTlRZklDbjAzeVBDUWdUY2ZfVzJCdGZ5cnI4c0ljLVc0LVNLaUFXYlZlM2ZzYm9PWmkxR2pkbUN0TWxuYXoyTEE?oc=5",
+      "published": "Wed, 27 Apr 2011 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Deadly white-nose syndrome confirmed in Newfoundland bats - CBC",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY3dSelQ0bHZURHRDNkZHZXRKUkFUMXZKS1ZZWHBhd3JFWmZuTF96NlFUUWEzRl9sMDZETHVSQWZOa25TeUtIcGlheEdfbVpQNEhVdHg2YjViU25lQzdXNGliREUzSUxoSThPdnZsNGUwTlRQVmZXZ29sSy12LXZYZEJqWmFGeERRbkFQX2VSb050WmVTME0zaXdB?oc=5",
+      "published": "Fri, 11 May 2018 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Hot spot of ocean biodiversity discovered off coast of Makkovik, thanks to fisherman - CBC",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaktNcWVpUldWRGUwaTFjNzR2SVhDVFhCQWJHVzBJaTMwTnZEbUhfV2VmN1pwOEo1dmJDZEJIVVNYT2g3cW54TEJ6OUsyYzcxWkRXSmlSdG96QnVWVFRQcEFoanY4VFRmeW5ReTdvUFNqbWpabzJtUlhEbk1qcmVpQ3I0V004Z2F5OEYya1MwVkliZ0pNN2J0bXlCSngtWE5nazY2U2U3OFhZdTRwcEFR?oc=5",
+      "published": "Mon, 11 Oct 2021 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Newfoundland Power ends conservation warning; 8,600 still in the dark in N.L. - CBC",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUVpfR1dKNjRrRE4xVlh1ZlA1bUp3MFRWRTI3UmJwMUQ2RUJ1UFcyWjBlLWVFS1BIOHVYTXdwMWZ5WlhwUFJqbjA0U3FnLUJZLVhoNnF4bVVpeG9UMk8yOWNaMDVqVmItU3BEUDViSHQxZ1hwYTdiUXhYQV9YV2VsNlNFRQ?oc=5",
+      "published": "Sun, 12 Mar 2017 08:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Nature Conservancy of Canada protects 606 acres on Crabbes River - CBC",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcE8yUG5MWVBEQk84Qk42WDhONlFYZzZwQnp6Y1U0dDNZTlhXSVpqM2hlOTNoLXFwazlqWHZKSWJvNXM3eTE2T2FnU0doZUtFYXhWai1MR1pESDVvZlkyMWxlZDJSWlVfY2hNSU5xM01ueDh0MHBvLW5SZTZDWmRpQ3Y2S0lERkg5Z2tiTjh6bDJRVjBQRGJBWFhTVFU2RnRJenZmMWRyNkV6MGIxdHdfN2d2Qlhja05YSk03dFk0Qk1fT05rLXc?oc=5",
+      "published": "Sat, 15 Nov 2014 08:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
       "title": "Wildlife officer mourned after falling through ice - CBC",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakRFSThQcXlkUlQ3bWFZU1ZUVWlNZXdpZWlKTnRhenk3TTJkX1Vpd3JiMnRGcUlXRzQtY0JZenJhcUtRd21qd2g1VzZ5eHZzM0Q1RFVfQ09mbkRDdFVCU1dIdXhvRGh5RmJ1R2xpOU1JMURvd0tEU2NkUHIzVGhtRy1ndFRVNXdPRUw4TjRoVnhkYV9LaTE0Zm5ZUlp6UThKc3c3NEtqSVc3OG1mT2wzenBvbw?oc=5",
       "published": "Fri, 22 Feb 2013 08:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "White-y coyote: Newfoundland animal profiled in National Geographic - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTlRWbmdkZXJBc0RHSDFQSWplckVuXzZHQzFmc2htdzBiS3J2Qk9Xc3hTQmJtOXBBYjNXOUg5UEh4UF9hNlJwSVVXRUllakZLN2o2ajg3RHlwQkVaUU5tNU1hc0hBTlR0VENkbzBWbVhScThacm9yejlteTJhc3hlanZTVkVOYTNKMUVNcGs4NXh2ZThwNnhKT1A1OE1jWU1JWThjSmQ1emE3YWxWZEpDZEhTb2IzVzNkRC1zeVczQnB1RHFTOFNBNA?oc=5",
-      "published": "Sat, 26 Jan 2013 08:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Dead porcupine found in western Newfoundland - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbm13WDlIbENOVHdMS21HRU1rZnRFRENTRlVXbVUxMWJIbUl0eThZdktVLXYzX0drZ2oyeDVrN3h1LXkwQWQxUERKemZxMWM2cF8ydzQ3cExvaVZieTVnTllBQi1SZTY2ZXZxNXF4RnVKa3RLWEEyOE9PV2V0NTdPNTByVC1jVExzTDR2bldaZ2RNWmhoUlN1TnhGSkhDTTVoMm9zUi14VGZScEE?oc=5",
-      "published": "Thu, 20 Oct 2011 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "4 out-of-province hunters charged with illegal possession of moose - CBC",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUtoYWpDb3B3enk3NkFuX2FOS2dYQlBsZDljcU5PakxWNDZVSkFqWDNZYWQzRDhESkxLQnlNbXJTRU52dy1lVHYyMnY3TjRhUFEtanIwaV9TTHh2WUJsUmNBWjQ2Ny1NTl8wRHpRX3pGMXBoUUdRTWRYNjViaTBvT3V5RjlWS0ZXV3ZRWTZQM3Y2MjU4UzRvZ1dXUkRaMU5lWTBaOTNMSk4zUGw2a2k5dG1R?oc=5",
-      "published": "Fri, 18 Nov 2016 08:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Piebald moose on Newfoundland's west coast not albino - CBC",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWZiU201MHpzcFo2Q0o5QW93YkYyVWZEZlg0WlZaVDBFdDRaYW5xaDhadWlfcXdHYXBQTXJhZjlQYlpyRjBreTRzdTdTU3pvQ3JWTThqV2Z5S013RFl2SjQ2SS1MbzN2VzRFY3hBV1VKZmhhcDFCUmE0Sk52eWFERGNQaVlzR2lVamtOUGFHX2FYWS0zQ3dmUUZNekdzTmc5UlhkN0VxMWc0Wk5tWTc4MFB0UjJ0TlE?oc=5",
-      "published": "Thu, 11 Jun 2015 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Bonavista, N.L., 'coyote' was really wolf, tests confirm - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeDVIaElnWmhJWTgtajFnMk0yUHFZVGN2YjFmNWxTT1lXSUhwaW15anRoNEtPdnZSenk5c05TMHd3ei15VWFfT05VSEV2RTh6UnlvYXlnVkhCcUo5OXZRRC1RRDIzczlGcHEyWTJoMklJeGRydkZqZDB0VWZCZW5HcFRKQ21uQnNSckoyaEF4eFczdDM1Yjl1VFdPazUzM1JXdG16T3plNXBCVGVNdkREeEpWbw?oc=5",
-      "published": "Fri, 25 May 2012 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Polar bear killed in Labrador - CBC",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS3Bsb2tYbHBwSFJnTTVOd2Jfc0FzcWZMNDBRSkMxMGhROXcxZHZIZU5IRWJ0NTMyekd2bTV3TjRKODhYSV9rSjdKR0N1Zno3bDhNZHJFdmVockUyV1hCbHlBZ2t0REtRUFNCdXhVczVneWtDUC1UM3FXT2FXUDJmYTB0NklGYzVpamtNTjFfRHJRbi10dzJV?oc=5",
-      "published": "Sat, 19 May 2012 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Habitat for Humanity team leader accused of sexual harassment - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmlFOERCalhoTlo5VDllM0NCTy00ckg0aTNTX0dDUUVMb3UzWFFlSi1paWYzdFRSV1gtNEZqNWhnVjZFNVRvMW5Fb21xT3pCNlJNanNCRUZYb1VtcG1FOFRwYUxXcnprVlh3eVBjWWVreEQ0YzF4YlpTM1ZTTTd3aGxPaTkwcmJfd1JxY3BjXzd2OF9TUzBac3lVcndRcmFhUXZyU3N0dEFOU1Nmbno2SWlnU1d2dXhzMF9tR0JBVVpTQQ?oc=5",
-      "published": "Fri, 19 Jun 2015 07:00:00 GMT",
       "source": "CBC"
     },
     {
@@ -2558,10 +2502,66 @@
     },
     {
       "region": "Newfoundland and Labrador",
-      "title": "Sea ice surrounds Newfoundland and Labrador province - Earth.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUkVjTVVubEdaRmR5T0swSV9DQjczVjR5WXNfWDk1VnVQM19Ka2x2WFYzY2ZyZmd1VG1zWGNTeTZzcnJjcEZmM0dkWjBoNFI0NnN5TFpUUExrSUctUzl4cko1cmU0bWFtSE1vU194THMtQ09TNGtLcXhTOC14cTFmellEYzJTRkhBSGRvTGxHVDMwbE0?oc=5",
-      "published": "Sun, 24 Dec 2023 08:00:00 GMT",
-      "source": "Earth.com"
+      "title": "White-y coyote: Newfoundland animal profiled in National Geographic - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTlRWbmdkZXJBc0RHSDFQSWplckVuXzZHQzFmc2htdzBiS3J2Qk9Xc3hTQmJtOXBBYjNXOUg5UEh4UF9hNlJwSVVXRUllakZLN2o2ajg3RHlwQkVaUU5tNU1hc0hBTlR0VENkbzBWbVhScThacm9yejlteTJhc3hlanZTVkVOYTNKMUVNcGs4NXh2ZThwNnhKT1A1OE1jWU1JWThjSmQ1emE3YWxWZEpDZEhTb2IzVzNkRC1zeVczQnB1RHFTOFNBNA?oc=5",
+      "published": "Sat, 26 Jan 2013 08:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "4 out-of-province hunters charged with illegal possession of moose - CBC",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUtoYWpDb3B3enk3NkFuX2FOS2dYQlBsZDljcU5PakxWNDZVSkFqWDNZYWQzRDhESkxLQnlNbXJTRU52dy1lVHYyMnY3TjRhUFEtanIwaV9TTHh2WUJsUmNBWjQ2Ny1NTl8wRHpRX3pGMXBoUUdRTWRYNjViaTBvT3V5RjlWS0ZXV3ZRWTZQM3Y2MjU4UzRvZ1dXUkRaMU5lWTBaOTNMSk4zUGw2a2k5dG1R?oc=5",
+      "published": "Fri, 18 Nov 2016 08:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Spike in coyote sightings nothing unusual, says wildlife specialist - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdFAzeGxpT3RRWEIyclVXeHN6YWhwX05kYUt4RlRPaVp5enM0NkZ1X0VzLTZkX0lKbk9MRl9nZDk3NDlzWGlCV2FLTFJhWWYxdnc2elVxbVZuWk5QVzViYXR1dklSMnpUV3JlVDYtS1UyUUkycHkxMDZiX0F4N2RGZko3eFRzcTNwYVdRdTNOX2tMSEpjc2Z4VTFiNzYyOTZkZmk2WVYyQkNHdGRqakJ4alhzSmp2ZnRNbldfOE03amUtbU5UeDJMWA?oc=5",
+      "published": "Sun, 12 Apr 2015 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Dead porcupine found in western Newfoundland - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbm13WDlIbENOVHdMS21HRU1rZnRFRENTRlVXbVUxMWJIbUl0eThZdktVLXYzX0drZ2oyeDVrN3h1LXkwQWQxUERKemZxMWM2cF8ydzQ3cExvaVZieTVnTllBQi1SZTY2ZXZxNXF4RnVKa3RLWEEyOE9PV2V0NTdPNTByVC1jVExzTDR2bldaZ2RNWmhoUlN1TnhGSkhDTTVoMm9zUi14VGZScEE?oc=5",
+      "published": "Thu, 20 Oct 2011 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Moose carcasses dumped by conservation officers - CBC",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY0tqTVBtMWxBU2xsOTdSanNHSFNiMnhOcHM1YlNDVlFKaVQ1QVlUT2t0Mms0N1pRUzhxM1VOUk5OSW4taGZreWJFdlBFMUl2T1FlZUpDYnExTmNCb1NLVGVzOHo1VENnam42REFDbkVhV0Q2SGNmVkZCcjVjMXhmR1ZoQ1UteklRTjVfbjluZW5EUENmQXRGelZOZkZfVzVKa2dmeTlldFZHLV95djgw?oc=5",
+      "published": "Mon, 06 May 2013 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Bonavista, N.L., 'coyote' was really wolf, tests confirm - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeDVIaElnWmhJWTgtajFnMk0yUHFZVGN2YjFmNWxTT1lXSUhwaW15anRoNEtPdnZSenk5c05TMHd3ei15VWFfT05VSEV2RTh6UnlvYXlnVkhCcUo5OXZRRC1RRDIzczlGcHEyWTJoMklJeGRydkZqZDB0VWZCZW5HcFRKQ21uQnNSckoyaEF4eFczdDM1Yjl1VFdPazUzM1JXdG16T3plNXBCVGVNdkREeEpWbw?oc=5",
+      "published": "Fri, 25 May 2012 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Habitat for Humanity team leader accused of sexual harassment - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmlFOERCalhoTlo5VDllM0NCTy00ckg0aTNTX0dDUUVMb3UzWFFlSi1paWYzdFRSV1gtNEZqNWhnVjZFNVRvMW5Fb21xT3pCNlJNanNCRUZYb1VtcG1FOFRwYUxXcnprVlh3eVBjWWVreEQ0YzF4YlpTM1ZTTTd3aGxPaTkwcmJfd1JxY3BjXzd2OF9TUzBac3lVcndRcmFhUXZyU3N0dEFOU1Nmbno2SWlnU1d2dXhzMF9tR0JBVVpTQQ?oc=5",
+      "published": "Fri, 19 Jun 2015 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Polar bear killed in Labrador - CBC",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS3Bsb2tYbHBwSFJnTTVOd2Jfc0FzcWZMNDBRSkMxMGhROXcxZHZIZU5IRWJ0NTMyekd2bTV3TjRKODhYSV9rSjdKR0N1Zno3bDhNZHJFdmVockUyV1hCbHlBZ2t0REtRUFNCdXhVczVneWtDUC1UM3FXT2FXUDJmYTB0NklGYzVpamtNTjFfRHJRbi10dzJV?oc=5",
+      "published": "Sat, 19 May 2012 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Piebald moose on Newfoundland's west coast not albino - CBC",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWZiU201MHpzcFo2Q0o5QW93YkYyVWZEZlg0WlZaVDBFdDRaYW5xaDhadWlfcXdHYXBQTXJhZjlQYlpyRjBreTRzdTdTU3pvQ3JWTThqV2Z5S013RFl2SjQ2SS1MbzN2VzRFY3hBV1VKZmhhcDFCUmE0Sk52eWFERGNQaVlzR2lVamtOUGFHX2FYWS0zQ3dmUUZNekdzTmc5UlhkN0VxMWc0Wk5tWTc4MFB0UjJ0TlE?oc=5",
+      "published": "Thu, 11 Jun 2015 07:00:00 GMT",
+      "source": "CBC"
     },
     {
       "region": "Newfoundland and Labrador",
@@ -2569,6 +2569,27 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUVJMYjlWNGpIOUV6NjdPdFhQNmhKb3NLeHZsZ2xzaUVXNEd2YkFKcE43Zm1qUmxEUWhKNzA5V0xlMFRTbW51b3FzVkRGYmFCV3RjQTVQNm1tYXYxZWpmamhGbXY4OFVaN0djQ1h3NkY5N3FTS3N1MWRMdnZJeGJtcnB6S3RYS0hyTl8yNHNxOGZhMlhkZHJZVk1wQ0RsR3VSZ2xuM3VYWjV1UnpzYmV3S2xhUEVTcEhGSXFJN25iR0xJQmltcV95QlpqNmN0UXVvOFpYR1hIS0E?oc=5",
       "published": "Thu, 25 Jun 2015 07:00:00 GMT",
       "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "'I just felt like I belonged here': Kayla Reid on why she's leaving Costa Rica - CBC",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV2ZPZFNTQkdObjJVek5GYWxyaWpHSmZGalZpRzJ2b1FIaG1EQlJiS0NXZ2tGZ0pVMlM1VkloZFdxSWNIUG1mZGFOaHE1eGFrRlhlLXZ2UGxVOUVzZ3FsLWtwb2RuMjhEcXJnX0phcHA1cEZ1WGttVWxuYVBBQklOcklEVzY?oc=5",
+      "published": "Tue, 21 Mar 2017 07:00:00 GMT",
+      "source": "CBC"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Sea ice surrounds Newfoundland and Labrador province - Earth.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUkVjTVVubEdaRmR5T0swSV9DQjczVjR5WXNfWDk1VnVQM19Ka2x2WFYzY2ZyZmd1VG1zWGNTeTZzcnJjcEZmM0dkWjBoNFI0NnN5TFpUUExrSUctUzl4cko1cmU0bWFtSE1vU194THMtQ09TNGtLcXhTOC14cTFmellEYzJTRkhBSGRvTGxHVDMwbE0?oc=5",
+      "published": "Sun, 24 Dec 2023 08:00:00 GMT",
+      "source": "Earth.com"
+    },
+    {
+      "region": "Newfoundland and Labrador",
+      "title": "Plan The Ultimate Trip With These 7 Spring Activities If You’re Visiting Newfoundland & Labrador - Narcity",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVW1lTWxCODJQc29nNHhyRjV1ZjY1VGZpMVpRaHBDTEV1N0ZKbVgyMGFJYW9nUEJ0MENsVXAzOHQtX2F4UmhuMUREMjFzdnBYWkVtLUZYa1JSbzFXRWMza0dTUDRMZm91OWRJTmdYczRQVlRhaDB5S3h1aE9WY3JqRUM1V2NkQlJoZ2p3bnFFYWZTdFRtVG05SFlQNlZfenZNTXZ3TDJ6SjRuenVfV19WXzBWLTNBaGVRT3pMTmhaVkJyV2s?oc=5",
+      "published": "Tue, 24 May 2022 07:00:00 GMT",
+      "source": "Narcity"
     },
     {
       "region": "Newfoundland and Labrador",
@@ -2583,20 +2604,6 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2VZeUxvTGcwQ0h2YXFUTm90UlBCYlJfWHN6dndHLUlxejBkQlZiLWV5YVRNS0RNWlB0RUNJb2RZM1NCR2t5cENnRXluVVlWWllMUi0xU01MVXozMm5OMUJMSWo4UHNQYnVuNXZKS1ZvVzlIUm1NckFSdGhWeVljMWhNcnJDY0JxT3NGWGd1SQ?oc=5",
       "published": "Thu, 18 Dec 2025 08:00:00 GMT",
       "source": "Matador Network"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "'I just felt like I belonged here': Kayla Reid on why she's leaving Costa Rica - CBC",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV2ZPZFNTQkdObjJVek5GYWxyaWpHSmZGalZpRzJ2b1FIaG1EQlJiS0NXZ2tGZ0pVMlM1VkloZFdxSWNIUG1mZGFOaHE1eGFrRlhlLXZ2UGxVOUVzZ3FsLWtwb2RuMjhEcXJnX0phcHA1cEZ1WGttVWxuYVBBQklOcklEVzY?oc=5",
-      "published": "Tue, 21 Mar 2017 07:00:00 GMT",
-      "source": "CBC"
-    },
-    {
-      "region": "Newfoundland and Labrador",
-      "title": "Plan The Ultimate Trip With These 7 Spring Activities If You’re Visiting Newfoundland & Labrador - Narcity",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVW1lTWxCODJQc29nNHhyRjV1ZjY1VGZpMVpRaHBDTEV1N0ZKbVgyMGFJYW9nUEJ0MENsVXAzOHQtX2F4UmhuMUREMjFzdnBYWkVtLUZYa1JSbzFXRWMza0dTUDRMZm91OWRJTmdYczRQVlRhaDB5S3h1aE9WY3JqRUM1V2NkQlJoZ2p3bnFFYWZTdFRtVG05SFlQNlZfenZNTXZ3TDJ6SjRuenVfV19WXzBWLTNBaGVRT3pMTmhaVkJyV2s?oc=5",
-      "published": "Tue, 24 May 2022 07:00:00 GMT",
-      "source": "Narcity"
     }
   ]
 }
